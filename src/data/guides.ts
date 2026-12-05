@@ -48,6 +48,7 @@ export const GUIDE_SLUGS = [
   'china-passport-visa-photo',
   'canada-passport-photo',
   'japan-korea-passport-photo',
+  'passport-photo-validity',
   'schengen-visa-photo',
   'us-visa-ds160-photo',
   'green-card-dv-lottery-photo',
@@ -68,9 +69,9 @@ const EN_GUIDES: GuideItem[] = [
     category: 'passports',
     badge: 'Passport • United States',
     shortTitle: 'US Passport Photo (2×2 in)',
-    title: 'How to Take a Compliant US Passport Photo at Home (2×2 inch)',
+    title: 'US Passport Photo at Home (2×2 in): Rules & Steps',
     excerpt:
-      'Exact US Department of State rules: 2×2 inches (51×51 mm), head height 1–1⅜ in, plain white background, and ≤240 KB digital or 4×6 print sheet.',
+      'Exact US Department of State rules: 2×2 inches (51×51 mm), head height 1–1⅜ in, plain white background, digital JPEG or 4×6 print sheet.',
     readTime: '3 min read',
     specPill: '2×2 in • 300 DPI',
     specs: [
@@ -93,8 +94,8 @@ const EN_GUIDES: GuideItem[] = [
         body: 'SnapID levels both pupils, scales head height to 50%–69% of the frame, replaces the background cleanly on-device, and checks lighting and glasses.',
       },
       {
-        title: 'Export digital (≤240 KB) or 4×6 print sheet',
-        body: 'Save a single JPEG for online renewal or export a 4×6 inch sheet with cut marks to print at CVS, Walgreens, or Walmart for around $0.35.',
+        title: 'Export digital JPEG or 4×6 print sheet',
+        body: 'Save a single JPEG for online renewal or export a 4×6 inch sheet with cut marks to print at CVS, Walgreens, or Walmart for under $0.50.',
       },
     ],
     checklist: [
@@ -110,7 +111,7 @@ const EN_GUIDES: GuideItem[] = [
       },
       {
         q: 'What file size is required for online US passport renewal?',
-        a: 'JPEG format, square 1:1 aspect ratio, at least 600×600 pixels, and under 10 MB (240 KB max for DS-160 visa portals). SnapID handles compression automatically.',
+        a: 'JPEG format, square 1:1 aspect ratio, at least 600×600 pixels. (The strict ≤240 KB cap applies to DS-160 visa uploads.) SnapID handles sizing and compression automatically.',
       },
     ],
   },
@@ -119,7 +120,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'passports',
     badge: 'Passport • United Kingdom',
     shortTitle: 'UK Passport Photo (35×45 mm)',
-    title: 'UK Passport Photo Requirements & Online Digital Rules (35×45 mm)',
+    title: 'UK Passport Photo Requirements (35×45 mm)',
     excerpt:
       'HM Passport Office specifications: 35×45 mm print or 600×750 px minimum digital, plain cream or light grey background, neutral expression.',
     readTime: '3 min read',
@@ -170,14 +171,14 @@ const EN_GUIDES: GuideItem[] = [
     category: 'passports',
     badge: 'Passport & Visa • China',
     shortTitle: 'China Passport & Visa (33×48 mm)',
-    title: 'China Passport & COVA Visa Photo Specs (33×48 mm, 390–420 px)',
+    title: 'China Passport & Visa Photo Specs (33×48 mm)',
     excerpt:
       'Strict NIA & COVA requirements: 33×48 mm print, 354×472 to 420×560 px digital, pure white background, ears visible, and dark clothing.',
     readTime: '3 min read',
     specPill: '33×48 mm • White',
     specs: [
       { label: 'Print Size', value: '33 × 48 mm' },
-      { label: 'Digital Pixels', value: '390–420 × 567–600 px' },
+      { label: 'Digital Pixels', value: '354×472 to 420×560 px' },
       { label: 'Background', value: 'Pure white (#FFFFFF)' },
       { label: 'File Size', value: '40 KB – 120 KB JPEG' },
     ],
@@ -311,11 +312,75 @@ const EN_GUIDES: GuideItem[] = [
     ],
   },
   {
+    slug: 'passport-photo-validity',
+    category: 'passports',
+    badge: 'Passport • Validity & Expiry',
+    shortTitle: 'Passport Photo Validity & Expiry',
+    title: 'How Long Is a Passport Photo Valid?',
+    excerpt:
+      'Most passport and visa photos must be taken within the last 6 months — the UK allows only the last month. SnapID tracks the 6-month window for you.',
+    readTime: '4 min read',
+    specPill: '6-Month Rule • UK: 1 Month',
+    specs: [
+      { label: 'US Passport & Visa', value: 'Within last 6 months' },
+      { label: 'UK Passport', value: 'Within last month' },
+      { label: 'Schengen Visa', value: 'Not older than 6 months' },
+      { label: 'China Visa & DV Lottery', value: 'Within last 6 months' },
+    ],
+    steps: [
+      {
+        title: 'A photo has no expiry date — but it has an acceptance window',
+        body: 'No authority prints an expiry date on your photo. Instead, each application sets a recency window: the US Department of State says your passport photo "needs to have been taken within the last 6 months", and the same 6-month rule covers US visa (DS-160) photos. Once your photo is older than the window, it is simply refused — the window works like an expiry date.',
+      },
+      {
+        title: 'The windows, country by country',
+        body: 'US passport and US visa: within the last 6 months (travel.state.gov). Schengen visa: not older than 6 months under the EU Visa Code (member-state checklists, e.g. the Czech MFA, state this word for word). China visa: within the last 6 months (photo requirements published by Chinese embassies and the COVA application). Canada passport: within the last 6 months, and the photographer writes the date on the back of the print (canada.ca). DV Lottery: within the last 6 months — and reusing the photo from a previous year\'s entry makes you ineligible. The UK is the strict outlier: GOV.UK requires a photo "taken in the last month", plus a brand-new photo for every new passport, even if your appearance has not changed.',
+      },
+      {
+        title: 'Do not confuse photo validity with passport validity',
+        body: 'The document and the photo run on different clocks. A US passport issued at age 16 or older is valid for 10 years (5 years under 16), but the photo you submit with a renewal must still be from the last 6 months — you cannot reuse the decade-old photo printed in your old passport. A valid passport never makes an old photo acceptable, and a fresh photo never extends an expiring passport.',
+      },
+      {
+        title: 'Retake early if your appearance changed',
+        body: 'Six months is the outer limit, not a guarantee. The US Department of State warns that if a photo does not reflect your current appearance — even if it is not older than 6 months — the embassy or consulate will request a new one. Major hairstyle changes, new facial hair, or significant weight change are all reasons to reshoot inside the window, and children\'s faces change faster still.',
+      },
+      {
+        title: 'Let SnapID track the 6-month window for you',
+        body: 'SnapID tracks your 6-month expiry date automatically: every photo you save carries its validity window, and the automatic 6-month validity reminder warns you before you submit an outdated photo. When the reminder fires, reshoot in a minute with the official template for your document — no studio visit, no guessing from file dates.',
+      },
+    ],
+    checklist: [
+      'Check the taken date before reusing any saved photo — most windows close at 6 months.',
+      'Applying for a UK passport? The window is the last month, not the last 6 months.',
+      'Never reuse last year\'s DV Lottery photo — the State Department makes reused entries ineligible.',
+      'Retake early after a big appearance change, even inside the 6-month window.',
+      'SnapID tracks your 6-month expiry date automatically, with a reminder before it lapses.',
+    ],
+    faqs: [
+      {
+        q: 'Does a passport photo expire?',
+        a: 'There is no printed expiry date, but acceptance windows act like one: most authorities only accept photos taken within the last 6 months, and the UK only within the last month. A photo older than the window is refused, so treat 6 months as its working expiry.',
+      },
+      {
+        q: 'Can I reuse the photo in my current passport when I renew?',
+        a: 'Almost never. A US passport is valid for 10 years, but the renewal photo must be taken within the last 6 months, so the photo in your old passport is far too old. The UK goes further: GOV.UK requires a new photo for every new passport, even if your appearance has not changed.',
+      },
+      {
+        q: 'Is a 5-month-old photo still OK if I look different now?',
+        a: 'Not necessarily. The US Department of State says that if your photo does not reflect your current appearance, the embassy or consulate will request a new photo — even when the photo is under 6 months old. If you have changed significantly, retake it.',
+      },
+      {
+        q: 'How does SnapID\'s expiry tracking work?',
+        a: 'SnapID tracks the 6-month validity window of your saved photo automatically and reminds you before the window lapses, so you never submit an outdated photo by mistake. When it is time, retake the photo in the app with the official template for the document you are applying for.',
+      },
+    ],
+  },
+  {
     slug: 'schengen-visa-photo',
     category: 'visas',
     badge: 'Visa • Europe (29 Countries)',
     shortTitle: 'Schengen Visa Photo (35×45 mm)',
-    title: 'Schengen Visa Photo Requirements for All 29 European Countries',
+    title: 'Schengen Visa Photo Requirements: 29 Countries',
     excerpt:
       'ICAO-compliant 35×45 mm photo rules for France, Germany, Italy, Spain, and all Schengen states: 70%–80% face coverage, light grey/white backdrop.',
     readTime: '3 min read',
@@ -362,7 +427,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'visas',
     badge: 'Visa • US DS-160 / DS-260',
     shortTitle: 'US Visa DS-160 Photo (≤240 KB)',
-    title: 'US Visa DS-160 Digital Photo Guide (600×600 px, ≤240 KB)',
+    title: 'US Visa DS-160 Photo Guide (600×600 px, ≤240 KB)',
     excerpt:
       'Pass the strict CEAC DS-160 photo validator on the first try: 1:1 square, 600×600 to 1200×1200 px, sRGB JPEG under 240 KB, pure white.',
     readTime: '3 min read',
@@ -456,7 +521,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'visas',
     badge: 'IDs • Custom Dimensions',
     shortTitle: 'Driver’s License & Custom ID Sizes',
-    title: 'Driver’s License, Student ID & Custom Photo Sizes (mm / in / px)',
+    title: 'Driver’s License & Custom ID Photo Sizes',
     excerpt:
       'Need 1×1 inch, 25×35 mm, 30×40 mm, or a specific pixel size for a work badge or exam portal? Set any custom dimension and DPI in SnapID.',
     readTime: '2 min read',
@@ -502,17 +567,17 @@ const EN_GUIDES: GuideItem[] = [
     slug: 'cvs-walgreens-4x6-print',
     category: 'printing',
     badge: 'Printing • Save $16+',
-    shortTitle: 'Print for $0.35 at CVS & Walgreens',
-    title: 'How to Print Passport Photos for $0.35 at CVS, Walgreens, or Walmart',
+    shortTitle: 'Print for Under $0.50 at CVS & Walgreens',
+    title: 'Print Passport Photos for Under $0.50',
     excerpt:
-      'Stop paying $16.99 for pharmacy passport photos. Export a 300 DPI 4×6 sheet with cut marks in SnapID and order a standard 4×6 print.',
+      'Stop paying $16.99–$17.99 for pharmacy passport photos. Export a 300 DPI 4×6 sheet with cut marks in SnapID and order a standard 4×6 print.',
     readTime: '3 min read',
     specPill: '4×6 in • 1800×1200 px',
     specs: [
       { label: 'Sheet Size', value: '4 × 6 inch (10 × 15 cm)' },
       { label: 'Resolution', value: '1800 × 1200 px @ 300 DPI' },
       { label: 'Copies / Sheet', value: '2 to 8 photos' },
-      { label: 'Typical Cost', value: '~$0.35 – $0.45 total' },
+      { label: 'Typical Cost', value: '$0.18–$0.42 per sheet' },
     ],
     steps: [
       {
@@ -521,7 +586,7 @@ const EN_GUIDES: GuideItem[] = [
       },
       {
         title: 'Order a regular "4×6 photo print" (not "Passport Photo")',
-        body: 'Open the CVS, Walgreens, or Walmart app/kiosk, select standard 4×6 print (around $0.35), and upload your saved sheet.',
+        body: 'Open the CVS, Walgreens, or Walmart app/kiosk, select standard 4×6 print ($0.18 at Walmart, $0.39 at Walgreens, $0.42 at CVS), and upload your saved sheet.',
       },
       {
         title: 'Turn off auto-crop or borderless zoom if prompted',
@@ -534,7 +599,7 @@ const EN_GUIDES: GuideItem[] = [
     ],
     checklist: [
       'Select glossy or matte photo paper (both are accepted by US & Schengen rules).',
-      'Always order a standard 4×6 print — not the $16.99 in-store passport service.',
+      'Always order a standard 4×6 print — not the $16.99–$17.99 in-store passport service.',
       'Check that "Fill / Auto-enhance" is disabled at the kiosk.',
       'Trim carefully along the outer crosshairs so no mark remains on the final photo.',
     ],
@@ -550,7 +615,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'printing',
     badge: 'Printing • Decision Guide',
     shortTitle: 'Digital vs 4×6 Print Sheet',
-    title: 'Digital Upload vs 4×6 Print Sheet: Which Passport Photo Do You Need?',
+    title: 'Digital vs Print Passport Photo: Which Do You Need?',
     excerpt:
       'Online portals need exact pixel and KB limits; in-person renewals need 300 DPI physical prints. SnapID exports both from one shot.',
     readTime: '2 min read',
@@ -587,7 +652,7 @@ const EN_GUIDES: GuideItem[] = [
     faqs: [
       {
         q: 'Can I print a passport photo on a home inkjet printer?',
-        a: 'Only if you use glossy/matte photo paper at 100% scale (no fit-to-page scaling). For best durability and color accuracy, a $0.35 retail 4×6 photo print is recommended.',
+        a: 'Only if you use glossy/matte photo paper at 100% scale (no fit-to-page scaling). For best durability and color accuracy, a retail 4×6 photo print (under $0.50) is recommended.',
       },
     ],
   },
@@ -596,7 +661,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'shooting',
     badge: 'Shooting • Remote Camera',
     shortTitle: 'Solo Shooting with Remote Shutter',
-    title: 'How to Take Your Own Passport Photo Solo Using Wireless Remote Camera',
+    title: 'Take Your Own Passport Photo Solo: Wireless Remote',
     excerpt:
       'Selfies at arm’s length distort your nose and fail proportion checks. Use SnapID’s local Wi-Fi remote camera to shoot solo at 1.5 m.',
     readTime: '3 min read',
@@ -643,7 +708,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'shooting',
     badge: 'Shooting • Optical Guide',
     shortTitle: '8 Reasons Photos Get Rejected',
-    title: '8 Common Reasons Passport Photos Get Rejected (and How to Fix Them)',
+    title: '8 Reasons Passport Photos Get Rejected — And Fixes',
     excerpt:
       'Master the 1.5 m distance rule, 20 cm wall gap, and front window lighting to avoid shadows, glare, tilted heads, and wide-angle distortion.',
     readTime: '4 min read',
@@ -690,7 +755,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'shooting',
     badge: 'Privacy • On-Device AI',
     shortTitle: 'Offline Hair-Level Cutout & Privacy',
-    title: 'On-Device Hair-Level Background Removal Without Uploading Your Face',
+    title: 'Hair-Level Background Removal, 100% On-Device',
     excerpt:
       'Most passport photo sites upload your biometric portrait to cloud servers. SnapID runs portrait segmentation and de-fringing 100% locally.',
     readTime: '3 min read',
@@ -736,26 +801,26 @@ const EN_GUIDES: GuideItem[] = [
     slug: 'home-vs-cvs-passport-photo',
     category: 'compare',
     badge: 'Compare • Cost & Quality',
-    shortTitle: 'SnapID vs CVS / Walgreens ($0.35 vs $16.99)',
-    title: 'SnapID at Home vs CVS / Walgreens In-Store Passport Photos',
+    shortTitle: 'SnapID vs CVS / Walgreens: Cost Compared',
+    title: 'SnapID at Home vs CVS & Walgreens Passport Photos',
     excerpt:
-      'Compare cost, retakes, digital files, and privacy between taking your passport photo at home with SnapID versus paying $16.99 in-store.',
+      'Compare cost, retakes, digital files, and privacy between taking your passport photo at home with SnapID versus paying $16.99–$17.99 in-store.',
     readTime: '3 min read',
-    specPill: '$0.35 vs $16.99',
+    specPill: 'Under $0.50 vs $16.99+',
     specs: [
-      { label: 'CVS / Walgreens', value: '$16.99 (2 prints only)' },
-      { label: 'SnapID + 4×6', value: '~$0.35 print + digital' },
+      { label: 'CVS / Walgreens', value: '$16.99–$17.99 (2 prints only)' },
+      { label: 'SnapID + 4×6', value: 'Under $0.50 print + digital' },
       { label: 'Retakes', value: 'Unlimited at home' },
-      { label: 'Global Specs', value: '181 specs (85 countries)' },
+      { label: 'Global Specs', value: '270+ specs (100+ countries)' },
     ],
     steps: [
       {
-        title: 'Price: $0.35 4×6 print vs $16.99 per person',
+        title: 'Price: under $0.50 a sheet vs $16.99+ per person',
         body: 'For a family of four, pharmacy passport booths cost nearly $70. Printing 4×6 sheets from SnapID costs under $2 total.',
       },
       {
         title: 'Digital + Print included together',
-        body: 'Many pharmacies charge extra for a digital copy or only provide US 2×2 prints. SnapID exports both digital and 4×6 sheets across 181 global specs.',
+        body: 'Many pharmacies charge extra for a digital copy or only provide US 2×2 prints. SnapID exports both digital and 4×6 sheets across 270+ global specs.',
       },
       {
         title: 'Unlimited retakes with live remote preview',
@@ -763,13 +828,13 @@ const EN_GUIDES: GuideItem[] = [
       },
       {
         title: 'When an in-store booth still makes sense',
-        body: 'If you need a commercial photographer’s physical back-stamp for a paper Canadian passport application, visit a studio; for almost all other passports and visas, SnapID + $0.35 print is faster and cheaper.',
+        body: 'If you need a commercial photographer’s physical back-stamp for a paper Canadian passport application, visit a studio; for almost all other passports and visas, SnapID + a sub-$0.50 print is faster and cheaper.',
       },
     ],
     checklist: [
       'Save $16+ per person on retail printing.',
       'Get both compliant digital uploads and 300 DPI 4×6 print sheets.',
-      '181 international templates (not just US 2×2).',
+      '270+ international templates (not just US 2×2).',
       '100% private on-device processing.',
     ],
     faqs: [
@@ -786,7 +851,7 @@ const ZH_CN_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
     badge: '护照 • 美国',
     shortTitle: '美国护照照片 (2×2 英寸)',
     title: '在家拍摄合规美国护照照片指南（2×2 英寸 / 51×51 mm）',
-    excerpt: '美国国务院官方标准：2×2 英寸、头部高度 1–1⅜ 英寸、纯白底、不可戴眼镜，支持 ≤240KB 电子版与 4×6 冲印排版。',
+    excerpt: '美国国务院官方标准：2×2 英寸、头部高度 1–1⅜ 英寸、纯白底、不可戴眼镜，支持电子版与 4×6 冲印排版。',
   },
   'uk-passport-photo': {
     badge: '护照 • 英国',
@@ -798,7 +863,7 @@ const ZH_CN_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
     badge: '护照与签证 • 中国',
     shortTitle: '中国护照与签证照 (33×48 mm)',
     title: '中国护照与中国领事 App / COVA 签证照片全攻略（33×48 mm）',
-    excerpt: '严格满足 33×48 mm、390–420 × 567–600 px、40–120 KB、纯白底、露双耳与深色上衣要求。',
+    excerpt: '严格满足 33×48 mm、354×472 至 420×560 px、40–120 KB、纯白底、露双耳与深色上衣要求。',
   },
   'canada-passport-photo': {
     badge: '护照 • 加拿大',
@@ -811,6 +876,12 @@ const ZH_CN_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
     shortTitle: '日本与韩国护照照 (35×45 mm)',
     title: '日本、韩国护照及签证照片规范指南（35×45 mm）',
     excerpt: '详解日韩 35×45 mm 头部占比（32–36 mm）、顶部留白与纯白底色合规要点。',
+  },
+  'passport-photo-validity': {
+    badge: '护照 • 照片时效',
+    shortTitle: '证件照有效期与 6 个月规则',
+    title: '证件照有效期多久？各国照片时效规则',
+    excerpt: '多数国家要求证件照为近 6 个月内拍摄，英国只认近 1 个月。SnapID 自动追踪 6 个月有效期并提醒你及时换新照。',
   },
   'schengen-visa-photo': {
     badge: '签证 • 欧洲申根 29 国',
@@ -838,8 +909,8 @@ const ZH_CN_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
   },
   'cvs-walgreens-4x6-print': {
     badge: '冲印 • 省下 $16+',
-    shortTitle: 'CVS / Walgreens $0.35 冲印攻略',
-    title: '如何在 CVS、Walgreens、Walmart 花 $0.35 冲印合规护照照',
+    shortTitle: 'CVS / Walgreens 低价冲印攻略',
+    title: '如何在 CVS、Walgreens、Walmart 花不到 $0.50 冲印护照照',
     excerpt: '用 SnapID 导出带外侧裁切十字标的 300 DPI 4×6 排版图，按普通 6 寸照片冲印即可。',
   },
   'digital-vs-print-passport-photo': {
@@ -870,7 +941,7 @@ const ZH_CN_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
     badge: '对比 • 成本与体验',
     shortTitle: 'SnapID 在家拍 vs 线下照相馆',
     title: '在家用 SnapID vs 去 CVS / 照相馆拍证件照全方位对比',
-    excerpt: '从单次成本（$0.35 vs $16.99）、重拍次数、电子版交付与全球 181 项规格全面对比。',
+    excerpt: '从单次成本（不到 $0.50 vs $16.99 起）、重拍次数、电子版交付与全球 270+ 项规格全面对比。',
   },
 };
 
@@ -879,7 +950,7 @@ const ZH_TW_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
     badge: '護照 • 美國',
     shortTitle: '美國護照照片 (2×2 吋)',
     title: '在家拍攝合規美國護照照片指南（2×2 吋 / 51×51 mm）',
-    excerpt: '美國國務院官方標準：2×2 吋、頭高 1–1⅜ 吋、純白底、不可戴眼鏡，支援 ≤240KB 電子檔與 4×6 沖洗排版。',
+    excerpt: '美國國務院官方標準：2×2 吋、頭高 1–1⅜ 吋、純白底、不可戴眼鏡，支援電子檔與 4×6 沖洗排版。',
   },
   'uk-passport-photo': {
     badge: '護照 • 英國',
@@ -891,7 +962,7 @@ const ZH_TW_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
     badge: '護照與簽證 • 中國',
     shortTitle: '中國護照與簽證照 (33×48 mm)',
     title: '中國護照與 COVA 簽證照片規格全攻略（33×48 mm）',
-    excerpt: '嚴格符合 33×48 mm、390–420 px、40–120 KB、純白底、露雙耳與深色上衣規定。',
+    excerpt: '嚴格符合 33×48 mm、354–420 × 472–560 px、40–120 KB、純白底、露雙耳與深色上衣規定。',
   },
   'canada-passport-photo': {
     badge: '護照 • 加拿大',
@@ -904,6 +975,12 @@ const ZH_TW_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
     shortTitle: '日本與韓國護照照 (35×45 mm)',
     title: '日本、韓國護照與簽證照片規範指南（35×45 mm）',
     excerpt: '詳解日韓 35×45 mm 頭部高度（32–36 mm）、頂部留白與純白背景要點。',
+  },
+  'passport-photo-validity': {
+    badge: '護照 • 照片時效',
+    shortTitle: '證件照效期與 6 個月規則',
+    title: '證件照效期多久？各國照片時效規則',
+    excerpt: '多數國家要求證件照為近 6 個月內拍攝，英國只認近 1 個月。SnapID 自動追蹤 6 個月效期並提醒你及時換新照。',
   },
   'schengen-visa-photo': {
     badge: '簽證 • 歐洲申根 29 國',
@@ -931,8 +1008,8 @@ const ZH_TW_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
   },
   'cvs-walgreens-4x6-print': {
     badge: '沖洗 • 省下 $16+',
-    shortTitle: 'CVS / Walgreens $0.35 沖洗攻略',
-    title: '如何在 CVS、Walgreens、Walmart 花 $0.35 沖洗合規護照照',
+    shortTitle: 'CVS / Walgreens 低價沖洗攻略',
+    title: '如何在 CVS、Walgreens、Walmart 花不到 $0.50 沖洗合規護照照',
     excerpt: '用 SnapID 匯出帶裁切十字標的 300 DPI 4×6 排版圖，以一般 4×6 照片沖洗即可。',
   },
   'digital-vs-print-passport-photo': {
@@ -963,7 +1040,7 @@ const ZH_TW_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
     badge: '比較 • 成本與體驗',
     shortTitle: 'SnapID 在家拍 vs 相館',
     title: '在家用 SnapID vs 去 CVS / 相館拍證件照全方位比較',
-    excerpt: '從費用（$0.35 vs $16.99）、重拍自由度、電子檔交付與全球 181 項規格完整比較。',
+    excerpt: '從費用（不到 $0.50 vs $16.99 起）、重拍自由度、電子檔交付與全球 270+ 項規格完整比較。',
   },
 };
 
@@ -972,13 +1049,19 @@ const JA_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
     badge: 'パスポート • アメリカ',
     shortTitle: '米国パスポート写真 (2×2インチ)',
     title: '自宅で撮るアメリカパスポート写真ガイド（2×2インチ）',
-    excerpt: '米国務省公式規格：2×2インチ、白背景、眼鏡不可。電子申請（≤240KB）と4×6プリントに対応。',
+    excerpt: '米国務省公式規格：2×2インチ、白背景、眼鏡不可。電子申請と4×6プリントに対応。',
   },
   'japan-korea-passport-photo': {
     badge: 'パスポート • 日本・韓国',
     shortTitle: '日本・韓国パスポート (35×45mm)',
     title: '日本・韓国パスポート証明写真の公式規格（35×45mm）',
     excerpt: '頭頂から顎まで34±2mm、上部余白4±2mm、無地白背景。マイナポータル電子申請やプリントに対応。',
+  },
+  'passport-photo-validity': {
+    badge: 'パスポート • 写真の有効期限',
+    shortTitle: '証明写真の有効期限（6か月ルール）',
+    title: '証明写真の有効期限は？各国の6か月ルール',
+    excerpt: '多くの国では証明写真は6か月以内に撮影したものが必要で、英国は1か月以内です。SnapIDは6か月の有効期限を自動で追跡し、期限前にリマインドします。',
   },
   'schengen-visa-photo': {
     badge: 'ビザ • 欧州シェンゲン',
@@ -1005,13 +1088,19 @@ const KO_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
     badge: '여권 • 미국',
     shortTitle: '미국 여권 사진 (2×2 인치)',
     title: '집에서 찍는 미국 여권 사진 규격 가이드 (2×2 인치)',
-    excerpt: '미국 국무부 공식 규격: 2×2 인치, 흰색 배경, 안경 금지. 온라인 제출(≤240KB) 및 4×6 인화 지원.',
+    excerpt: '미국 국무부 공식 규격: 2×2 인치, 흰색 배경, 안경 금지. 온라인 제출 및 4×6 인화 지원.',
   },
   'japan-korea-passport-photo': {
     badge: '여권 • 한국·일본',
     shortTitle: '한국·일본 여권 사진 (35×45mm)',
     title: '한국·일본 여권 및 비자 사진 공식 규격 (35×45mm)',
     excerpt: '가로 35mm × 세로 45mm, 머리 길이 32~36mm, 순백색 배경. 정부24 온라인 신청 및 인화 완벽 대응.',
+  },
+  'passport-photo-validity': {
+    badge: '여권 • 사진 유효 기간',
+    shortTitle: '증명사진 유효 기간 (6개월 규칙)',
+    title: '증명사진 유효 기간은? 나라별 6개월 규칙',
+    excerpt: '대부분의 나라는 최근 6개월 이내에 찍은 사진을 요구하고, 영국은 1개월 이내만 인정합니다. SnapID는 6개월 유효 기간을 자동으로 추적해 만료 전에 알려줍니다.',
   },
   'schengen-visa-photo': {
     badge: '비자 • 유럽 솅겐',
