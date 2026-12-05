@@ -1,0 +1,52 @@
+# SnapID
+
+> SnapID is an iPhone and iPad app that makes compliant passport, visa, and ID photos at home: pick an official template, shoot or import a portrait, change the background on-device, run a compliance checklist, and export a digital file or a 4×6 print sheet.
+
+- Website: https://snapid.ldtiger.com/
+- App Store: https://apps.apple.com/us/app/snapid-passport-photo-id/id6838270628 (China: https://apps.apple.com/cn/app/%E9%9A%8F%E6%8B%8D%E8%AF%81%E4%BB%B6%E7%85%A7-%E4%B8%80%E5%AF%B8%E4%BA%8C%E5%AF%B8%E6%8A%A4%E7%85%A7%E7%AD%BE%E8%AF%81%E7%94%B5%E5%AD%90%E7%85%A7%E6%8D%A2%E5%BA%99%E8%89%B2%E5%88%B6%E4%BD%9C/id6838270628)
+- Developer: Liudahu Technology (Shenzhen) Co., Ltd.
+- Category: Photo & Video. Age rating: 4+. Size: 31.8 MB. Current version: 1.1.
+
+## What it does
+
+- 270+ official document templates across 100+ countries: US Passport & Visa (2×2 in), Green Card / USCIS, DV Lottery, Schengen Visa, UK, Canada, Japan, China, driver's license, plus custom dimensions in mm, inches, or pixels at 300 DPI.
+- Take a new photo with guided framing, import one from the photo library, or use a second phone or browser on the same local Wi-Fi as a live wireless monitor and remote shutter.
+- Aligns head-to-chin proportions and replaces the background with official solid colors (pure white, off-white, light gray, blue, or red), all on-device.
+- Pre-export compliance checklist: dimensions, head ratio, background color, and pose requirements.
+- Exports single digital photos for online applications or 4×6 inch print sheets with crop marks for AirPrint or local photo printing.
+
+## Pricing
+
+- Free to download. SnapID Pro is an auto-renewable subscription at $1.99/week or $29.99/year (US App Store prices, checked Dec 6, 2026) and unlocks HD exporting, sharing, and printing. Prices are shown in the app before purchase; manage or cancel anytime in Apple Account settings.
+
+## Requirements
+
+- iPhone or iPad with iOS 16.0 or later.
+- Photo requirements vary by issuing authority and may change over time; final acceptance is determined by the relevant authority.
+
+## Privacy
+
+- 100% on-device: no account required and no cloud uploads. Portrait segmentation and image processing happen locally on the iPhone or iPad. The wireless remote preview stays on the local Wi-Fi network.
+
+## Languages
+
+The site is available in 9 languages: English (https://snapid.ldtiger.com/), Japanese (/ja/), Korean (/ko/), Spanish (/es/), German (/de/), French (/fr/), Portuguese (/pt-br/), Traditional Chinese (/zh-tw/), Simplified Chinese (/zh-cn/).
+
+## Guides
+
+- US Passport Photo at Home (2×2 in): Rules & Steps: https://snapid.ldtiger.com/guides/us-passport-photo/
+- UK Passport Photo Requirements (35×45 mm): https://snapid.ldtiger.com/guides/uk-passport-photo/
+- China Passport & Visa Photo Specs (33×48 mm): https://snapid.ldtiger.com/guides/china-passport-visa-photo/
+- Canada Passport & PR Photo Requirements (50×70 mm): https://snapid.ldtiger.com/guides/canada-passport-photo/
+- Japan & South Korea Passport Photo Rules (35×45 mm): https://snapid.ldtiger.com/guides/japan-korea-passport-photo/
+- How Long Is a Passport Photo Valid?: https://snapid.ldtiger.com/guides/passport-photo-validity/
+- Schengen Visa Photo Requirements: 29 Countries: https://snapid.ldtiger.com/guides/schengen-visa-photo/
+- US Visa DS-160 Photo Guide (600×600 px, ≤240 KB): https://snapid.ldtiger.com/guides/us-visa-ds160-photo/
+- US Green Card (I-485) & DV Lottery Photo Checklist: https://snapid.ldtiger.com/guides/green-card-dv-lottery-photo/
+- Driver's License & Custom ID Photo Sizes: https://snapid.ldtiger.com/guides/drivers-license-id-photo/
+- Print Passport Photos for Under $0.50: https://snapid.ldtiger.com/guides/cvs-walgreens-4x6-print/
+- Digital vs Print Passport Photo: Which Do You Need?: https://snapid.ldtiger.com/guides/digital-vs-print-passport-photo/
+- Take Your Own Passport Photo Solo: Wireless Remote: https://snapid.ldtiger.com/guides/wireless-remote-shutter/
+- 8 Reasons Passport Photos Get Rejected — And Fixes: https://snapid.ldtiger.com/guides/avoid-passport-photo-rejection/
+- Hair-Level Background Removal, 100% On-Device: https://snapid.ldtiger.com/guides/offline-privacy-background-removal/
+- SnapID at Home vs CVS & Walgreens Passport Photos: https://snapid.ldtiger.com/guides/home-vs-cvs-passport-photo/
