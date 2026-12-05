@@ -3,9 +3,10 @@ import '../styles/global.css';
 import {
   LOCALES,
   SITE_URL,
-  APP_STORE_URL,
+  APP_STORE_CN_URL,
   PRIVACY_URL,
   TERMS_URL,
+  getAppStoreUrl,
   getLocaleMeta,
   localePath,
   type LocaleCode,
@@ -25,6 +26,7 @@ const meta = getLocaleMeta(locale);
 const ui = getUiCopy(locale);
 const canonical = `${SITE_URL}${localePath(locale, subPath)}`;
 const homeHref = localePath(locale, '/');
+const appStoreHref = getAppStoreUrl(locale);
 ---
 
 <!doctype html>
@@ -86,7 +88,7 @@ const homeHref = localePath(locale, '/');
           <a href={`${homeHref}#guides`}>{ui.navGuides}</a>
           <a class="hide-m" href={`${homeHref}#how`}>{ui.navHow}</a>
           <a class="hide-m" href={`${homeHref}#pricing`}>{ui.navPricing}</a>
-          <a class="btn btn-dark" href={APP_STORE_URL} rel="noopener" target="_blank">
+          <a class="btn btn-dark" href={appStoreHref} data-appstore-link rel="noopener" target="_blank">
             {ui.navGetApp}
           </a>
           <details class="lang-switcher">
@@ -132,7 +134,8 @@ const homeHref = localePath(locale, '/');
           </a>
           {' · '}
           <a
-            href={APP_STORE_URL}
+            href={appStoreHref}
+            data-appstore-link
             rel="noopener"
             style="font-weight:700;color:var(--brand-dark)"
             target="_blank"
@@ -143,7 +146,7 @@ const homeHref = localePath(locale, '/');
       </div>
     </footer>
 
-    <script is:inline>
+    <script is:inline define:vars={{ cnStoreUrl: APP_STORE_CN_URL }}>
       document.querySelectorAll('.lang-menu a[data-lang]').forEach(function (el) {
         el.addEventListener('click', function () {
           try {
@@ -151,6 +154,25 @@ const homeHref = localePath(locale, '/');
           } catch (_) {}
         });
       });
+      (function () {
+        try {
+          var lang = (navigator.language || '').toLowerCase();
+          var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+          var isCnUser =
+            lang === 'zh-cn' ||
+            lang === 'zh-hans' ||
+            lang.startsWith('zh-hans-') ||
+            tz === 'Asia/Shanghai' ||
+            tz === 'Asia/Chongqing' ||
+            tz === 'Asia/Harbin' ||
+            tz === 'Asia/Urumqi';
+          if (isCnUser) {
+            document.querySelectorAll('a[data-appstore-link]').forEach(function (a) {
+              a.setAttribute('href', cnStoreUrl);
+            });
+          }
+        } catch (_) {}
+      })();
     </script>
   </body>
 </html>

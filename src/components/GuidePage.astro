@@ -1,8 +1,8 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import {
-  APP_STORE_URL,
   SITE_URL,
+  getAppStoreUrl,
   localePath,
   type LocaleCode,
 } from '../i18n/locales';
@@ -24,6 +24,7 @@ const related = getRelatedGuides(locale, slug, 3);
 const subPath = `/guides/${slug}`;
 const pageUrl = `${SITE_URL}${localePath(locale, subPath)}`;
 const homeHref = localePath(locale, '/');
+const appStoreHref = getAppStoreUrl(locale);
 
 const softwareSchema = {
   '@context': 'https://schema.org',
@@ -32,7 +33,7 @@ const softwareSchema = {
   applicationCategory: 'PhotoAndVideoApplication',
   operatingSystem: 'iOS 16 or later',
   url: pageUrl,
-  downloadUrl: APP_STORE_URL,
+  downloadUrl: appStoreHref,
   description: guide.excerpt,
 };
 
@@ -139,7 +140,7 @@ const faqSchema = {
         <h2>{ui.calloutTitle}</h2>
         <p>{ui.calloutDesc}</p>
       </div>
-      <a class="btn btn-gold" href={APP_STORE_URL} rel="noopener" target="_blank">
+      <a class="btn btn-gold" href={appStoreHref} data-appstore-link rel="noopener" target="_blank">
         {ui.ctaDownloadNow}
       </a>
     </div>
