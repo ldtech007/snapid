@@ -68,6 +68,14 @@ export interface UiCopy {
   footerPrivacy: string;
   footerTerms: string;
   footerDownload: string;
+  footerMoreApps: string;
+  footerAppSublive: string;
+  footerAppTmirror: string;
+  footerAppShrinkkit: string;
+  footerAppBrowserCast: string;
+  footerAppFinderx: string;
+  footerAppStudFinder: string;
+  footerAppTools: string;
 }
 
 const EN: UiCopy = {
@@ -214,6 +222,14 @@ const EN: UiCopy = {
   footerPrivacy: 'Privacy Policy',
   footerTerms: 'Terms of Service',
   footerDownload: 'Download on the App Store',
+  footerMoreApps: "More apps",
+  footerAppSublive: "SubLive — live subtitles for any video",
+  footerAppTmirror: "TMirror — mirror your iPhone to the Tesla screen",
+  footerAppShrinkkit: "ShrinkKit — compress videos on iPhone",
+  footerAppBrowserCast: "Screen Mirroring: Browser Cast — mirror iPhone to any browser",
+  footerAppFinderx: "FinderX — right-click new file on Mac Finder",
+  footerAppStudFinder: "Stud Finder — find studs & metal in walls",
+  footerAppTools: "Subtitle tools — convert & merge SRT/VTT/ASS subtitles",
 };
 
 const ZH_CN: UiCopy = {
@@ -360,6 +376,14 @@ const ZH_CN: UiCopy = {
   footerPrivacy: '隐私政策',
   footerTerms: '服务条款',
   footerDownload: '前往 App Store 下载',
+  footerMoreApps: "其他 App",
+  footerAppSublive: "SubLive — 任何视频的实时字幕",
+  footerAppTmirror: "TMirror — 把 iPhone 投到特斯拉屏幕",
+  footerAppShrinkkit: "ShrinkKit — 在 iPhone 上压缩视频",
+  footerAppBrowserCast: "Screen Mirroring: Browser Cast — 把 iPhone 投到浏览器",
+  footerAppFinderx: "FinderX — Mac Finder 右键新建文件",
+  footerAppStudFinder: "Stud Finder — 找墙内的立柱与金属",
+  footerAppTools: "字幕工具 — SRT/VTT/ASS 字幕转换与合并",
 };
 
 const ZH_TW: UiCopy = {
@@ -397,6 +421,14 @@ const ZH_TW: UiCopy = {
   footerPrivacy: '隱私權政策',
   footerTerms: '服務條款',
   footerDownload: '前往 App Store 下載',
+  footerMoreApps: "其他 App",
+  footerAppSublive: "SubLive — 任何影片的即時字幕",
+  footerAppTmirror: "TMirror — 把 iPhone 投到特斯拉螢幕",
+  footerAppShrinkkit: "ShrinkKit — 在 iPhone 上壓縮影片",
+  footerAppBrowserCast: "Screen Mirroring: Browser Cast — 把 iPhone 投到瀏覽器",
+  footerAppFinderx: "FinderX — Mac Finder 右鍵新增檔案",
+  footerAppStudFinder: "Stud Finder — 找牆內的立柱與金屬",
+  footerAppTools: "字幕工具 — SRT/VTT/ASS 字幕轉換與合併",
 };
 
 const JA: UiCopy = {
@@ -443,6 +475,14 @@ const JA: UiCopy = {
   footerPrivacy: 'プライバシーポリシー',
   footerTerms: '利用規約',
   footerDownload: 'App Storeでダウンロード',
+  footerMoreApps: "その他のアプリ",
+  footerAppSublive: "SubLive — あらゆる動画にリアルタイム字幕",
+  footerAppTmirror: "TMirror — iPhoneをテスラの画面にミラーリング",
+  footerAppShrinkkit: "ShrinkKit — iPhoneで動画を圧縮",
+  footerAppBrowserCast: "Screen Mirroring: Browser Cast — iPhoneをブラウザにミラーリング",
+  footerAppFinderx: "FinderX — MacのFinderで右クリック新規ファイル",
+  footerAppStudFinder: "Stud Finder — 壁の中の柱・金属を探す",
+  footerAppTools: "字幕ツール — SRT/VTT/ASS字幕の変換・結合",
 };
 
 const KO: UiCopy = {
@@ -489,6 +529,14 @@ const KO: UiCopy = {
   footerPrivacy: '개인정보 처리방침',
   footerTerms: '이용약관',
   footerDownload: 'App Store에서 다운로드',
+  footerMoreApps: "다른 앱",
+  footerAppSublive: "SubLive — 모든 동영상 실시간 자막",
+  footerAppTmirror: "TMirror — iPhone을 테슬라 화면에 미러링",
+  footerAppShrinkkit: "ShrinkKit — iPhone에서 동영상 압축",
+  footerAppBrowserCast: "Screen Mirroring: Browser Cast — iPhone을 브라우저에 미러링",
+  footerAppFinderx: "FinderX — Mac Finder 우클릭 새 파일",
+  footerAppStudFinder: "Stud Finder — 벽 속 기둥·금속 찾기",
+  footerAppTools: "자막 도구 — SRT/VTT/ASS 자막 변환·병합",
 };
 
 const ES: UiCopy = {
@@ -535,6 +583,14 @@ const ES: UiCopy = {
   footerPrivacy: 'Política de privacidad',
   footerTerms: 'Términos de servicio',
   footerDownload: 'Descargar en App Store',
+  footerMoreApps: "Más apps",
+  footerAppSublive: "SubLive — subtítulos en vivo para cualquier video",
+  footerAppTmirror: "TMirror — refleja tu iPhone en la pantalla del Tesla",
+  footerAppShrinkkit: "ShrinkKit — comprime videos en el iPhone",
+  footerAppBrowserCast: "Screen Mirroring: Browser Cast — refleja el iPhone en cualquier navegador",
+  footerAppFinderx: "FinderX — archivo nuevo con clic derecho en Finder",
+  footerAppStudFinder: "Stud Finder — encuentra montantes y metal en paredes",
+  footerAppTools: "Herramientas de subtítulos — convierte y une subtítulos SRT/VTT/ASS",
 };
 
 const DE: UiCopy = {
@@ -581,6 +637,14 @@ const DE: UiCopy = {
   footerPrivacy: 'Datenschutz',
   footerTerms: 'Nutzungsbedingungen',
   footerDownload: 'Im App Store laden',
+  footerMoreApps: "Weitere Apps",
+  footerAppSublive: "SubLive — Live-Untertitel für jedes Video",
+  footerAppTmirror: "TMirror — iPhone auf den Tesla-Bildschirm spiegeln",
+  footerAppShrinkkit: "ShrinkKit — Videos auf dem iPhone komprimieren",
+  footerAppBrowserCast: "Screen Mirroring: Browser Cast — iPhone in jeden Browser spiegeln",
+  footerAppFinderx: "FinderX — neue Datei per Rechtsklick im Mac Finder",
+  footerAppStudFinder: "Stud Finder — Ständer & Metall in Wänden finden",
+  footerAppTools: "Untertitel-Tools — SRT/VTT/ASS-Untertitel konvertieren & zusammenführen",
 };
 
 const FR: UiCopy = {
@@ -627,6 +691,14 @@ const FR: UiCopy = {
   footerPrivacy: 'Confidentialité',
   footerTerms: 'Conditions d’utilisation',
   footerDownload: 'Télécharger sur l’App Store',
+  footerMoreApps: "Autres apps",
+  footerAppSublive: "SubLive — sous-titres en direct pour toute vidéo",
+  footerAppTmirror: "TMirror — affichez votre iPhone sur l’écran Tesla",
+  footerAppShrinkkit: "ShrinkKit — compressez vos vidéos sur iPhone",
+  footerAppBrowserCast: "Screen Mirroring: Browser Cast — affichez l’iPhone dans un navigateur",
+  footerAppFinderx: "FinderX — nouveau fichier au clic droit dans le Finder",
+  footerAppStudFinder: "Stud Finder — trouvez montants et métal dans les murs",
+  footerAppTools: "Outils de sous-titres — convertir et fusionner des sous-titres SRT/VTT/ASS",
 };
 
 const PT_BR: UiCopy = {
@@ -673,6 +745,14 @@ const PT_BR: UiCopy = {
   footerPrivacy: 'Política de Privacidade',
   footerTerms: 'Termos de Uso',
   footerDownload: 'Baixar na App Store',
+  footerMoreApps: "Outros apps",
+  footerAppSublive: "SubLive — legendas ao vivo para qualquer vídeo",
+  footerAppTmirror: "TMirror — espelhe o iPhone na tela do Tesla",
+  footerAppShrinkkit: "ShrinkKit — comprima vídeos no iPhone",
+  footerAppBrowserCast: "Screen Mirroring: Browser Cast — espelhe o iPhone em qualquer navegador",
+  footerAppFinderx: "FinderX — novo arquivo com clique direito no Finder",
+  footerAppStudFinder: "Stud Finder — encontre montantes e metal nas paredes",
+  footerAppTools: "Ferramentas de legendas — converta e una legendas SRT/VTT/ASS",
 };
 
 const UI_MAP: Record<LocaleCode, UiCopy> = {
