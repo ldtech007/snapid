@@ -62,6 +62,7 @@ export const GUIDE_SLUGS = [
   'avoid-passport-photo-rejection',
   'offline-privacy-background-removal',
   'home-vs-cvs-passport-photo',
+  'baby-passport-photo-at-home',
 ] as const;
 
 export type GuideSlug = (typeof GUIDE_SLUGS)[number];
@@ -847,6 +848,61 @@ const EN_GUIDES: GuideItem[] = [
       },
     ],
   },
+  {
+    slug: 'baby-passport-photo-at-home',
+    category: 'shooting',
+    badge: 'Shooting • Babies & Newborns',
+    shortTitle: 'Baby Passport Photo at Home',
+    title: 'Baby Passport Photo at Home: White-Sheet Setup That Works',
+    excerpt:
+      'Lay your baby on a plain white sheet, shoot from directly above, and crop to the official 2×2 in size — no studio, no hands or pacifier in frame.',
+    readTime: '3 min read',
+    specPill: '2×2 in • White sheet',
+    specs: [
+      { label: 'Print Size', value: '2 × 2 in (51 × 51 mm), same as adults' },
+      { label: 'Head Height', value: '1 to 1⅜ in (25–35 mm), chin to crown' },
+      { label: 'Background', value: 'Plain white or off-white sheet' },
+      { label: 'Taken Within', value: 'Last 6 months' },
+    ],
+    steps: [
+      {
+        title: 'Spread a plain white sheet and smooth every wrinkle',
+        body: 'Lay a plain white or off-white sheet on a bed or the floor. The US Department of State explicitly allows laying a baby on a sheet, or covering a car seat with one, because babies cannot stand against a wall. Wrinkles and shadows on the sheet are the most common reason baby photos get rejected, so pull it taut.',
+      },
+      {
+        title: 'Pick a calm moment and remove anything covering the face',
+        body: 'Shoot right after a feed and a nap, when your baby is relaxed and alert. Take off hats and headbands, remove the pacifier, and keep hands, toys, and your own face out of the frame — the baby must be the only person in the photo.',
+      },
+      {
+        title: 'Shoot from directly above in soft window light',
+        body: 'Position the phone straight above your baby’s face, about an arm’s length away, near a window but out of direct sun. Turn the flash off to avoid red-eye and harsh shadows. A rolled towel under the sheet can cradle the head so it stays facing the camera.',
+      },
+      {
+        title: 'Crop and check in SnapID, then export print or digital',
+        body: 'Open the best shot in SnapID, choose your country’s passport template (for example US Passport 2×2 in), and let it level the face, size the head to 1–1⅜ in, and clean up the background on-device. Export a 4×6 print sheet or a digital JPEG, and retake as many times as you need — babies rarely cooperate on the first try.',
+      },
+    ],
+    checklist: [
+      'Plain white or off-white background with no wrinkles, shadows, or patterns.',
+      'Face fully visible: no pacifier, hat, hands, or toys covering it.',
+      'Head centered and sized 1–1⅜ in from chin to top of head (US size).',
+      'Photo taken within the last 6 months — babies change fast, so do not reuse an older shot.',
+    ],
+    faqs: [
+      {
+        q: 'Can a baby’s eyes be closed in a passport photo?',
+        a: 'For infants, the US Department of State accepts eyes that are partly or even fully closed, especially for newborns. Aim for open eyes when you can, but a sleepy newborn photo is not automatically rejected. Older children must have both eyes open.',
+      },
+      {
+        q: 'Can I hold my baby up for the passport photo?',
+        a: 'Your face and hands must not appear in the photo. Laying the baby on a white sheet, or propping them in a car seat covered with a white sheet, keeps the background plain and keeps you out of frame.',
+      },
+      {
+        q: 'Is the baby passport photo size different from an adult’s?',
+        a: 'No. A US baby passport photo is the same 2×2 inches (51×51 mm) as an adult’s, with the head measuring 1 to 1⅜ inches. Other countries use their own sizes — pick the matching template in SnapID before you crop.',
+      },
+    ],
+  },
 ];
 
 const ZH_CN_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -1579,6 +1635,58 @@ const ZH_CN_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       {
         q: '在家拍的护照照片合法被接受吗？',
         a: '接受。美国国务院、HM Passport Office（英国）、申根领事馆和大多数国家明确接受在家拍摄的照片，只要符合官方的尺寸、光线和背景规格。',
+      },
+    ],
+  },
+  'baby-passport-photo-at-home': {
+    badge: '拍摄 • 婴儿与新生儿',
+    shortTitle: '在家拍婴儿护照照片',
+    title: '在家给婴儿拍护照照片：白床单平躺拍法',
+    excerpt: '把宝宝平放在纯白床单上、从正上方俯拍，再裁成官方 2×2 英寸尺寸——不用去照相馆，画面里不能有手和安抚奶嘴。',
+    readTime: '3 分钟阅读',
+    specPill: '2×2 in • 白床单',
+    specs: [
+      { label: '冲印尺寸', value: '2 × 2 英寸（51 × 51 mm），与成人相同' },
+      { label: '头部高度', value: '1 至 1⅜ 英寸（25–35 mm），下巴到头顶' },
+      { label: '背景', value: '纯白或米白床单' },
+      { label: '拍摄时间', value: '最近 6 个月内' },
+    ],
+    steps: [
+      {
+        title: '铺平纯白床单，拉平每一道褶皱',
+        body: '在床上或地板上铺一张纯白或米白床单。美国国务院明确允许把婴儿平放在床单上拍，或用床单盖住安全座椅再拍，因为婴儿没法靠墙站立。床单上的褶皱和阴影是婴儿照片被退回的最常见原因，务必拉平绷紧。',
+      },
+      {
+        title: '挑宝宝状态好的时候，拿掉遮脸的东西',
+        body: '在喂奶和小睡之后拍，宝宝最放松也最清醒。摘掉帽子和发带，拿掉安抚奶嘴，手、玩具和你自己的脸都不能入镜——照片里只能有宝宝一个人。',
+      },
+      {
+        title: '在柔和的窗边光下从正上方俯拍',
+        body: '把手机举到宝宝脸的正上方，距离约一臂，靠近窗户但避开直射阳光。关掉闪光灯，避免红眼和生硬的阴影。在床单下垫一条卷起的毛巾托住头部，让脸保持朝向镜头。',
+      },
+      {
+        title: '在 SnapID 里裁切检查，导出冲印版或电子版',
+        body: '把拍得最好的一张导入 SnapID，选择对应国家的护照模板（例如美国护照 2×2 英寸），它会在端侧校正面部、把头部尺寸调整到 1–1⅜ 英寸并清理背景。导出 4×6 冲印排版或电子版 JPEG；宝宝很少一次配合，重拍多少次都可以。',
+      },
+    ],
+    checklist: [
+      '纯白或米白背景，没有褶皱、阴影和图案。',
+      '面部完全露出：没有安抚奶嘴、帽子、手或玩具遮挡。',
+      '头部居中，下巴到头顶 1–1⅜ 英寸（美国尺寸）。',
+      '照片为最近 6 个月内拍摄——婴儿变化快，不要用旧照片。',
+    ],
+    faqs: [
+      {
+        q: '婴儿护照照片可以闭着眼睛吗？',
+        a: '可以。美国国务院接受婴儿（尤其是新生儿）眼睛半闭甚至完全闭合的照片。能睁眼尽量睁眼，但新生儿睡着的照片不会被自动退回；大一点的孩子则必须双眼睁开。',
+      },
+      {
+        q: '可以抱着宝宝拍护照照片吗？',
+        a: '你的脸和手不能出现在照片里。把宝宝平放在白床单上，或放在盖了白床单的安全座椅里，既能保持背景纯净，也能让你不入镜。',
+      },
+      {
+        q: '婴儿护照照片尺寸和成人一样吗？',
+        a: '一样。美国婴儿护照照片同样是 2×2 英寸（51×51 mm），头部高度 1 至 1⅜ 英寸。其他国家尺寸不同，裁切前先在 SnapID 里选对模板。',
       },
     ],
   },
@@ -2317,6 +2425,58 @@ const ZH_TW_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       },
     ],
   },
+  'baby-passport-photo-at-home': {
+    badge: '拍攝 • 嬰兒與新生兒',
+    shortTitle: '在家拍嬰兒護照照片',
+    title: '在家幫嬰兒拍護照照片：白床單平躺拍法',
+    excerpt: '把寶寶平放在純白床單上、從正上方俯拍，再裁成官方 2×2 吋尺寸——不用去照相館，畫面裡不能有手和安撫奶嘴。',
+    readTime: '3 分鐘閱讀',
+    specPill: '2×2 in • 白床單',
+    specs: [
+      { label: '沖印尺寸', value: '2 × 2 吋（51 × 51 mm），與成人相同' },
+      { label: '頭部高度', value: '1 至 1⅜ 吋（25–35 mm），下巴到頭頂' },
+      { label: '背景', value: '純白或米白床單' },
+      { label: '拍攝時間', value: '最近 6 個月內' },
+    ],
+    steps: [
+      {
+        title: '鋪平純白床單，拉平每一道皺褶',
+        body: '在床上或地板上鋪一張純白或米白床單。美國國務院明確允許把嬰兒平放在床單上拍，或用床單蓋住安全座椅再拍，因為嬰兒沒辦法靠牆站立。床單上的皺褶和陰影是嬰兒照片被退回的最常見原因，務必拉平繃緊。',
+      },
+      {
+        title: '挑寶寶狀態好的時候，拿掉遮臉的東西',
+        body: '在餵奶和小睡之後拍，寶寶最放鬆也最清醒。摘掉帽子和髮帶，拿掉安撫奶嘴，手、玩具和你自己的臉都不能入鏡——照片裡只能有寶寶一個人。',
+      },
+      {
+        title: '在柔和的窗邊光下從正上方俯拍',
+        body: '把手機舉到寶寶臉的正上方，距離約一臂，靠近窗戶但避開直射陽光。關掉閃光燈，避免紅眼和生硬的陰影。在床單下墊一條捲起的毛巾托住頭部，讓臉保持朝向鏡頭。',
+      },
+      {
+        title: '在 SnapID 裡裁切檢查，匯出沖印版或電子版',
+        body: '把拍得最好的一張匯入 SnapID，選擇對應國家的護照模板（例如美國護照 2×2 吋），它會在裝置端校正面部、把頭部尺寸調整到 1–1⅜ 吋並清理背景。匯出 4×6 沖印排版或電子版 JPEG；寶寶很少一次配合，重拍多少次都可以。',
+      },
+    ],
+    checklist: [
+      '純白或米白背景，沒有皺褶、陰影和圖案。',
+      '面部完全露出：沒有安撫奶嘴、帽子、手或玩具遮擋。',
+      '頭部置中，下巴到頭頂 1–1⅜ 吋（美國尺寸）。',
+      '照片為最近 6 個月內拍攝——嬰兒變化快，不要用舊照片。',
+    ],
+    faqs: [
+      {
+        q: '嬰兒護照照片可以閉著眼睛嗎？',
+        a: '可以。美國國務院接受嬰兒（尤其是新生兒）眼睛半閉甚至完全閉合的照片。能睜眼盡量睜眼，但新生兒睡著的照片不會被自動退回；大一點的孩子則必須雙眼睜開。',
+      },
+      {
+        q: '可以抱著寶寶拍護照照片嗎？',
+        a: '你的臉和手不能出現在照片裡。把寶寶平放在白床單上，或放在蓋了白床單的安全座椅裡，既能保持背景純淨，也能讓你不入鏡。',
+      },
+      {
+        q: '嬰兒護照照片尺寸和成人一樣嗎？',
+        a: '一樣。美國嬰兒護照照片同樣是 2×2 吋（51×51 mm），頭部高度 1 至 1⅜ 吋。其他國家尺寸不同，裁切前先在 SnapID 裡選對模板。',
+      },
+    ],
+  },
 };
 
 const JA_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -3049,6 +3209,58 @@ const JA_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       {
         q: '自宅で撮ったパスポート写真は法的に認められますか？',
         a: 'はい。米国務省、HM Passport Office（英国）、シェンゲン領事館、そしてほとんどの国では、公式のサイズ、明るさ、背景の規格を満たしていれば自宅で撮った写真を明示的に認めています。',
+      },
+    ],
+  },
+  'baby-passport-photo-at-home': {
+    badge: '撮影 • 赤ちゃん・新生児',
+    shortTitle: '自宅で赤ちゃんのパスポート写真',
+    title: '赤ちゃんのパスポート写真を自宅で：白いシーツに寝かせる撮り方',
+    excerpt: '赤ちゃんを真っ白なシーツに寝かせ、真上から撮影して公式の2×2インチに切り抜く方法。写真館不要、手やおしゃぶりは写さないのがポイントです。',
+    readTime: '3分で読めます',
+    specPill: '2×2 in • 白いシーツ',
+    specs: [
+      { label: 'プリントサイズ', value: '2 × 2インチ（51 × 51 mm）、大人と同じ' },
+      { label: '頭の高さ', value: '1〜1⅜インチ（25–35 mm）、あごから頭頂まで' },
+      { label: '背景', value: '無地の白またはオフホワイトのシーツ' },
+      { label: '撮影時期', value: '直近6か月以内' },
+    ],
+    steps: [
+      {
+        title: '白いシーツを敷き、しわをすべて伸ばす',
+        body: 'ベッドや床に無地の白またはオフホワイトのシーツを敷きます。米国国務省は、赤ちゃんは壁の前に立てないため、シーツに寝かせたり、チャイルドシートにシーツをかけたりして撮ることを認めています。シーツのしわや影は差し戻しの最大の原因なので、ピンと張ってください。',
+      },
+      {
+        title: '機嫌のいいタイミングを選び、顔を隠すものを外す',
+        body: '授乳と昼寝のあとが、赤ちゃんが落ち着いて目覚めている狙い目です。帽子やヘアバンド、おしゃぶりを外し、手・おもちゃ・自分の顔が写らないようにします。写真に写っていいのは赤ちゃんだけです。',
+      },
+      {
+        title: '柔らかい窓の光で、真上から撮影する',
+        body: 'スマホを赤ちゃんの顔の真上、腕の長さほど離して構え、直射日光を避けて窓の近くで撮ります。フラッシュは切って赤目と強い影を防ぎましょう。シーツの下に丸めたタオルを入れると頭が安定し、顔がカメラを向きやすくなります。',
+      },
+      {
+        title: 'SnapIDで切り抜き・チェックして書き出す',
+        body: '一番よく撮れた1枚をSnapIDで開き、申請国のパスポートテンプレート（例：米国パスポート2×2インチ）を選びます。顔の傾き補正、頭のサイズ調整（1〜1⅜インチ）、背景の整理を端末内で行えます。4×6プリントシートかデジタルJPEGを書き出せます。赤ちゃんが一度で協力してくれることは少ないので、何度でも撮り直してください。',
+      },
+    ],
+    checklist: [
+      '無地の白またはオフホワイト背景で、しわ・影・柄がない。',
+      '顔全体が見える：おしゃぶり、帽子、手、おもちゃで隠れていない。',
+      '頭が中央にあり、あごから頭頂まで1〜1⅜インチ（米国サイズ）。',
+      '直近6か月以内に撮影——赤ちゃんはすぐ変わるので古い写真は使わない。',
+    ],
+    faqs: [
+      {
+        q: '赤ちゃんのパスポート写真は目を閉じていてもいいですか？',
+        a: '乳児の場合、米国国務省は目が半分閉じていたり、完全に閉じていたりしても受け付けます（特に新生児）。開いているに越したことはありませんが、眠った新生児の写真が自動的に差し戻されることはありません。もう少し大きい子どもは両目を開ける必要があります。',
+      },
+      {
+        q: '赤ちゃんを抱っこしてパスポート写真を撮ってもいいですか？',
+        a: 'あなたの顔や手が写ってはいけません。白いシーツに寝かせるか、白いシーツをかけたチャイルドシートに座らせると、背景が無地になり、あなたも写り込みません。',
+      },
+      {
+        q: '赤ちゃんのパスポート写真のサイズは大人と違いますか？',
+        a: '同じです。米国の赤ちゃん用パスポート写真も2×2インチ（51×51 mm）で、頭の高さは1〜1⅜インチです。国によってサイズが異なるので、切り抜く前にSnapIDで合うテンプレートを選んでください。',
       },
     ],
   },
@@ -3787,6 +3999,58 @@ const KO_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       },
     ],
   },
+  'baby-passport-photo-at-home': {
+    badge: '촬영 • 아기·신생아',
+    shortTitle: '집에서 아기 여권사진 찍기',
+    title: '집에서 아기 여권사진 찍기: 흰 시트에 눕혀 찍는 방법',
+    excerpt: '아기를 새하얀 시트에 눕히고 바로 위에서 촬영한 뒤 공식 2×2인치 크기로 자르는 방법. 사진관 없이, 손이나 공갈젖꼭지는 화면에 넣지 않는 것이 핵심입니다.',
+    readTime: '3분 읽기',
+    specPill: '2×2 in • 흰 시트',
+    specs: [
+      { label: '인쇄 크기', value: '2 × 2인치(51 × 51 mm), 성인과 동일' },
+      { label: '머리 높이', value: '1~1⅜인치(25–35 mm), 턱부터 정수리까지' },
+      { label: '배경', value: '무늬 없는 흰색 또는 오프화이트 시트' },
+      { label: '촬영 시기', value: '최근 6개월 이내' },
+    ],
+    steps: [
+      {
+        title: '흰 시트를 깔고 주름을 모두 펴기',
+        body: '침대나 바닥에 무늬 없는 흰색 또는 오프화이트 시트를 깝니다. 미국 국무부는 아기가 벽 앞에 설 수 없으므로 시트에 눕히거나 카시트에 시트를 덮어 찍는 것을 허용합니다. 시트의 주름과 그림자는 반려의 가장 큰 원인이니 팽팽하게 당겨 주세요.',
+      },
+      {
+        title: '컨디션 좋은 때를 골라 얼굴을 가리는 것 치우기',
+        body: '수유와 낮잠 직후가 아기가 차분하고 깨어 있는 최적의 시간입니다. 모자와 머리띠, 공갈젖꼭지를 빼고 손·장난감·내 얼굴이 화면에 들어가지 않게 하세요. 사진 속에는 아기만 있어야 합니다.',
+      },
+      {
+        title: '부드러운 창가 빛에서 바로 위에서 촬영하기',
+        body: '휴대폰을 아기 얼굴 바로 위, 팔 길이 정도 떨어뜨려 들고 직사광선을 피해 창가에서 찍습니다. 플래시는 꺼서 적목과 강한 그림자를 막으세요. 시트 아래에 돌돌 만 수건을 넣으면 머리가 안정되어 얼굴이 카메라를 향하기 쉽습니다.',
+      },
+      {
+        title: 'SnapID에서 자르고 확인한 뒤 내보내기',
+        body: '가장 잘 나온 사진을 SnapID에서 열고 신청 국가의 여권 템플릿(예: 미국 여권 2×2인치)을 선택하세요. 얼굴 기울기 보정, 머리 크기 조정(1~1⅜인치), 배경 정리를 기기 안에서 처리합니다. 4×6 인쇄 시트나 디지털 JPEG로 내보낼 수 있습니다. 아기가 한 번에 협조하는 경우는 드무니 몇 번이고 다시 찍으세요.',
+      },
+    ],
+    checklist: [
+      '무늬 없는 흰색 또는 오프화이트 배경, 주름·그림자·무늬 없음.',
+      '얼굴 전체가 보임: 공갈젖꼭지, 모자, 손, 장난감으로 가려지지 않음.',
+      '머리가 중앙에 있고 턱부터 정수리까지 1~1⅜인치(미국 크기).',
+      '최근 6개월 이내 촬영 — 아기는 금방 변하니 오래된 사진은 쓰지 않기.',
+    ],
+    faqs: [
+      {
+        q: '아기 여권사진은 눈을 감고 있어도 되나요?',
+        a: '영아의 경우 미국 국무부는 눈이 반쯤 감겼거나 완전히 감긴 사진도 받아줍니다(특히 신생아). 눈을 뜨고 있으면 더 좋지만, 잠든 신생아 사진이 자동으로 반려되지는 않습니다. 더 큰 아이는 두 눈을 모두 떠야 합니다.',
+      },
+      {
+        q: '아기를 안고 여권사진을 찍어도 되나요?',
+        a: '내 얼굴과 손이 사진에 나오면 안 됩니다. 흰 시트에 눕히거나 흰 시트를 덮은 카시트에 앉히면 배경이 깔끔해지고 나도 화면에 들어가지 않습니다.',
+      },
+      {
+        q: '아기 여권사진 크기는 성인과 다른가요?',
+        a: '같습니다. 미국 아기 여권사진도 2×2인치(51×51 mm)이며 머리 높이는 1~1⅜인치입니다. 나라마다 크기가 다르니 자르기 전에 SnapID에서 맞는 템플릿을 고르세요.',
+      },
+    ],
+  },
 };
 
 const ES_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -4519,6 +4783,58 @@ const ES_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       {
         q: '¿Se aceptan legalmente las fotos de pasaporte hechas en casa?',
         a: 'Sí. El Departamento de Estado de EE. UU., HM Passport Office (Reino Unido), los consulados Schengen y la mayoría de países aceptan expresamente las fotos hechas en casa siempre que cumplan las especificaciones oficiales de tamaño, iluminación y fondo.',
+      },
+    ],
+  },
+  'baby-passport-photo-at-home': {
+    badge: 'Foto • Bebés y recién nacidos',
+    shortTitle: 'Foto de pasaporte de bebé en casa',
+    title: 'Foto de pasaporte de bebé en casa: sobre una sábana blanca',
+    excerpt: 'Tumba a tu bebé sobre una sábana blanca lisa, fotografía desde justo encima y recorta al tamaño oficial de 2×2 pulgadas, sin estudio y sin manos ni chupete en el encuadre.',
+    readTime: '3 min de lectura',
+    specPill: '2×2 in • Sábana blanca',
+    specs: [
+      { label: 'Tamaño de impresión', value: '2 × 2 pulgadas (51 × 51 mm), igual que adultos' },
+      { label: 'Altura de la cabeza', value: '1 a 1⅜ pulgadas (25–35 mm), de la barbilla a la coronilla' },
+      { label: 'Fondo', value: 'Sábana blanca o blanquecina lisa' },
+      { label: 'Antigüedad', value: 'Últimos 6 meses' },
+    ],
+    steps: [
+      {
+        title: 'Extiende una sábana blanca y alisa todas las arrugas',
+        body: 'Coloca una sábana blanca o blanquecina lisa sobre la cama o el suelo. El Departamento de Estado de EE. UU. permite expresamente tumbar al bebé sobre una sábana, o cubrir con una la silla del coche, porque los bebés no pueden mantenerse de pie contra una pared. Las arrugas y sombras en la sábana son la causa más común de rechazo, así que ténsala bien.',
+      },
+      {
+        title: 'Elige un momento tranquilo y retira lo que tape la cara',
+        body: 'Fotografía justo después de comer y dormir una siesta, cuando el bebé está relajado y despierto. Quita gorros y diademas, retira el chupete y mantén fuera del encuadre las manos, los juguetes y tu propia cara: el bebé debe ser la única persona en la foto.',
+      },
+      {
+        title: 'Fotografía desde justo encima con luz suave de ventana',
+        body: 'Coloca el teléfono justo encima de la cara del bebé, a un brazo de distancia, cerca de una ventana pero sin sol directo. Apaga el flash para evitar ojos rojos y sombras duras. Una toalla enrollada bajo la sábana puede sujetar la cabeza para que mire a la cámara.',
+      },
+      {
+        title: 'Recorta y comprueba en SnapID, y exporta para imprimir o en digital',
+        body: 'Abre la mejor foto en SnapID, elige la plantilla de pasaporte de tu país (por ejemplo, pasaporte de EE. UU. 2×2 pulgadas) y deja que nivele la cara, ajuste la cabeza a 1–1⅜ pulgadas y limpie el fondo en el propio dispositivo. Exporta una hoja 4×6 para imprimir o un JPEG digital, y repite las veces que haga falta: los bebés rara vez cooperan a la primera.',
+      },
+    ],
+    checklist: [
+      'Fondo blanco o blanquecino liso, sin arrugas, sombras ni estampados.',
+      'Cara totalmente visible: sin chupete, gorro, manos ni juguetes tapándola.',
+      'Cabeza centrada y de 1 a 1⅜ pulgadas de la barbilla a la coronilla (tamaño de EE. UU.).',
+      'Foto de los últimos 6 meses: los bebés cambian rápido, no reutilices una antigua.',
+    ],
+    faqs: [
+      {
+        q: '¿Puede un bebé salir con los ojos cerrados en la foto del pasaporte?',
+        a: 'En el caso de los lactantes, el Departamento de Estado de EE. UU. acepta ojos parcial o incluso totalmente cerrados, sobre todo en recién nacidos. Intenta que los tenga abiertos, pero una foto de un recién nacido dormido no se rechaza automáticamente. Los niños mayores deben tener ambos ojos abiertos.',
+      },
+      {
+        q: '¿Puedo sujetar a mi bebé en brazos para la foto del pasaporte?',
+        a: 'Tu cara y tus manos no deben aparecer en la foto. Tumbar al bebé sobre una sábana blanca, o sentarlo en una silla de coche cubierta con una sábana blanca, mantiene el fondo liso y te deja fuera del encuadre.',
+      },
+      {
+        q: '¿El tamaño de la foto de pasaporte de un bebé es distinto al de un adulto?',
+        a: 'No. La foto de pasaporte de un bebé en EE. UU. mide las mismas 2×2 pulgadas (51×51 mm), con la cabeza de 1 a 1⅜ pulgadas. Otros países usan tamaños propios: elige la plantilla correspondiente en SnapID antes de recortar.',
       },
     ],
   },
@@ -5257,6 +5573,58 @@ const DE_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       },
     ],
   },
+  'baby-passport-photo-at-home': {
+    badge: 'Aufnahme • Babys & Neugeborene',
+    shortTitle: 'Baby-Passfoto zu Hause',
+    title: 'Baby-Passfoto zu Hause: auf einem weißen Laken fotografieren',
+    excerpt: 'Lege dein Baby auf ein glattes weißes Laken, fotografiere von direkt oben und schneide auf das offizielle Maß 2×2 Zoll zu – ohne Studio, ohne Hände oder Schnuller im Bild.',
+    readTime: '3 Min. Lesezeit',
+    specPill: '2×2 in • Weißes Laken',
+    specs: [
+      { label: 'Druckgröße', value: '2 × 2 Zoll (51 × 51 mm), wie bei Erwachsenen' },
+      { label: 'Kopfhöhe', value: '1 bis 1⅜ Zoll (25–35 mm), Kinn bis Scheitel' },
+      { label: 'Hintergrund', value: 'Glattes weißes oder gebrochen weißes Laken' },
+      { label: 'Aufnahmezeitpunkt', value: 'Innerhalb der letzten 6 Monate' },
+    ],
+    steps: [
+      {
+        title: 'Weißes Laken ausbreiten und jede Falte glätten',
+        body: 'Lege ein glattes weißes oder gebrochen weißes Laken auf Bett oder Boden. Das US-Außenministerium erlaubt ausdrücklich, ein Baby auf ein Laken zu legen oder einen Kindersitz mit einem Laken abzudecken, weil Babys nicht an einer Wand stehen können. Falten und Schatten auf dem Laken sind der häufigste Ablehnungsgrund – ziehe es also straff.',
+      },
+      {
+        title: 'Ruhigen Moment wählen und alles vom Gesicht entfernen',
+        body: 'Fotografiere direkt nach dem Füttern und einem Nickerchen, wenn dein Baby entspannt und wach ist. Nimm Mützen und Haarbänder ab, entferne den Schnuller und halte Hände, Spielzeug und dein eigenes Gesicht aus dem Bild – das Baby muss die einzige Person auf dem Foto sein.',
+      },
+      {
+        title: 'Von direkt oben im weichen Fensterlicht fotografieren',
+        body: 'Halte das Handy direkt über das Gesicht deines Babys, etwa eine Armlänge entfernt, nahe am Fenster, aber ohne direkte Sonne. Schalte den Blitz aus, um rote Augen und harte Schatten zu vermeiden. Ein gerolltes Handtuch unter dem Laken kann den Kopf stützen, damit er zur Kamera zeigt.',
+      },
+      {
+        title: 'In SnapID zuschneiden, prüfen und exportieren',
+        body: 'Öffne die beste Aufnahme in SnapID, wähle die Passvorlage deines Landes (z. B. US-Pass 2×2 Zoll) und lass die App das Gesicht ausrichten, den Kopf auf 1–1⅜ Zoll skalieren und den Hintergrund auf dem Gerät bereinigen. Exportiere ein 4×6-Druckblatt oder ein digitales JPEG und wiederhole so oft wie nötig – Babys kooperieren selten beim ersten Versuch.',
+      },
+    ],
+    checklist: [
+      'Glatter weißer oder gebrochen weißer Hintergrund ohne Falten, Schatten oder Muster.',
+      'Gesicht vollständig sichtbar: kein Schnuller, keine Mütze, Hände oder Spielzeug davor.',
+      'Kopf zentriert und 1–1⅜ Zoll vom Kinn bis zum Scheitel (US-Maß).',
+      'Foto aus den letzten 6 Monaten – Babys verändern sich schnell, kein altes Bild wiederverwenden.',
+    ],
+    faqs: [
+      {
+        q: 'Darf ein Baby auf dem Passfoto die Augen geschlossen haben?',
+        a: 'Bei Säuglingen akzeptiert das US-Außenministerium teilweise oder sogar vollständig geschlossene Augen, besonders bei Neugeborenen. Offene Augen sind besser, aber ein schlafendes Neugeborenes wird nicht automatisch abgelehnt. Ältere Kinder müssen beide Augen offen haben.',
+      },
+      {
+        q: 'Darf ich mein Baby für das Passfoto hochhalten?',
+        a: 'Dein Gesicht und deine Hände dürfen nicht auf dem Foto erscheinen. Das Baby auf ein weißes Laken zu legen oder in einen mit weißem Laken abgedeckten Kindersitz zu setzen, hält den Hintergrund glatt und dich aus dem Bild.',
+      },
+      {
+        q: 'Ist das Baby-Passfoto anders groß als das eines Erwachsenen?',
+        a: 'Nein. Ein US-Baby-Passfoto misst dieselben 2×2 Zoll (51×51 mm), mit einer Kopfhöhe von 1 bis 1⅜ Zoll. Andere Länder haben eigene Maße – wähle vor dem Zuschneiden die passende Vorlage in SnapID.',
+      },
+    ],
+  },
 };
 
 const FR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -5992,6 +6360,58 @@ const FR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       },
     ],
   },
+  'baby-passport-photo-at-home': {
+    badge: 'Prise de vue • Bébés et nouveau-nés',
+    shortTitle: 'Photo de passeport de bébé à la maison',
+    title: 'Photo de passeport de bébé à la maison : sur un drap blanc',
+    excerpt: 'Allongez votre bébé sur un drap blanc uni, photographiez juste au-dessus et recadrez au format officiel 2×2 pouces, sans studio, sans mains ni tétine dans le cadre.',
+    readTime: '3 min de lecture',
+    specPill: '2×2 in • Drap blanc',
+    specs: [
+      { label: "Format d'impression", value: '2 × 2 pouces (51 × 51 mm), comme les adultes' },
+      { label: 'Hauteur de la tête', value: '1 à 1⅜ pouce (25–35 mm), du menton au sommet' },
+      { label: 'Fond', value: 'Drap blanc ou blanc cassé uni' },
+      { label: 'Ancienneté', value: 'Moins de 6 mois' },
+    ],
+    steps: [
+      {
+        title: 'Étalez un drap blanc et lissez tous les plis',
+        body: "Posez un drap blanc ou blanc cassé uni sur le lit ou le sol. Le département d'État américain autorise expressément d'allonger un bébé sur un drap, ou de couvrir un siège auto d'un drap, car les bébés ne peuvent pas tenir debout contre un mur. Les plis et les ombres sur le drap sont la cause de refus la plus fréquente : tendez-le bien.",
+      },
+      {
+        title: 'Choisissez un moment calme et dégagez le visage',
+        body: "Photographiez juste après un repas et une sieste, quand votre bébé est détendu et éveillé. Retirez bonnets et bandeaux, enlevez la tétine et gardez les mains, les jouets et votre propre visage hors du cadre : le bébé doit être la seule personne sur la photo.",
+      },
+      {
+        title: 'Photographiez juste au-dessus, en lumière douce de fenêtre',
+        body: "Placez le téléphone juste au-dessus du visage de votre bébé, à environ un bras de distance, près d'une fenêtre mais sans soleil direct. Coupez le flash pour éviter les yeux rouges et les ombres dures. Une serviette roulée sous le drap peut soutenir la tête pour qu'elle reste face à l'appareil.",
+      },
+      {
+        title: 'Recadrez et vérifiez dans SnapID, puis exportez',
+        body: "Ouvrez la meilleure photo dans SnapID, choisissez le modèle de passeport de votre pays (par exemple passeport américain 2×2 pouces) et laissez l'app redresser le visage, ajuster la tête à 1–1⅜ pouce et nettoyer le fond sur l'appareil. Exportez une planche 4×6 à imprimer ou un JPEG numérique, et recommencez autant que nécessaire : les bébés coopèrent rarement du premier coup.",
+      },
+    ],
+    checklist: [
+      'Fond blanc ou blanc cassé uni, sans plis, ombres ni motifs.',
+      'Visage entièrement visible : ni tétine, ni bonnet, ni mains, ni jouets devant.',
+      'Tête centrée, de 1 à 1⅜ pouce du menton au sommet (format américain).',
+      'Photo de moins de 6 mois : les bébés changent vite, ne réutilisez pas une ancienne photo.',
+    ],
+    faqs: [
+      {
+        q: "Un bébé peut-il avoir les yeux fermés sur sa photo de passeport ?",
+        a: "Pour les nourrissons, le département d'État américain accepte des yeux partiellement, voire complètement fermés, surtout chez les nouveau-nés. Visez des yeux ouverts si possible, mais une photo de nouveau-né endormi n'est pas refusée automatiquement. Les enfants plus grands doivent avoir les deux yeux ouverts.",
+      },
+      {
+        q: 'Puis-je tenir mon bébé dans les bras pour la photo de passeport ?',
+        a: "Votre visage et vos mains ne doivent pas apparaître sur la photo. Allonger le bébé sur un drap blanc, ou l'installer dans un siège auto couvert d'un drap blanc, garde un fond uni et vous laisse hors du cadre.",
+      },
+      {
+        q: "La photo de passeport d'un bébé a-t-elle une autre taille que celle d'un adulte ?",
+        a: "Non. Aux États-Unis, la photo de passeport d'un bébé mesure les mêmes 2×2 pouces (51×51 mm), avec une tête de 1 à 1⅜ pouce. Les autres pays ont leurs propres formats : choisissez le modèle correspondant dans SnapID avant de recadrer.",
+      },
+    ],
+  },
 };
 
 const PT_BR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -6724,6 +7144,58 @@ const PT_BR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       {
         q: 'Fotos de passaporte tiradas em casa são aceitas legalmente?',
         a: 'Sim. O US Department of State, o HM Passport Office (UK), os consulados Schengen e a maioria dos países aceitam explicitamente fotos tiradas em casa, desde que atendam às especificações oficiais de tamanho, iluminação e fundo.',
+      },
+    ],
+  },
+  'baby-passport-photo-at-home': {
+    badge: 'Foto • Bebês e recém-nascidos',
+    shortTitle: 'Foto de passaporte de bebê em casa',
+    title: 'Foto de passaporte de bebê em casa: sobre um lençol branco',
+    excerpt: 'Deite seu bebê sobre um lençol branco liso, fotografe bem de cima e recorte no tamanho oficial de 2×2 polegadas, sem estúdio e sem mãos ou chupeta no enquadramento.',
+    readTime: '3 min de leitura',
+    specPill: '2×2 in • Lençol branco',
+    specs: [
+      { label: 'Tamanho de impressão', value: '2 × 2 polegadas (51 × 51 mm), igual ao de adultos' },
+      { label: 'Altura da cabeça', value: '1 a 1⅜ polegada (25–35 mm), do queixo ao topo' },
+      { label: 'Fundo', value: 'Lençol branco ou off-white liso' },
+      { label: 'Foto tirada', value: 'Nos últimos 6 meses' },
+    ],
+    steps: [
+      {
+        title: 'Estenda um lençol branco e alise todas as dobras',
+        body: 'Coloque um lençol branco ou off-white liso sobre a cama ou o chão. O Departamento de Estado dos EUA permite expressamente deitar o bebê sobre um lençol, ou cobrir a cadeirinha do carro com um, porque bebês não conseguem ficar em pé encostados na parede. Dobras e sombras no lençol são a causa mais comum de recusa, então estique bem.',
+      },
+      {
+        title: 'Escolha um momento calmo e tire o que cobre o rosto',
+        body: 'Fotografe logo depois de mamar e tirar uma soneca, quando o bebê está relaxado e acordado. Tire gorros e faixas, remova a chupeta e mantenha mãos, brinquedos e o seu rosto fora do enquadramento: o bebê deve ser a única pessoa na foto.',
+      },
+      {
+        title: 'Fotografe bem de cima, com luz suave da janela',
+        body: 'Posicione o celular bem acima do rosto do bebê, a cerca de um braço de distância, perto da janela mas sem sol direto. Desligue o flash para evitar olhos vermelhos e sombras duras. Uma toalha enrolada sob o lençol pode apoiar a cabeça para ela ficar voltada para a câmera.',
+      },
+      {
+        title: 'Recorte e confira no SnapID, depois exporte',
+        body: 'Abra a melhor foto no SnapID, escolha o modelo de passaporte do seu país (por exemplo, passaporte dos EUA 2×2 polegadas) e deixe o app nivelar o rosto, ajustar a cabeça para 1–1⅜ polegada e limpar o fundo no próprio aparelho. Exporte uma folha 4×6 para imprimir ou um JPEG digital, e repita quantas vezes precisar: bebês raramente cooperam de primeira.',
+      },
+    ],
+    checklist: [
+      'Fundo branco ou off-white liso, sem dobras, sombras ou estampas.',
+      'Rosto totalmente visível: sem chupeta, gorro, mãos ou brinquedos cobrindo.',
+      'Cabeça centralizada, de 1 a 1⅜ polegada do queixo ao topo (tamanho dos EUA).',
+      'Foto dos últimos 6 meses: bebês mudam rápido, não reutilize uma antiga.',
+    ],
+    faqs: [
+      {
+        q: 'O bebê pode estar de olhos fechados na foto do passaporte?',
+        a: 'Para bebês, o Departamento de Estado dos EUA aceita olhos parcial ou até totalmente fechados, principalmente em recém-nascidos. Tente olhos abertos quando der, mas a foto de um recém-nascido dormindo não é recusada automaticamente. Crianças maiores precisam estar com os dois olhos abertos.',
+      },
+      {
+        q: 'Posso segurar meu bebê no colo para a foto do passaporte?',
+        a: 'Seu rosto e suas mãos não podem aparecer na foto. Deitar o bebê sobre um lençol branco, ou acomodá-lo numa cadeirinha coberta com lençol branco, mantém o fundo liso e você fora do enquadramento.',
+      },
+      {
+        q: 'O tamanho da foto de passaporte de bebê é diferente do de adulto?',
+        a: 'Não. Nos EUA, a foto de passaporte de bebê tem as mesmas 2×2 polegadas (51×51 mm), com a cabeça de 1 a 1⅜ polegada. Outros países usam tamanhos próprios: escolha o modelo correspondente no SnapID antes de recortar.',
       },
     ],
   },
