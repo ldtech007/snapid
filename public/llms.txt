@@ -50,3 +50,4 @@ The site is available in 9 languages: English (https://snapid.ldtiger.com/), Jap
 - 8 Reasons Passport Photos Get Rejected — And Fixes: https://snapid.ldtiger.com/guides/avoid-passport-photo-rejection/
 - Hair-Level Background Removal, 100% On-Device: https://snapid.ldtiger.com/guides/offline-privacy-background-removal/
 - SnapID at Home vs CVS & Walgreens Passport Photos: https://snapid.ldtiger.com/guides/home-vs-cvs-passport-photo/
+- Baby Passport Photo at Home: White-Sheet Setup That Works: https://snapid.ldtiger.com/guides/baby-passport-photo-at-home/
