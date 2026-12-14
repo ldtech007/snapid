@@ -63,6 +63,7 @@ export const GUIDE_SLUGS = [
   'offline-privacy-background-removal',
   'home-vs-cvs-passport-photo',
   'baby-passport-photo-at-home',
+  'india-passport-photo-size',
 ] as const;
 
 export type GuideSlug = (typeof GUIDE_SLUGS)[number];
@@ -903,6 +904,61 @@ const EN_GUIDES: GuideItem[] = [
       },
     ],
   },
+  {
+    slug: 'india-passport-photo-size',
+    category: 'passports',
+    badge: 'Passport \u2022 India',
+    shortTitle: 'India Passport Photo Size',
+    title: 'India Passport Photo Size: 630\u00d7810 Upload vs 2\u00d72 in Print',
+    excerpt:
+      'It depends on where you apply: ICAO upload 630\u00d7810 px with the face filling 80\u201385% on plain white, a 2\u00d72 in (51\u00d751 mm) print at missions abroad, and no photo to bring at a Passport Seva Kendra in India.',
+    readTime: '3 min read',
+    specPill: '630\u00d7810 px \u2022 White bg',
+    specs: [
+      { label: 'Digital Upload', value: '630 \u00d7 810 px, face 80\u201385% of frame' },
+      { label: 'Print Abroad / OCI / Visa', value: '51 \u00d7 51 mm (2 \u00d7 2 in), head 25\u201335 mm' },
+      { label: 'Background', value: 'Plain white; wear dark clothing' },
+      { label: 'At a PSK in India', value: 'Photo taken at the counter' },
+    ],
+    steps: [
+      {
+        title: 'Check your route first \u2014 the size follows it',
+        body: 'Since September 2025, passport applications ask for an ICAO-compliant photo: missions abroad require uploading a 630\u00d7810 px image with your face filling 80\u201385% of the frame on a plain white background. Indian missions and VFS checklists abroad still ask many applicants for a printed 2\u00d72 in (51\u00d751 mm) photo, and OCI and Indian visa photos remain 51\u00d751 mm. At a Passport Seva Kendra in India, staff photograph you at the counter, so adults usually bring no photo at all. Always confirm on your own mission or VFS checklist before printing.',
+      },
+      {
+        title: 'Shoot against plain white in a dark top, glasses off',
+        body: 'Stand facing soft window light with a plain white wall behind you and wear a dark-coloured top \u2014 white or light clothing blends into the background and is a common rejection. Take glasses off: the ICAO guideline asks for glasses to be removed to avoid reflections. Keep a neutral expression, mouth closed, both eyes open and looking straight at the camera; head coverings are only allowed for religious reasons and must leave the full face visible.',
+      },
+      {
+        title: 'Crop to the exact size in SnapID',
+        body: 'Open the shot in SnapID and pick the matching size \u2014 630\u00d7810 px for the upload, or 51\u00d751 mm for a print \u2014 using a built-in template or custom mm/px dimensions. Let it level your eyes, size the face to fill the frame as required, and clean the background to plain white on-device. For the upload, keep the face large (80\u201385%); a small face in a big frame is the classic ICAO rejection.',
+      },
+      {
+        title: 'Export, then re-check before you submit',
+        body: 'Export the digital JPEG for upload or a 4\u00d76 print sheet for the printed photo. Before submitting, zoom in once: no shadows on the face or wall, no glare, hair not covering the eyes, and the background evenly white corner to corner. If anything looks off, retake at home rather than risking a rejected application.',
+      },
+    ],
+    checklist: [
+      'Right size for your route: 630\u00d7810 px upload, or 51\u00d751 mm print abroad / OCI / visa.',
+      'Plain white background, dark clothing, no shadows or patterns.',
+      'Glasses off, neutral expression, mouth closed, both eyes open.',
+      'Face fills 80\u201385% of the upload frame; head 25\u201335 mm on a 2\u00d72 in print.',
+    ],
+    faqs: [
+      {
+        q: 'Is an Indian passport photo 2\u00d72 inches or 35\u00d745 mm?',
+        a: 'Both sizes appear, for different routes. The ICAO upload is a 630\u00d7810 px portrait image (the 35\u00d745 mm ratio), missions abroad and OCI/visa applications use a 2\u00d72 in (51\u00d751 mm) print, and paper forms in India have used 35\u00d745 mm. Follow the checklist for the exact place you apply.',
+      },
+      {
+        q: 'Can I wear glasses in an Indian passport photo?',
+        a: 'Take them off. The Passport Seva ICAO guideline asks applicants to remove glasses to avoid reflections, and glare over the eyes is grounds for rejection even with clear lenses.',
+      },
+      {
+        q: 'Do I need to bring a photo to a Passport Seva Kendra?',
+        a: 'Usually not: at a PSK or Post Office PSK in India your photo is captured at the counter with your fingerprints. Young children and some categories are exceptions, so check your appointment instructions.',
+      },
+    ],
+  },
 ];
 
 const ZH_CN_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -1688,6 +1744,37 @@ const ZH_CN_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
         q: '婴儿护照照片尺寸和成人一样吗？',
         a: '一样。美国婴儿护照照片同样是 2×2 英寸（51×51 mm），头部高度 1 至 1⅜ 英寸。其他国家尺寸不同，裁切前先在 SnapID 里选对模板。',
       },
+    ],
+  },
+  'india-passport-photo-size': {
+    badge: '护照 \u2022 印度',
+    shortTitle: '印度护照照片尺寸',
+    title: '印度护照照片尺寸：630\u00d7810 上传版与 2\u00d72 英寸打印版',
+    excerpt: '看申请渠道：ICAO 上传版 630\u00d7810 px、脸部占画面 80\u201385%、纯白底；海外使领馆打印版 2\u00d72 英寸（51\u00d751 mm）；在印度 Passport Seva Kendra 现场拍照、无需自带。',
+    readTime: '3 分钟阅读',
+    specPill: '630\u00d7810 px \u2022 白底',
+    specs: [
+      { label: '电子上传', value: '630 \u00d7 810 px，脸部占 80\u201385%' },
+      { label: '海外打印 / OCI / 签证', value: '51 \u00d7 51 mm（2 \u00d7 2 英寸），头部 25\u201335 mm' },
+      { label: '背景', value: '纯白；穿深色衣服' },
+      { label: '印度境内 PSK', value: '柜台现场拍照' },
+    ],
+    steps: [
+      { title: '先确认申请渠道，尺寸跟着渠道走', body: '2025 年 9 月起护照申请要求 ICAO 合规照片：海外使领馆要求上传 630\u00d7810 px、脸部占画面 80\u201385%、纯白底的照片；不少海外使领馆与 VFS 清单仍要求打印版 2\u00d72 英寸（51\u00d751 mm），OCI 与印度签证照片也仍是 51\u00d751 mm。在印度境内 Passport Seva Kendra，工作人员会在柜台拍照，成人一般无需自带照片。打印前务必核对你所申请使领馆或 VFS 的清单。' },
+      { title: '纯白墙前穿深色上衣，摘掉眼镜拍', body: '面对柔和的窗光、背靠纯白墙，穿深色上衣——白色或浅色衣服会和背景融在一起，是常见拒因。摘掉眼镜：ICAO 指南要求摘镜以避免反光。表情自然、闭嘴、双眼睁开直视镜头；头巾等遮盖仅限宗教原因，且须露出完整面部。' },
+      { title: '在 SnapID 裁到准确尺寸', body: '在 SnapID 打开照片，选对应尺寸——上传版 630\u00d7810 px、打印版 51\u00d751 mm——可用内置模板或自定义 mm/px 尺寸。它会调平双眼、按要求放大脸部，并在端侧把背景清理成纯白。上传版脸要够大（80\u201385%），脸太小是 ICAO 审核最典型的拒因。' },
+      { title: '导出后提交前再检查一遍', body: '导出电子版 JPEG 用于上传，或导出 4\u00d76 排版图用于打印。提交前放大看一遍：脸和墙上无阴影、无反光、头发不遮眼、背景四角均匀纯白。有任何不对劲就在家重拍，别拿申请去赌。' },
+    ],
+    checklist: [
+      '尺寸对渠道：上传 630\u00d7810 px，或海外/OCI/签证打印 51\u00d751 mm。',
+      '纯白背景、深色衣服、无阴影无图案。',
+      '摘掉眼镜，表情自然、闭嘴、双眼睁开。',
+      '上传版脸部占 80\u201385%；2\u00d72 英寸打印版头部 25\u201335 mm。',
+    ],
+    faqs: [
+      { q: '印度护照照片是 2\u00d72 英寸还是 35\u00d745 mm？', a: '两种都有，看渠道。ICAO 上传版是 630\u00d7810 px 竖版（即 35\u00d745 mm 比例），海外使领馆与 OCI/签证用 2\u00d72 英寸（51\u00d751 mm）打印版，印度境内纸质表格曾用 35\u00d745 mm。以你申请地点的清单为准。' },
+      { q: '印度护照照片可以戴眼镜吗？', a: '请摘掉。Passport Seva 的 ICAO 指南要求摘镜以避免反光，即使是透明镜片，镜面反光遮眼也会被拒。' },
+      { q: '去 Passport Seva Kendra 要带照片吗？', a: '一般不用：在印度境内 PSK 或邮局 PSK，照片在柜台连同指纹一起采集。幼儿和部分类别例外，请看你的预约说明。' },
     ],
   },
 };
@@ -2477,6 +2564,37 @@ const ZH_TW_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       },
     ],
   },
+  'india-passport-photo-size': {
+    badge: '護照 \u2022 印度',
+    shortTitle: '印度護照照片尺寸',
+    title: '印度護照照片尺寸：630\u00d7810 上傳版與 2\u00d72 英吋列印版',
+    excerpt: '看申請管道：ICAO 上傳版 630\u00d7810 px、臉部占畫面 80\u201385%、純白底；海外使領館列印版 2\u00d72 英吋（51\u00d751 mm）；在印度 Passport Seva Kendra 現場拍照、無需自備。',
+    readTime: '3 分鐘閱讀',
+    specPill: '630\u00d7810 px \u2022 白底',
+    specs: [
+      { label: '電子上傳', value: '630 \u00d7 810 px，臉部占 80\u201385%' },
+      { label: '海外列印 / OCI / 簽證', value: '51 \u00d7 51 mm（2 \u00d7 2 英吋），頭部 25\u201335 mm' },
+      { label: '背景', value: '純白；穿深色衣服' },
+      { label: '印度境內 PSK', value: '櫃檯現場拍照' },
+    ],
+    steps: [
+      { title: '先確認申請管道，尺寸跟著管道走', body: '2025 年 9 月起護照申請要求 ICAO 合規照片：海外使領館要求上傳 630\u00d7810 px、臉部占畫面 80\u201385%、純白底的照片；不少海外使領館與 VFS 清單仍要求列印版 2\u00d72 英吋（51\u00d751 mm），OCI 與印度簽證照片也仍是 51\u00d751 mm。在印度境內 Passport Seva Kendra，工作人員會在櫃檯拍照，成人一般無需自備照片。列印前務必核對你所申請使領館或 VFS 的清單。' },
+      { title: '純白牆前穿深色上衣，摘掉眼鏡拍', body: '面對柔和的窗光、背靠純白牆，穿深色上衣——白色或淺色衣服會和背景融在一起，是常見退件原因。摘掉眼鏡：ICAO 指南要求摘鏡以避免反光。表情自然、閉嘴、雙眼睜開直視鏡頭；頭巾等遮蓋僅限宗教原因，且須露出完整臉部。' },
+      { title: '在 SnapID 裁到準確尺寸', body: '在 SnapID 打開照片，選對應尺寸——上傳版 630\u00d7810 px、列印版 51\u00d751 mm——可用內建範本或自訂 mm/px 尺寸。它會調平雙眼、依要求放大臉部，並在裝置端把背景清理成純白。上傳版臉要夠大（80\u201385%），臉太小是 ICAO 審核最典型的退件原因。' },
+      { title: '匯出後送出前再檢查一遍', body: '匯出電子版 JPEG 用於上傳，或匯出 4\u00d76 排版圖用於列印。送出前放大看一遍：臉和牆上無陰影、無反光、頭髮不遮眼、背景四角均勻純白。有任何不對勁就在家重拍，別拿申請去賭。' },
+    ],
+    checklist: [
+      '尺寸對管道：上傳 630\u00d7810 px，或海外/OCI/簽證列印 51\u00d751 mm。',
+      '純白背景、深色衣服、無陰影無圖案。',
+      '摘掉眼鏡，表情自然、閉嘴、雙眼睜開。',
+      '上傳版臉部占 80\u201385%；2\u00d72 英吋列印版頭部 25\u201335 mm。',
+    ],
+    faqs: [
+      { q: '印度護照照片是 2\u00d72 英吋還是 35\u00d745 mm？', a: '兩種都有，看管道。ICAO 上傳版是 630\u00d7810 px 直式（即 35\u00d745 mm 比例），海外使領館與 OCI/簽證用 2\u00d72 英吋（51\u00d751 mm）列印版，印度境內紙本表格曾用 35\u00d745 mm。以你申請地點的清單為準。' },
+      { q: '印度護照照片可以戴眼鏡嗎？', a: '請摘掉。Passport Seva 的 ICAO 指南要求摘鏡以避免反光，即使是透明鏡片，鏡面反光遮眼也會被退。' },
+      { q: '去 Passport Seva Kendra 要帶照片嗎？', a: '一般不用：在印度境內 PSK 或郵局 PSK，照片在櫃檯連同指紋一起採集。幼兒和部分類別例外，請看你的預約說明。' },
+    ],
+  },
 };
 
 const JA_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -3262,6 +3380,37 @@ const JA_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
         q: '赤ちゃんのパスポート写真のサイズは大人と違いますか？',
         a: '同じです。米国の赤ちゃん用パスポート写真も2×2インチ（51×51 mm）で、頭の高さは1〜1⅜インチです。国によってサイズが異なるので、切り抜く前にSnapIDで合うテンプレートを選んでください。',
       },
+    ],
+  },
+  'india-passport-photo-size': {
+    badge: 'パスポート \u2022 インド',
+    shortTitle: 'インドのパスポート写真サイズ',
+    title: 'インドのパスポート写真サイズ：630\u00d7810 アップロードと2\u00d72インチ印刷',
+    excerpt: '申請先で変わります：ICAOアップロードは630\u00d7810 px・顔が画面の80\u201385%・白背景、在外公館の印刷は2\u00d72インチ（51\u00d751 mm）、インド国内のPassport Seva Kendraでは窓口撮影で持参不要です。',
+    readTime: '3分で読めます',
+    specPill: '630\u00d7810 px \u2022 白背景',
+    specs: [
+      { label: 'デジタル提出', value: '630 \u00d7 810 px、顔は画面の80\u201385%' },
+      { label: '在外印刷 / OCI / ビザ', value: '51 \u00d7 51 mm（2 \u00d7 2インチ）、頭部25\u201335 mm' },
+      { label: '背景', value: '無地の白；濃い色の服' },
+      { label: 'インド国内PSK', value: '窓口で撮影' },
+    ],
+    steps: [
+      { title: 'まず申請先を確認——サイズは申請先で決まります', body: '2025年9月からパスポート申請にはICAO準拠写真が必要です：在外公館では630\u00d7810 px、顔が画面の80\u201385%、白背景の画像アップロードが求められます。一方、多くの在外公館やVFSのチェックリストでは印刷写真2\u00d72インチ（51\u00d751 mm）も求められ、OCIとインドビザの写真は51\u00d751 mmのままです。インド国内のPassport Seva Kendraでは窓口で撮影するため、大人は通常写真の持参が不要です。印刷前に申請先のチェックリストを必ず確認してください。' },
+      { title: '白い壁の前で濃い色の服、眼鏡を外して撮影', body: '柔らかい窓の光に向かい、白い壁を背にして、濃い色のトップスを着てください。白や淡い服は背景に溶け込み、よくある却下理由です。眼鏡は外してください：ICAOガイドラインは反射を避けるため眼鏡を外すよう求めています。自然な表情、口を閉じ、両目を開けてカメラをまっすぐ見ます。頭の覆いは宗教上の理由のみ認められ、顔全体が見える必要があります。' },
+      { title: 'SnapIDで正確なサイズに切り抜く', body: 'SnapIDで写真を開き、合うサイズ——アップロード用630\u00d7810 px、印刷用51\u00d751 mm——を内蔵テンプレートかカスタムmm/px寸法で選んでください。目の水平、顔の大きさ、背景の白への整えを端末上で行います。アップロードでは顔を大きく（80\u201385%）保ってください。顔が小さい写真はICAO審査の典型的な却下理由です。' },
+      { title: '書き出したら提出前に最終確認', body: 'アップロード用JPEGか、印刷用4\u00d76レイアウトを書き出します。提出前に拡大して確認：顔や壁に影がない、反射がない、髪が目にかかっていない、背景が四隅まで均一に白い。少しでも気になれば、申請を賭けずに自宅で撮り直してください。' },
+    ],
+    checklist: [
+      '申請先に合うサイズ：アップロード630\u00d7810 px、または在外/OCI/ビザ印刷51\u00d751 mm。',
+      '無地の白背景、濃い色の服、影や模様なし。',
+      '眼鏡を外し、自然な表情、口を閉じ、両目を開ける。',
+      'アップロードは顔が80\u201385%；2\u00d72インチ印刷は頭部25\u201335 mm。',
+    ],
+    faqs: [
+      { q: 'インドのパスポート写真は2\u00d72インチですか、35\u00d745 mmですか？', a: '申請先により両方あります。ICAOアップロードは630\u00d7810 pxの縦画像（35\u00d745 mm比率）、在外公館とOCI/ビザは2\u00d72インチ（51\u00d751 mm）印刷、インド国内の紙フォームでは35\u00d745 mmが使われてきました。申請先のチェックリストに従ってください。' },
+      { q: 'インドのパスポート写真で眼鏡はかけられますか？', a: '外してください。Passport SevaのICAOガイドラインは反射を避けるため眼鏡を外すよう求めており、透明レンズでも目の上の反射は却下理由になります。' },
+      { q: 'Passport Seva Kendraに写真を持参する必要がありますか？', a: '通常は不要です：インド国内のPSKや郵便局PSKでは、指紋と一緒に窓口で写真を撮影します。乳幼児など一部の区分は例外のため、予約案内を確認してください。' },
     ],
   },
 };
@@ -4051,6 +4200,37 @@ const KO_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       },
     ],
   },
+  'india-passport-photo-size': {
+    badge: '여권 \u2022 인도',
+    shortTitle: '인도 여권 사진 크기',
+    title: '인도 여권 사진 크기: 630\u00d7810 업로드와 2\u00d72인치 인쇄',
+    excerpt: '신청 경로에 따라 다릅니다: ICAO 업로드는 630\u00d7810 px, 얼굴이 화면의 80\u201385%, 흰 배경; 해외 공관 인쇄본은 2\u00d72인치(51\u00d751 mm); 인도 내 Passport Seva Kendra에서는 창구 촬영이라 가져갈 필요가 없습니다.',
+    readTime: '3분 읽기',
+    specPill: '630\u00d7810 px \u2022 흰 배경',
+    specs: [
+      { label: '디지털 업로드', value: '630 \u00d7 810 px, 얼굴 80\u201385%' },
+      { label: '해외 인쇄 / OCI / 비자', value: '51 \u00d7 51 mm(2 \u00d7 2인치), 머리 25\u201335 mm' },
+      { label: '배경', value: '순백색; 어두운 옷 착용' },
+      { label: '인도 내 PSK', value: '창구에서 촬영' },
+    ],
+    steps: [
+      { title: '먼저 신청 경로 확인 — 크기는 경로가 정합니다', body: '2025년 9월부터 여권 신청에는 ICAO 규격 사진이 필요합니다: 해외 공관은 630\u00d7810 px, 얼굴이 화면의 80\u201385%, 흰 배경 이미지 업로드를 요구합니다. 많은 해외 공관과 VFS 체크리스트는 인쇄본 2\u00d72인치(51\u00d751 mm)도 요구하며, OCI와 인도 비자 사진은 51\u00d751 mm 그대로입니다. 인도 내 Passport Seva Kendra에서는 창구에서 촬영하므로 성인은 보통 사진을 가져가지 않습니다. 인쇄 전에 신청 공관이나 VFS 체크리스트를 꼭 확인하세요.' },
+      { title: '흰 벽 앞에서 어두운 옷, 안경 벗고 촬영', body: '부드러운 창빛을 마주하고 흰 벽을 등진 채 어두운 상의를 입으세요. 흰색이나 밝은 옷은 배경과 섞여 흔한 반려 사유가 됩니다. 안경은 벗으세요: ICAO 가이드라인은 반사를 피하기 위해 안경을 벗도록 요구합니다. 자연스러운 표정, 입 다물고, 두 눈을 뜨고 카메라를 정면으로 보세요. 머리 가리개는 종교적 사유만 허용되며 얼굴 전체가 보여야 합니다.' },
+      { title: 'SnapID에서 정확한 크기로 자르기', body: 'SnapID에서 사진을 열고 맞는 크기 — 업로드용 630\u00d7810 px, 인쇄용 51\u00d751 mm — 를 내장 템플릿이나 사용자 지정 mm/px 치수로 선택하세요. 눈 수평, 얼굴 크기, 배경 흰색 정리를 기기 안에서 처리합니다. 업로드용은 얼굴을 크게(80\u201385%) 유지하세요. 얼굴이 작은 사진이 ICAO 심사의 대표적인 반려 사유입니다.' },
+      { title: '내보낸 뒤 제출 전 마지막 확인', body: '업로드용 JPEG나 인쇄용 4\u00d76 레이아웃을 내보내세요. 제출 전에 확대해 확인하세요: 얼굴과 벽에 그림자 없음, 반사 없음, 머리카락이 눈을 가리지 않음, 배경 네 모서리까지 균일한 흰색. 조금이라도 걸리면 신청을 걸지 말고 집에서 다시 찍으세요.' },
+    ],
+    checklist: [
+      '경로에 맞는 크기: 업로드 630\u00d7810 px, 또는 해외/OCI/비자 인쇄 51\u00d751 mm.',
+      '순백 배경, 어두운 옷, 그림자와 무늬 없음.',
+      '안경 벗고, 자연스러운 표정, 입 다물고, 두 눈 뜨기.',
+      '업로드는 얼굴 80\u201385%; 2\u00d72인치 인쇄는 머리 25\u201335 mm.',
+    ],
+    faqs: [
+      { q: '인도 여권 사진은 2\u00d72인치인가요, 35\u00d745 mm인가요?', a: '경로에 따라 둘 다 있습니다. ICAO 업로드는 630\u00d7810 px 세로 이미지(35\u00d745 mm 비율), 해외 공관과 OCI/비자는 2\u00d72인치(51\u00d751 mm) 인쇄본, 인도 내 종이 양식은 35\u00d745 mm를 써 왔습니다. 신청 장소의 체크리스트를 따르세요.' },
+      { q: '인도 여권 사진에 안경을 써도 되나요?', a: '벗으세요. Passport Seva ICAO 가이드라인은 반사를 피하기 위해 안경을 벗도록 요구하며, 투명 렌즈라도 눈 위 반사는 반려 사유가 됩니다.' },
+      { q: 'Passport Seva Kendra에 사진을 가져가야 하나요?', a: '보통은 아닙니다: 인도 내 PSK나 우체국 PSK에서는 지문과 함께 창구에서 사진을 촬영합니다. 영유아 등 일부 범주는 예외이니 예약 안내를 확인하세요.' },
+    ],
+  },
 };
 
 const ES_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -4836,6 +5016,37 @@ const ES_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
         q: '¿El tamaño de la foto de pasaporte de un bebé es distinto al de un adulto?',
         a: 'No. La foto de pasaporte de un bebé en EE. UU. mide las mismas 2×2 pulgadas (51×51 mm), con la cabeza de 1 a 1⅜ pulgadas. Otros países usan tamaños propios: elige la plantilla correspondiente en SnapID antes de recortar.',
       },
+    ],
+  },
+  'india-passport-photo-size': {
+    badge: 'Pasaporte \u2022 India',
+    shortTitle: 'Tama\u00f1o de foto para pasaporte de India',
+    title: 'Foto para pasaporte de India: subida 630\u00d7810 o impresi\u00f3n 2\u00d72 in',
+    excerpt: 'Depende de d\u00f3nde solicites: subida ICAO de 630\u00d7810 px con la cara ocupando el 80\u201385% sobre fondo blanco, impresi\u00f3n de 2\u00d72 in (51\u00d751 mm) en misiones en el extranjero, y sin foto que llevar en un Passport Seva Kendra en India.',
+    readTime: '3 min de lectura',
+    specPill: '630\u00d7810 px \u2022 Fondo blanco',
+    specs: [
+      { label: 'Subida digital', value: '630 \u00d7 810 px, cara 80\u201385% del encuadre' },
+      { label: 'Impresi\u00f3n exterior / OCI / visado', value: '51 \u00d7 51 mm (2 \u00d7 2 in), cabeza 25\u201335 mm' },
+      { label: 'Fondo', value: 'Blanco liso; ropa oscura' },
+      { label: 'En un PSK en India', value: 'Foto tomada en ventanilla' },
+    ],
+    steps: [
+      { title: 'Confirma primero tu v\u00eda: el tama\u00f1o depende de ella', body: 'Desde septiembre de 2025, las solicitudes de pasaporte exigen una foto conforme a ICAO: las misiones en el extranjero piden subir una imagen de 630\u00d7810 px con la cara ocupando el 80\u201385% del encuadre sobre fondo blanco liso. Muchas misiones y listas de VFS en el extranjero siguen pidiendo una foto impresa de 2\u00d72 in (51\u00d751 mm), y las fotos de OCI y visado indio siguen siendo de 51\u00d751 mm. En un Passport Seva Kendra en India te fotograf\u00edan en ventanilla, as\u00ed que los adultos normalmente no llevan foto. Confirma siempre en la lista de tu misi\u00f3n o de VFS antes de imprimir.' },
+      { title: 'Foto ante pared blanca, ropa oscura y sin gafas', body: 'Ponte frente a luz suave de ventana, con una pared blanca detr\u00e1s y una prenda oscura: la ropa blanca o clara se funde con el fondo y es un rechazo frecuente. Qu\u00edtate las gafas: la gu\u00eda ICAO pide retirarlas para evitar reflejos. Expresi\u00f3n neutra, boca cerrada, ambos ojos abiertos mirando a la c\u00e1mara; las coberturas de cabeza solo se permiten por motivos religiosos y deben dejar ver toda la cara.' },
+      { title: 'Recorta al tama\u00f1o exacto en SnapID', body: 'Abre la foto en SnapID y elige el tama\u00f1o adecuado \u2014 630\u00d7810 px para la subida o 51\u00d751 mm para imprimir \u2014 con una plantilla integrada o dimensiones personalizadas en mm/px. Nivelar\u00e1 los ojos, ajustar\u00e1 el tama\u00f1o de la cara y limpiar\u00e1 el fondo a blanco en el propio dispositivo. Para la subida, mant\u00e9n la cara grande (80\u201385%): una cara peque\u00f1a es el rechazo ICAO cl\u00e1sico.' },
+      { title: 'Exporta y revisa antes de enviar', body: 'Exporta el JPEG digital para subir o una hoja 4\u00d76 para imprimir. Antes de enviar, ampl\u00eda una vez: sin sombras en la cara ni en la pared, sin reflejos, el pelo sin tapar los ojos y el fondo blanco uniforme de esquina a esquina. Si algo falla, repite la foto en casa en vez de arriesgar la solicitud.' },
+    ],
+    checklist: [
+      'Tama\u00f1o seg\u00fan tu v\u00eda: subida 630\u00d7810 px, o impresi\u00f3n 51\u00d751 mm en el extranjero / OCI / visado.',
+      'Fondo blanco liso, ropa oscura, sin sombras ni motivos.',
+      'Sin gafas, expresi\u00f3n neutra, boca cerrada, ambos ojos abiertos.',
+      'La cara ocupa el 80\u201385% en la subida; cabeza de 25\u201335 mm en la impresi\u00f3n 2\u00d72 in.',
+    ],
+    faqs: [
+      { q: '\u00bfLa foto de pasaporte de India es de 2\u00d72 in o de 35\u00d745 mm?', a: 'Aparecen ambos tama\u00f1os seg\u00fan la v\u00eda. La subida ICAO es una imagen vertical de 630\u00d7810 px (proporci\u00f3n 35\u00d745 mm), las misiones en el extranjero y OCI/visado usan impresi\u00f3n de 2\u00d72 in (51\u00d751 mm), y los formularios en papel en India han usado 35\u00d745 mm. Sigue la lista del lugar exacto donde solicites.' },
+      { q: '\u00bfPuedo llevar gafas en la foto de pasaporte de India?', a: 'Qu\u00edtelas. La gu\u00eda ICAO de Passport Seva pide retirar las gafas para evitar reflejos, y el brillo sobre los ojos es motivo de rechazo incluso con cristales transparentes.' },
+      { q: '\u00bfTengo que llevar foto a un Passport Seva Kendra?', a: 'Normalmente no: en un PSK o Post Office PSK en India la foto se toma en ventanilla junto con tus huellas. Los ni\u00f1os peque\u00f1os y algunas categor\u00edas son excepci\u00f3n; revisa las instrucciones de tu cita.' },
     ],
   },
 };
@@ -5625,6 +5836,37 @@ const DE_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       },
     ],
   },
+  'india-passport-photo-size': {
+    badge: 'Reisepass \u2022 Indien',
+    shortTitle: 'Indische Passfotogr\u00f6\u00dfe',
+    title: 'Indische Passfotogr\u00f6\u00dfe: 630\u00d7810 Upload oder 2\u00d72 Zoll Druck',
+    excerpt: 'Es h\u00e4ngt vom Antragsweg ab: ICAO-Upload 630\u00d7810 px mit Gesicht auf 80\u201385% vor wei\u00dfem Hintergrund, 2\u00d72 Zoll (51\u00d751 mm) Druck bei Vertretungen im Ausland, und kein Foto mitbringen im Passport Seva Kendra in Indien.',
+    readTime: '3 Min. Lesezeit',
+    specPill: '630\u00d7810 px \u2022 Wei\u00dfer Hintergrund',
+    specs: [
+      { label: 'Digitaler Upload', value: '630 \u00d7 810 px, Gesicht 80\u201385% des Bildes' },
+      { label: 'Druck Ausland / OCI / Visum', value: '51 \u00d7 51 mm (2 \u00d7 2 Zoll), Kopf 25\u201335 mm' },
+      { label: 'Hintergrund', value: 'Reinwei\u00df; dunkle Kleidung' },
+      { label: 'Im PSK in Indien', value: 'Foto wird am Schalter gemacht' },
+    ],
+    steps: [
+      { title: 'Zuerst den Antragsweg kl\u00e4ren \u2014 die Gr\u00f6\u00dfe folgt ihm', body: 'Seit September 2025 verlangen Passantr\u00e4ge ein ICAO-konformes Foto: Vertretungen im Ausland fordern den Upload eines 630\u00d7810-px-Bildes, bei dem das Gesicht 80\u201385% des Bildes vor reinwei\u00dfem Hintergrund ausf\u00fcllt. Viele Vertretungen und VFS-Checklisten im Ausland verlangen weiterhin ein gedrucktes Foto von 2\u00d72 Zoll (51\u00d751 mm), und OCI- sowie indische Visumfotos bleiben 51\u00d751 mm. In einem Passport Seva Kendra in Indien werden Sie am Schalter fotografiert, Erwachsene bringen also meist kein Foto mit. Pr\u00fcfen Sie vor dem Druck immer die Checkliste Ihrer Vertretung oder von VFS.' },
+      { title: 'Vor wei\u00dfer Wand, dunkles Oberteil, Brille ab', body: 'Stellen Sie sich in weiches Fensterlicht vor eine wei\u00dfe Wand und tragen Sie ein dunkles Oberteil \u2014 wei\u00dfe oder helle Kleidung verschmilzt mit dem Hintergrund und ist ein h\u00e4ufiger Ablehnungsgrund. Nehmen Sie die Brille ab: Die ICAO-Richtlinie verlangt das, um Reflexionen zu vermeiden. Neutraler Ausdruck, Mund geschlossen, beide Augen offen und Blick direkt in die Kamera; Kopfbedeckungen sind nur aus religi\u00f6sen Gr\u00fcnden erlaubt und m\u00fcssen das ganze Gesicht zeigen.' },
+      { title: 'In SnapID auf die exakte Gr\u00f6\u00dfe zuschneiden', body: '\u00d6ffnen Sie das Foto in SnapID und w\u00e4hlen Sie die passende Gr\u00f6\u00dfe \u2014 630\u00d7810 px f\u00fcr den Upload oder 51\u00d751 mm f\u00fcr den Druck \u2014 per Vorlage oder eigenen mm/px-Ma\u00dfen. Die App richtet die Augen aus, skaliert das Gesicht und bereinigt den Hintergrund auf dem Ger\u00e4t zu Reinwei\u00df. Halten Sie das Gesicht beim Upload gro\u00df (80\u201385%): Ein kleines Gesicht ist die klassische ICAO-Ablehnung.' },
+      { title: 'Exportieren und vor dem Absenden pr\u00fcfen', body: 'Exportieren Sie das digitale JPEG f\u00fcr den Upload oder einen 4\u00d76-Bogen f\u00fcr den Druck. Zoomen Sie vor dem Absenden einmal hinein: keine Schatten auf Gesicht oder Wand, keine Reflexionen, Haare verdecken die Augen nicht, Hintergrund von Ecke zu Ecke gleichm\u00e4\u00dfig wei\u00df. Wenn etwas nicht stimmt, machen Sie das Foto zu Hause neu, statt den Antrag zu riskieren.' },
+    ],
+    checklist: [
+      'Richtige Gr\u00f6\u00dfe f\u00fcr Ihren Weg: Upload 630\u00d7810 px oder Druck 51\u00d751 mm Ausland / OCI / Visum.',
+      'Reinwei\u00dfer Hintergrund, dunkle Kleidung, keine Schatten oder Muster.',
+      'Brille ab, neutraler Ausdruck, Mund geschlossen, beide Augen offen.',
+      'Gesicht f\u00fcllt 80\u201385% des Uploads; Kopf 25\u201335 mm auf dem 2\u00d72-Zoll-Druck.',
+    ],
+    faqs: [
+      { q: 'Ist ein indisches Passfoto 2\u00d72 Zoll oder 35\u00d745 mm?', a: 'Beide Gr\u00f6\u00dfen kommen je nach Weg vor. Der ICAO-Upload ist ein Hochformatbild mit 630\u00d7810 px (Verh\u00e4ltnis 35\u00d745 mm), Vertretungen im Ausland und OCI/Visum nutzen einen 2\u00d72-Zoll-Druck (51\u00d751 mm), und Papierformulare in Indien nutzten 35\u00d745 mm. Folgen Sie der Checkliste des genauen Antragsorts.' },
+      { q: 'Darf ich auf dem indischen Passfoto eine Brille tragen?', a: 'Nehmen Sie sie ab. Die ICAO-Richtlinie von Passport Seva verlangt, die Brille zur Vermeidung von Reflexionen abzunehmen, und Glanz \u00fcber den Augen ist selbst bei klaren Gl\u00e4sern ein Ablehnungsgrund.' },
+      { q: 'Muss ich ein Foto ins Passport Seva Kendra mitbringen?', a: 'Meist nicht: In einem PSK oder Post Office PSK in Indien wird Ihr Foto zusammen mit den Fingerabdr\u00fccken am Schalter aufgenommen. Kleinkinder und einige Kategorien sind Ausnahmen; pr\u00fcfen Sie Ihre Terminunterlagen.' },
+    ],
+  },
 };
 
 const FR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -6412,6 +6654,37 @@ const FR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       },
     ],
   },
+  'india-passport-photo-size': {
+    badge: 'Passeport \u2022 Inde',
+    shortTitle: 'Taille de photo de passeport indien',
+    title: 'Photo de passeport indien : envoi 630\u00d7810 ou impression 2\u00d72 po',
+    excerpt: 'Cela d\u00e9pend du lieu de demande : envoi ICAO de 630\u00d7810 px avec le visage occupant 80\u201385% sur fond blanc, impression 2\u00d72 po (51\u00d751 mm) dans les missions \u00e0 l\u2019\u00e9tranger, et aucune photo \u00e0 apporter dans un Passport Seva Kendra en Inde.',
+    readTime: '3 min de lecture',
+    specPill: '630\u00d7810 px \u2022 Fond blanc',
+    specs: [
+      { label: 'Envoi num\u00e9rique', value: '630 \u00d7 810 px, visage 80\u201385% du cadre' },
+      { label: 'Impression \u00e9tranger / OCI / visa', value: '51 \u00d7 51 mm (2 \u00d7 2 po), t\u00eate 25\u201335 mm' },
+      { label: 'Fond', value: 'Blanc uni ; v\u00eatements fonc\u00e9s' },
+      { label: 'Dans un PSK en Inde', value: 'Photo prise au guichet' },
+    ],
+    steps: [
+      { title: 'V\u00e9rifiez d\u2019abord votre parcours : la taille en d\u00e9pend', body: 'Depuis septembre 2025, les demandes de passeport exigent une photo conforme ICAO : les missions \u00e0 l\u2019\u00e9tranger demandent l\u2019envoi d\u2019une image de 630\u00d7810 px, visage occupant 80\u201385% du cadre sur fond blanc uni. De nombreuses missions et listes VFS \u00e0 l\u2019\u00e9tranger demandent encore une photo imprim\u00e9e de 2\u00d72 po (51\u00d751 mm), et les photos OCI et de visa indien restent en 51\u00d751 mm. Dans un Passport Seva Kendra en Inde, on vous photographie au guichet : les adultes n\u2019apportent donc g\u00e9n\u00e9ralement pas de photo. Confirmez toujours sur la liste de votre mission ou de VFS avant d\u2019imprimer.' },
+      { title: 'Devant un mur blanc, haut fonc\u00e9, sans lunettes', body: 'Placez-vous face \u00e0 une lumi\u00e8re douce de fen\u00eatre, dos \u00e0 un mur blanc, avec un haut fonc\u00e9 : les v\u00eatements blancs ou clairs se fondent dans le fond, refus fr\u00e9quent. Retirez vos lunettes : la directive ICAO demande de les enlever pour \u00e9viter les reflets. Expression neutre, bouche ferm\u00e9e, deux yeux ouverts regardant l\u2019objectif ; les couvre-chefs ne sont admis que pour motif religieux et doivent laisser voir tout le visage.' },
+      { title: 'Recadrez \u00e0 la taille exacte dans SnapID', body: 'Ouvrez la photo dans SnapID et choisissez la taille adapt\u00e9e \u2014 630\u00d7810 px pour l\u2019envoi ou 51\u00d751 mm pour l\u2019impression \u2014 via un mod\u00e8le int\u00e9gr\u00e9 ou des dimensions personnalis\u00e9es en mm/px. L\u2019app aligne les yeux, dimensionne le visage et nettoie le fond en blanc uni sur l\u2019appareil. Pour l\u2019envoi, gardez le visage grand (80\u201385%) : un petit visage est le refus ICAO classique.' },
+      { title: 'Exportez, puis contr\u00f4lez avant d\u2019envoyer', body: 'Exportez le JPEG num\u00e9rique pour l\u2019envoi ou une planche 4\u00d76 pour l\u2019impression. Avant d\u2019envoyer, zoomez une fois : aucune ombre sur le visage ni le mur, aucun reflet, cheveux ne couvrant pas les yeux, fond blanc uniforme d\u2019un coin \u00e0 l\u2019autre. Au moindre doute, refaites la photo \u00e0 la maison plut\u00f4t que de risquer la demande.' },
+    ],
+    checklist: [
+      'Bonne taille selon le parcours : envoi 630\u00d7810 px, ou impression 51\u00d751 mm \u00e9tranger / OCI / visa.',
+      'Fond blanc uni, v\u00eatements fonc\u00e9s, ni ombres ni motifs.',
+      'Sans lunettes, expression neutre, bouche ferm\u00e9e, deux yeux ouverts.',
+      'Visage occupant 80\u201385% \u00e0 l\u2019envoi ; t\u00eate de 25\u201335 mm sur l\u2019impression 2\u00d72 po.',
+    ],
+    faqs: [
+      { q: 'La photo de passeport indien fait-elle 2\u00d72 po ou 35\u00d745 mm ?', a: 'Les deux tailles existent selon le parcours. L\u2019envoi ICAO est une image verticale de 630\u00d7810 px (proportion 35\u00d745 mm), les missions \u00e0 l\u2019\u00e9tranger et OCI/visa utilisent une impression 2\u00d72 po (51\u00d751 mm), et les formulaires papier en Inde ont utilis\u00e9 le 35\u00d745 mm. Suivez la liste du lieu exact de votre demande.' },
+      { q: 'Puis-je porter des lunettes sur la photo de passeport indien ?', a: 'Retirez-les. La directive ICAO de Passport Seva demande d\u2019enlever les lunettes pour \u00e9viter les reflets, et un reflet sur les yeux motive un refus m\u00eame avec des verres transparents.' },
+      { q: 'Dois-je apporter une photo dans un Passport Seva Kendra ?', a: 'En g\u00e9n\u00e9ral non : dans un PSK ou un Post Office PSK en Inde, votre photo est prise au guichet avec vos empreintes. Les jeunes enfants et certaines cat\u00e9gories font exception ; v\u00e9rifiez les instructions de votre rendez-vous.' },
+    ],
+  },
 };
 
 const PT_BR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -7197,6 +7470,37 @@ const PT_BR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
         q: 'O tamanho da foto de passaporte de bebê é diferente do de adulto?',
         a: 'Não. Nos EUA, a foto de passaporte de bebê tem as mesmas 2×2 polegadas (51×51 mm), com a cabeça de 1 a 1⅜ polegada. Outros países usam tamanhos próprios: escolha o modelo correspondente no SnapID antes de recortar.',
       },
+    ],
+  },
+  'india-passport-photo-size': {
+    badge: 'Passaporte \u2022 \u00cdndia',
+    shortTitle: 'Tamanho da foto de passaporte indiano',
+    title: 'Foto de passaporte indiano: envio 630\u00d7810 ou impress\u00e3o 2\u00d72 pol',
+    excerpt: 'Depende de onde voc\u00ea solicita: envio ICAO de 630\u00d7810 px com o rosto ocupando 80\u201385% em fundo branco, impress\u00e3o de 2\u00d72 pol (51\u00d751 mm) em miss\u00f5es no exterior, e nenhuma foto para levar a um Passport Seva Kendra na \u00cdndia.',
+    readTime: '3 min de leitura',
+    specPill: '630\u00d7810 px \u2022 Fundo branco',
+    specs: [
+      { label: 'Envio digital', value: '630 \u00d7 810 px, rosto 80\u201385% do quadro' },
+      { label: 'Impress\u00e3o exterior / OCI / visto', value: '51 \u00d7 51 mm (2 \u00d7 2 pol), cabe\u00e7a 25\u201335 mm' },
+      { label: 'Fundo', value: 'Branco liso; roupas escuras' },
+      { label: 'Em um PSK na \u00cdndia', value: 'Foto tirada no balc\u00e3o' },
+    ],
+    steps: [
+      { title: 'Confira primeiro o seu caminho \u2014 o tamanho depende dele', body: 'Desde setembro de 2025, os pedidos de passaporte exigem foto conforme ICAO: miss\u00f5es no exterior pedem o envio de imagem de 630\u00d7810 px, com o rosto ocupando 80\u201385% do quadro em fundo branco liso. Muitas miss\u00f5es e listas da VFS no exterior ainda pedem foto impressa de 2\u00d72 pol (51\u00d751 mm), e as fotos de OCI e visto indiano continuam 51\u00d751 mm. Em um Passport Seva Kendra na \u00cdndia, a foto \u00e9 tirada no balc\u00e3o, ent\u00e3o adultos normalmente n\u00e3o levam foto. Confirme sempre na lista da sua miss\u00e3o ou da VFS antes de imprimir.' },
+      { title: 'Diante de parede branca, roupa escura, sem \u00f3culos', body: 'Fique de frente para luz suave de janela, com parede branca atr\u00e1s e blusa escura \u2014 roupa branca ou clara se mistura ao fundo e \u00e9 recusa comum. Tire os \u00f3culos: a diretriz ICAO pede a retirada para evitar reflexos. Express\u00e3o neutra, boca fechada, os dois olhos abertos olhando para a c\u00e2mera; coberturas de cabe\u00e7a s\u00f3 por motivo religioso e devem mostrar o rosto inteiro.' },
+      { title: 'Corte no tamanho exato no SnapID', body: 'Abra a foto no SnapID e escolha o tamanho certo \u2014 630\u00d7810 px para envio ou 51\u00d751 mm para impress\u00e3o \u2014 com modelo integrado ou dimens\u00f5es personalizadas em mm/px. O app nivela os olhos, ajusta o rosto e limpa o fundo para branco liso no aparelho. No envio, mantenha o rosto grande (80\u201385%): rosto pequeno \u00e9 a recusa ICAO cl\u00e1ssica.' },
+      { title: 'Exporte e confira antes de enviar', body: 'Exporte o JPEG digital para envio ou uma folha 4\u00d76 para impress\u00e3o. Antes de enviar, amplie uma vez: sem sombras no rosto ou na parede, sem reflexos, cabelo sem cobrir os olhos e fundo branco uniforme de canto a canto. Se algo estiver errado, refa\u00e7a em casa em vez de arriscar o pedido.' },
+    ],
+    checklist: [
+      'Tamanho certo para o caminho: envio 630\u00d7810 px, ou impress\u00e3o 51\u00d751 mm exterior / OCI / visto.',
+      'Fundo branco liso, roupas escuras, sem sombras nem estampas.',
+      'Sem \u00f3culos, express\u00e3o neutra, boca fechada, os dois olhos abertos.',
+      'Rosto ocupando 80\u201385% no envio; cabe\u00e7a de 25\u201335 mm na impress\u00e3o 2\u00d72 pol.',
+    ],
+    faqs: [
+      { q: 'A foto de passaporte indiano \u00e9 2\u00d72 pol ou 35\u00d745 mm?', a: 'Os dois tamanhos aparecem conforme o caminho. O envio ICAO \u00e9 imagem vertical de 630\u00d7810 px (propor\u00e7\u00e3o 35\u00d745 mm), miss\u00f5es no exterior e OCI/visto usam impress\u00e3o 2\u00d72 pol (51\u00d751 mm), e formul\u00e1rios em papel na \u00cdndia usaram 35\u00d745 mm. Siga a lista do local exato da solicita\u00e7\u00e3o.' },
+      { q: 'Posso usar \u00f3culos na foto de passaporte indiano?', a: 'Tire os \u00f3culos. A diretriz ICAO do Passport Seva pede a retirada para evitar reflexos, e brilho sobre os olhos \u00e9 motivo de recusa mesmo com lentes transparentes.' },
+      { q: 'Preciso levar foto a um Passport Seva Kendra?', a: 'Normalmente n\u00e3o: em um PSK ou Post Office PSK na \u00cdndia, sua foto \u00e9 capturada no balc\u00e3o junto com as digitais. Crian\u00e7as pequenas e algumas categorias s\u00e3o exce\u00e7\u00e3o; confira as instru\u00e7\u00f5es do agendamento.' },
     ],
   },
 };
