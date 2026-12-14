@@ -51,3 +51,4 @@ The site is available in 9 languages: English (https://snapid.ldtiger.com/), Jap
 - Hair-Level Background Removal, 100% On-Device: https://snapid.ldtiger.com/guides/offline-privacy-background-removal/
 - SnapID at Home vs CVS & Walgreens Passport Photos: https://snapid.ldtiger.com/guides/home-vs-cvs-passport-photo/
 - Baby Passport Photo at Home: White-Sheet Setup That Works: https://snapid.ldtiger.com/guides/baby-passport-photo-at-home/
+- India Passport Photo Size: 630×810 Upload vs 2×2 in Print: https://snapid.ldtiger.com/guides/india-passport-photo-size/
