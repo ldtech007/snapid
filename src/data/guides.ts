@@ -853,7 +853,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'shooting',
     badge: 'Shooting • Babies & Newborns',
     shortTitle: 'Baby Passport Photo at Home',
-    title: 'Baby Passport Photo at Home: White-Sheet Setup That Works',
+    title: 'Baby Passport Photo at Home: White-Sheet Setup',
     excerpt:
       'Lay your baby on a plain white sheet, shoot from directly above, and crop to the official 2×2 in size — no studio, no hands or pacifier in frame.',
     readTime: '3 min read',
@@ -4789,8 +4789,8 @@ const ES_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
   'baby-passport-photo-at-home': {
     badge: 'Foto • Bebés y recién nacidos',
     shortTitle: 'Foto de pasaporte de bebé en casa',
-    title: 'Foto de pasaporte de bebé en casa: sobre una sábana blanca',
-    excerpt: 'Tumba a tu bebé sobre una sábana blanca lisa, fotografía desde justo encima y recorta al tamaño oficial de 2×2 pulgadas, sin estudio y sin manos ni chupete en el encuadre.',
+    title: 'Foto de pasaporte de bebé en casa: sábana blanca',
+    excerpt: 'Tumba a tu bebé sobre una sábana blanca lisa, fotografía desde arriba y recorta a 2×2 pulgadas, sin estudio y sin manos ni chupete en el encuadre.',
     readTime: '3 min de lectura',
     specPill: '2×2 in • Sábana blanca',
     specs: [
@@ -5576,8 +5576,8 @@ const DE_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
   'baby-passport-photo-at-home': {
     badge: 'Aufnahme • Babys & Neugeborene',
     shortTitle: 'Baby-Passfoto zu Hause',
-    title: 'Baby-Passfoto zu Hause: auf einem weißen Laken fotografieren',
-    excerpt: 'Lege dein Baby auf ein glattes weißes Laken, fotografiere von direkt oben und schneide auf das offizielle Maß 2×2 Zoll zu – ohne Studio, ohne Hände oder Schnuller im Bild.',
+    title: 'Baby-Passfoto zu Hause: auf weißem Laken',
+    excerpt: 'Lege dein Baby auf ein glattes weißes Laken, fotografiere von oben und schneide auf 2×2 Zoll zu – ohne Studio, Hände oder Schnuller im Bild.',
     readTime: '3 Min. Lesezeit',
     specPill: '2×2 in • Weißes Laken',
     specs: [
@@ -6363,8 +6363,8 @@ const FR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
   'baby-passport-photo-at-home': {
     badge: 'Prise de vue • Bébés et nouveau-nés',
     shortTitle: 'Photo de passeport de bébé à la maison',
-    title: 'Photo de passeport de bébé à la maison : sur un drap blanc',
-    excerpt: 'Allongez votre bébé sur un drap blanc uni, photographiez juste au-dessus et recadrez au format officiel 2×2 pouces, sans studio, sans mains ni tétine dans le cadre.',
+    title: 'Photo de passeport bébé à la maison : drap blanc',
+    excerpt: 'Allongez votre bébé sur un drap blanc uni, photographiez au-dessus et recadrez au format 2×2 pouces, sans studio, mains ni tétine dans le cadre.',
     readTime: '3 min de lecture',
     specPill: '2×2 in • Drap blanc',
     specs: [
@@ -7150,8 +7150,8 @@ const PT_BR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
   'baby-passport-photo-at-home': {
     badge: 'Foto • Bebês e recém-nascidos',
     shortTitle: 'Foto de passaporte de bebê em casa',
-    title: 'Foto de passaporte de bebê em casa: sobre um lençol branco',
-    excerpt: 'Deite seu bebê sobre um lençol branco liso, fotografe bem de cima e recorte no tamanho oficial de 2×2 polegadas, sem estúdio e sem mãos ou chupeta no enquadramento.',
+    title: 'Foto de passaporte de bebê em casa: lençol branco',
+    excerpt: 'Deite seu bebê sobre um lençol branco liso, fotografe de cima e recorte no tamanho 2×2 polegadas, sem estúdio e sem mãos ou chupeta no quadro.',
     readTime: '3 min de leitura',
     specPill: '2×2 in • Lençol branco',
     specs: [
