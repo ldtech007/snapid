@@ -64,6 +64,7 @@ export const GUIDE_SLUGS = [
   'home-vs-cvs-passport-photo',
   'baby-passport-photo-at-home',
   'india-passport-photo-size',
+  'vietnam-evisa-photo',
 ] as const;
 
 export type GuideSlug = (typeof GUIDE_SLUGS)[number];
@@ -959,6 +960,61 @@ const EN_GUIDES: GuideItem[] = [
       },
     ],
   },
+  {
+    slug: 'vietnam-evisa-photo',
+    category: 'visas',
+    badge: 'Visa • Vietnam e-Visa',
+    shortTitle: 'Vietnam e-Visa Photo (4×6 cm)',
+    title: 'Vietnam e-Visa Photo: 4×6 cm JPG Under 2 MB',
+    excerpt:
+      'The official evisa.gov.vn rule in one line: a recent 4×6 cm JPG or JPEG under 2 MB, front-facing, no hat, no glasses, formal attire, white background. Here is how to shoot and crop it at home.',
+    readTime: '3 min read',
+    specPill: '4×6 cm • JPG <2 MB',
+    specs: [
+      { label: 'Size', value: '4 × 6 cm (40 × 60 mm, 2:3 portrait)' },
+      { label: 'File', value: 'JPG or JPEG, under 2 MB' },
+      { label: 'Background', value: 'Plain white, no shadows' },
+      { label: 'Pose', value: 'Front-facing, no hat, no glasses' },
+    ],
+    steps: [
+      {
+        title: 'Know the exact rule before you shoot',
+        body: 'Vietnam’s official e-visa portal, evisa.gov.vn, asks for a recent 4×6 cm image in JPG or JPEG format with a file size of less than 2 MB, front-facing, with no hat, no glasses, in formal attire, on a white background. Note the shape: 4×6 cm is a 2:3 portrait rectangle — taller and narrower than a 35×45 mm passport photo and not square like a US 2×2 in photo, so do not reuse those crops.',
+      },
+      {
+        title: 'Shoot against a white wall, glasses off',
+        body: 'Stand facing soft window light with a plain white wall behind you, far enough from it that you cast no shadow. Take glasses and any hat off — the portal allows neither. Wear neat, formal clothing in a colour that contrasts with white, keep a neutral expression with your mouth closed, and look straight at the camera with both eyes open and your head and shoulders centred.',
+      },
+      {
+        title: 'Crop to 40×60 mm in SnapID and export a JPG',
+        body: 'Open the shot in SnapID and set a custom size of 40×60 mm (or a 2:3 pixel size such as 600×900 px — the portal states centimetres, not pixels, so any clean 2:3 file works). Let it level your eyes, centre your head, and clean the background to plain white on-device, then export a single digital JPG. Before uploading, check the file is under 2 MB and really ends in .jpg or .jpeg — an iPhone HEIC file will not do.',
+      },
+      {
+        title: 'Upload the portrait plus your passport data page',
+        body: 'The application asks for two images: your portrait and a clear image of your passport data page. Upload the 4×6 portrait in the photo slot, not a crop of the photo printed in your passport. If the portal warns about the photo, fix the usual causes first — glasses, a non-white or shadowed background, the wrong shape, or a file over 2 MB — and upload a fresh shot rather than editing the old one further.',
+      },
+    ],
+    checklist: [
+      'Recent photo, 4×6 cm shape (40×60 mm, 2:3 portrait), not square.',
+      'JPG or JPEG file under 2 MB — not HEIC or PNG.',
+      'Plain white background, no shadows, formal clothing that contrasts with white.',
+      'Front-facing, mouth closed, both eyes open, no hat and no glasses.',
+    ],
+    faqs: [
+      {
+        q: 'What size is a Vietnam e-visa photo in pixels?',
+        a: 'The portal states 4×6 cm and publishes no pixel size. That is a 2:3 portrait shape, so a file such as 600×900 px matches it. What the upload actually checks is the JPG/JPEG format and the under-2 MB file size.',
+      },
+      {
+        q: 'Can I wear glasses in a Vietnam e-visa photo?',
+        a: 'No. The official instruction says no glasses, with no exception stated — take prescription glasses off too, since glare over the eyes is a common reason the portal flags a photo.',
+      },
+      {
+        q: 'Can I reuse my passport photo for the Vietnam e-visa?',
+        a: 'Only if it already matches: recent, 4×6 cm shape, white background, no glasses, saved as a JPG under 2 MB. A photo cropped from your passport data page, or a square 2×2 in crop, does not match — shoot a fresh one instead.',
+      },
+    ],
+  },
 ];
 
 const ZH_CN_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -1775,6 +1831,37 @@ const ZH_CN_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       { q: '印度护照照片是 2\u00d72 英寸还是 35\u00d745 mm？', a: '两种都有，看渠道。ICAO 上传版是 630\u00d7810 px 竖版（即 35\u00d745 mm 比例），海外使领馆与 OCI/签证用 2\u00d72 英寸（51\u00d751 mm）打印版，印度境内纸质表格曾用 35\u00d745 mm。以你申请地点的清单为准。' },
       { q: '印度护照照片可以戴眼镜吗？', a: '请摘掉。Passport Seva 的 ICAO 指南要求摘镜以避免反光，即使是透明镜片，镜面反光遮眼也会被拒。' },
       { q: '去 Passport Seva Kendra 要带照片吗？', a: '一般不用：在印度境内 PSK 或邮局 PSK，照片在柜台连同指纹一起采集。幼儿和部分类别例外，请看你的预约说明。' },
+    ],
+  },
+  'vietnam-evisa-photo': {
+    badge: '签证 • 越南电子签',
+    shortTitle: '越南电子签照片（4×6 cm）',
+    title: '越南电子签照片：4×6 cm、JPG 小于 2 MB',
+    excerpt: '官方门户 evisa.gov.vn 的要求一句话说清：近期 4×6 cm 照片、JPG/JPEG 小于 2 MB、正脸、无帽、无眼镜、正装、白底。下面是在家拍好并裁对尺寸的步骤。',
+    readTime: '3 分钟阅读',
+    specPill: '4×6 cm • JPG <2 MB',
+    specs: [
+      { label: '尺寸', value: '4 × 6 cm（40 × 60 mm，2:3 竖版）' },
+      { label: '文件', value: 'JPG 或 JPEG，小于 2 MB' },
+      { label: '背景', value: '纯白，无阴影' },
+      { label: '姿势', value: '正脸、无帽、无眼镜' },
+    ],
+    steps: [
+      { title: '先弄清官方要求再拍', body: '越南官方电子签门户 evisa.gov.vn 要求：近期 4×6 cm 照片，JPG 或 JPEG 格式、文件小于 2 MB，正脸、无帽、无眼镜、穿正装、白底。注意形状：4×6 cm 是 2:3 竖版长方形，比 35×45 mm 护照照更瘦长，也不是美国 2×2 英寸的正方形，别直接套用那些裁剪。' },
+      { title: '白墙前拍摄，摘掉眼镜', body: '面对柔和的窗光、背靠纯白墙站，离墙远一点免得投下影子。眼镜和帽子都摘掉——门户两样都不允许。穿整洁的正装，颜色与白色拉开对比，表情自然、闭嘴、双眼睁开直视镜头，头和肩膀居中。' },
+      { title: '在 SnapID 裁成 40×60 mm 并导出 JPG', body: '在 SnapID 打开照片，自定义尺寸设 40×60 mm（或 2:3 像素尺寸如 600×900 px——门户写的是厘米不是像素，干净的 2:3 文件即可）。让它调平双眼、居中头部，并在端侧把背景清理成纯白，导出单张电子版 JPG。上传前确认文件小于 2 MB、扩展名确实是 .jpg 或 .jpeg，iPhone 的 HEIC 文件不行。' },
+      { title: '上传人像照和护照资料页', body: '申请需要两张图：你的人像照和一张清晰的护照资料页图。人像槽位传 4×6 人像照，不要传从护照上裁下来的照片。如果门户对照片报错，先排查常见原因——戴了眼镜、背景非纯白或有阴影、形状不对、文件超过 2 MB——然后重新拍一张上传，而不是在旧图上继续修。' },
+    ],
+    checklist: [
+      '近期照片，4×6 cm 形状（40×60 mm，2:3 竖版），不是正方形。',
+      'JPG 或 JPEG 文件小于 2 MB，不是 HEIC 或 PNG。',
+      '纯白背景、无阴影，正装颜色与白色有对比。',
+      '正脸、闭嘴、双眼睁开、无帽无眼镜。',
+    ],
+    faqs: [
+      { q: '越南电子签照片换算成像素是多大？', a: '门户写的是 4×6 cm，没有公布像素尺寸。这是 2:3 竖版形状，600×900 px 这类文件就符合。上传实际检查的是 JPG/JPEG 格式和小于 2 MB 的文件大小。' },
+      { q: '越南电子签照片可以戴眼镜吗？', a: '不可以。官方说明明确写无眼镜、未提例外，近视眼镜也要摘——镜面反光遮眼是门户标记照片不合格的常见原因。' },
+      { q: '能用护照照片申请越南电子签吗？', a: '只有本身就符合要求才行：近期、4×6 cm 形状、白底、无眼镜、JPG 小于 2 MB。从护照资料页裁的图、或 2×2 英寸正方形裁剪都不符合，建议重新拍一张。' },
     ],
   },
 };
@@ -2595,6 +2682,37 @@ const ZH_TW_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       { q: '去 Passport Seva Kendra 要帶照片嗎？', a: '一般不用：在印度境內 PSK 或郵局 PSK，照片在櫃檯連同指紋一起採集。幼兒和部分類別例外，請看你的預約說明。' },
     ],
   },
+  'vietnam-evisa-photo': {
+    badge: '簽證 • 越南電子簽',
+    shortTitle: '越南電子簽照片（4×6 cm）',
+    title: '越南電子簽照片：4×6 cm、JPG 小於 2 MB',
+    excerpt: '官方入口 evisa.gov.vn 的要求一句話說清：近期 4×6 cm 照片、JPG/JPEG 小於 2 MB、正臉、無帽、無眼鏡、正裝、白底。以下是在家拍好並裁對尺寸的步驟。',
+    readTime: '3 分鐘閱讀',
+    specPill: '4×6 cm • JPG <2 MB',
+    specs: [
+      { label: '尺寸', value: '4 × 6 cm（40 × 60 mm，2:3 直式）' },
+      { label: '檔案', value: 'JPG 或 JPEG，小於 2 MB' },
+      { label: '背景', value: '純白，無陰影' },
+      { label: '姿勢', value: '正臉、無帽、無眼鏡' },
+    ],
+    steps: [
+      { title: '先弄清官方要求再拍', body: '越南官方電子簽入口 evisa.gov.vn 要求：近期 4×6 cm 照片，JPG 或 JPEG 格式、檔案小於 2 MB，正臉、無帽、無眼鏡、穿正裝、白底。注意形狀：4×6 cm 是 2:3 直式長方形，比 35×45 mm 護照照更瘦長，也不是美國 2×2 吋的正方形，別直接套用那些裁切。' },
+      { title: '白牆前拍攝，摘掉眼鏡', body: '面對柔和的窗光、背靠純白牆站，離牆遠一點免得投下影子。眼鏡和帽子都摘掉——入口兩樣都不允許。穿整潔的正裝，顏色與白色拉開對比，表情自然、閉嘴、雙眼睜開直視鏡頭，頭和肩膀置中。' },
+      { title: '在 SnapID 裁成 40×60 mm 並匯出 JPG', body: '在 SnapID 開啟照片，自訂尺寸設 40×60 mm（或 2:3 像素尺寸如 600×900 px——入口寫的是公分不是像素，乾淨的 2:3 檔案即可）。讓它調平雙眼、置中頭部，並在裝置端把背景清理成純白，匯出單張電子版 JPG。上傳前確認檔案小於 2 MB、副檔名確實是 .jpg 或 .jpeg，iPhone 的 HEIC 檔案不行。' },
+      { title: '上傳人像照和護照資料頁', body: '申請需要兩張圖：你的人像照和一張清晰的護照資料頁圖。人像欄位傳 4×6 人像照，不要傳從護照上裁下來的照片。如果入口對照片報錯，先排查常見原因——戴了眼鏡、背景非純白或有陰影、形狀不對、檔案超過 2 MB——然後重新拍一張上傳，而不是在舊圖上繼續修。' },
+    ],
+    checklist: [
+      '近期照片，4×6 cm 形狀（40×60 mm，2:3 直式），不是正方形。',
+      'JPG 或 JPEG 檔案小於 2 MB，不是 HEIC 或 PNG。',
+      '純白背景、無陰影，正裝顏色與白色有對比。',
+      '正臉、閉嘴、雙眼睜開、無帽無眼鏡。',
+    ],
+    faqs: [
+      { q: '越南電子簽照片換算成像素是多大？', a: '入口寫的是 4×6 cm，沒有公布像素尺寸。這是 2:3 直式形狀，600×900 px 這類檔案就符合。上傳實際檢查的是 JPG/JPEG 格式和小於 2 MB 的檔案大小。' },
+      { q: '越南電子簽照片可以戴眼鏡嗎？', a: '不可以。官方說明明確寫無眼鏡、未提例外，近視眼鏡也要摘——鏡面反光遮眼是入口標記照片不合格的常見原因。' },
+      { q: '能用護照照片申請越南電子簽嗎？', a: '只有本身就符合要求才行：近期、4×6 cm 形狀、白底、無眼鏡、JPG 小於 2 MB。從護照資料頁裁的圖、或 2×2 吋正方形裁切都不符合，建議重新拍一張。' },
+    ],
+  },
 };
 
 const JA_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -3411,6 +3529,37 @@ const JA_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       { q: 'インドのパスポート写真は2\u00d72インチですか、35\u00d745 mmですか？', a: '申請先により両方あります。ICAOアップロードは630\u00d7810 pxの縦画像（35\u00d745 mm比率）、在外公館とOCI/ビザは2\u00d72インチ（51\u00d751 mm）印刷、インド国内の紙フォームでは35\u00d745 mmが使われてきました。申請先のチェックリストに従ってください。' },
       { q: 'インドのパスポート写真で眼鏡はかけられますか？', a: '外してください。Passport SevaのICAOガイドラインは反射を避けるため眼鏡を外すよう求めており、透明レンズでも目の上の反射は却下理由になります。' },
       { q: 'Passport Seva Kendraに写真を持参する必要がありますか？', a: '通常は不要です：インド国内のPSKや郵便局PSKでは、指紋と一緒に窓口で写真を撮影します。乳幼児など一部の区分は例外のため、予約案内を確認してください。' },
+    ],
+  },
+  'vietnam-evisa-photo': {
+    badge: 'ビザ • ベトナム eビザ',
+    shortTitle: 'ベトナム eビザ写真（4×6 cm）',
+    title: 'ベトナム eビザ写真：4×6 cm、JPG 2 MB未満',
+    excerpt: '公式ポータル evisa.gov.vn の条件は一文です：最近の 4×6 cm 写真、JPG/JPEG で 2 MB未満、正面、帽子なし、眼鏡なし、正装、白背景。自宅で撮影して正しく切り取る手順を紹介します。',
+    readTime: '3分で読めます',
+    specPill: '4×6 cm • JPG <2 MB',
+    specs: [
+      { label: 'サイズ', value: '4 × 6 cm（40 × 60 mm、2:3 縦）' },
+      { label: 'ファイル', value: 'JPG または JPEG、2 MB未満' },
+      { label: '背景', value: '無地の白、影なし' },
+      { label: '姿勢', value: '正面、帽子なし、眼鏡なし' },
+    ],
+    steps: [
+      { title: '撮る前に公式条件を確認', body: 'ベトナム公式 eビザポータル evisa.gov.vn は、最近の 4×6 cm 画像を JPG または JPEG 形式・2 MB未満で、正面・帽子なし・眼鏡なし・正装・白背景で求めています。形に注意：4×6 cm は 2:3 の縦長で、35×45 mm のパスポート写真より細長く、アメリカの 2×2 インチ正方形とも違うので、それらの切り取りを流用しないでください。' },
+      { title: '白い壁の前で、眼鏡を外して撮影', body: '柔らかい窓の光に向かい、白い壁を背にして、影が落ちないよう壁から少し離れて立ちます。眼鏡も帽子も外してください——ポータルはどちらも認めていません。白とコントラストのあるきちんとした服装で、口を閉じて自然な表情、両目を開けてカメラをまっすぐ見て、頭と肩を中央に置きます。' },
+      { title: 'SnapID で 40×60 mm に切り取り JPG で書き出し', body: 'SnapID で写真を開き、カスタムサイズ 40×60 mm（または 600×900 px のような 2:3 のピクセルサイズ——ポータルはピクセルではなくセンチメートル表記なので、きれいな 2:3 ファイルで十分です）を設定します。目の水平と頭の中央合わせ、背景の白への整えを端末内で行い、デジタル JPG を1枚書き出します。アップロード前に 2 MB未満で拡張子が .jpg か .jpeg か確認してください。iPhone の HEIC は使えません。' },
+      { title: '顔写真とパスポートのデータページをアップロード', body: '申請には2枚の画像が必要です：顔写真と、パスポートのデータページの鮮明な画像です。写真欄には 4×6 の顔写真を入れ、パスポートに印刷された写真の切り取りは使わないでください。ポータルが写真に警告を出したら、眼鏡、白くない・影のある背景、形の違い、2 MB超えといった定番の原因を直し、古い画像を加工し続けるより撮り直してアップロードしましょう。' },
+    ],
+    checklist: [
+      '最近の写真、4×6 cm の形（40×60 mm、2:3 縦）、正方形ではない。',
+      'JPG または JPEG で 2 MB未満——HEIC や PNG は不可。',
+      '無地の白背景、影なし、白と対照的な正装。',
+      '正面、口を閉じ、両目を開け、帽子も眼鏡もなし。',
+    ],
+    faqs: [
+      { q: 'ベトナム eビザ写真はピクセルで何サイズですか？', a: 'ポータルは 4×6 cm と表記し、ピクセルサイズは公表していません。2:3 の縦長なので 600×900 px のようなファイルが合います。アップロードで実際に確認されるのは JPG/JPEG 形式と 2 MB未満というファイルサイズです。' },
+      { q: 'ベトナム eビザ写真で眼鏡はかけられますか？', a: 'かけられません。公式案内は眼鏡なしと明記し例外も示していないので、度付き眼鏡も外してください。レンズの反射で目が隠れるのは、ポータルが写真を弾く定番の理由です。' },
+      { q: 'パスポート写真をベトナム eビザに流用できますか？', a: '条件をすでに満たす場合のみです：最近の撮影、4×6 cm の形、白背景、眼鏡なし、2 MB未満の JPG。パスポートのデータページから切り取った画像や 2×2 インチ正方形は合いません。新しく撮り直しましょう。' },
     ],
   },
 };
@@ -4231,6 +4380,37 @@ const KO_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       { q: 'Passport Seva Kendra에 사진을 가져가야 하나요?', a: '보통은 아닙니다: 인도 내 PSK나 우체국 PSK에서는 지문과 함께 창구에서 사진을 촬영합니다. 영유아 등 일부 범주는 예외이니 예약 안내를 확인하세요.' },
     ],
   },
+  'vietnam-evisa-photo': {
+    badge: '비자 • 베트남 전자비자',
+    shortTitle: '베트남 전자비자 사진(4×6 cm)',
+    title: '베트남 전자비자 사진: 4×6 cm, JPG 2 MB 미만',
+    excerpt: '공식 포털 evisa.gov.vn의 조건은 한 문장입니다: 최근 4×6 cm 사진, JPG/JPEG 2 MB 미만, 정면, 모자 없음, 안경 없음, 정장, 흰 배경. 집에서 찍고 정확히 자르는 방법을 소개합니다.',
+    readTime: '3분 읽기',
+    specPill: '4×6 cm • JPG <2 MB',
+    specs: [
+      { label: '크기', value: '4 × 6 cm(40 × 60 mm, 2:3 세로)' },
+      { label: '파일', value: 'JPG 또는 JPEG, 2 MB 미만' },
+      { label: '배경', value: '민무늬 흰색, 그림자 없음' },
+      { label: '자세', value: '정면, 모자 없음, 안경 없음' },
+    ],
+    steps: [
+      { title: '찍기 전에 공식 조건 확인', body: '베트남 공식 전자비자 포털 evisa.gov.vn은 최근 4×6 cm 이미지를 JPG 또는 JPEG 형식, 2 MB 미만으로, 정면·모자 없음·안경 없음·정장·흰 배경 조건으로 요구합니다. 모양에 주의하세요: 4×6 cm는 2:3 세로 직사각형으로 35×45 mm 여권사진보다 길쭉하고 미국 2×2인치 정사각형과도 다르니, 그 자르기들을 재사용하지 마세요.' },
+      { title: '흰 벽 앞에서 안경 벗고 촬영', body: '부드러운 창빛을 마주하고 흰 벽을 등진 채, 그림자가 지지 않도록 벽에서 조금 떨어져 서세요. 안경과 모자는 모두 벗으세요 — 포털은 둘 다 허용하지 않습니다. 흰색과 대비되는 단정한 정장을 입고, 입을 다문 자연스러운 표정으로 두 눈을 뜨고 카메라를 똑바로 보며 머리와 어깨를 중앙에 두세요.' },
+      { title: 'SnapID에서 40×60 mm로 자르고 JPG 내보내기', body: 'SnapID에서 사진을 열고 사용자 지정 크기 40×60 mm(또는 600×900 px 같은 2:3 픽셀 크기 — 포털은 픽셀이 아닌 센티미터로 표기하므로 깔끔한 2:3 파일이면 됩니다)를 설정하세요. 눈 수평 맞추기, 머리 중앙 정렬, 배경을 흰색으로 정리하는 작업을 기기 안에서 처리하고 디지털 JPG 한 장을 내보내세요. 업로드 전에 2 MB 미만인지, 확장자가 .jpg나 .jpeg인지 확인하세요. 아이폰 HEIC는 안 됩니다.' },
+      { title: '얼굴 사진과 여권 정보면 업로드', body: '신청에는 두 장의 이미지가 필요합니다: 얼굴 사진과 선명한 여권 정보면 이미지입니다. 사진 칸에는 4×6 얼굴 사진을 넣고, 여권에 인쇄된 사진을 잘라낸 이미지는 쓰지 마세요. 포털이 사진에 경고를 표시하면 안경, 흰색이 아니거나 그림자 진 배경, 잘못된 모양, 2 MB 초과 같은 흔한 원인부터 고치고, 옛 이미지를 계속 수정하기보다 새로 찍어 올리세요.' },
+    ],
+    checklist: [
+      '최근 사진, 4×6 cm 모양(40×60 mm, 2:3 세로), 정사각형 아님.',
+      'JPG 또는 JPEG 파일 2 MB 미만 — HEIC나 PNG 불가.',
+      '민무늬 흰 배경, 그림자 없음, 흰색과 대비되는 정장.',
+      '정면, 입 다물고, 두 눈 뜨고, 모자와 안경 없음.',
+    ],
+    faqs: [
+      { q: '베트남 전자비자 사진은 픽셀로 얼마인가요?', a: '포털은 4×6 cm로 표기하고 픽셀 크기는 공개하지 않습니다. 2:3 세로 모양이므로 600×900 px 같은 파일이 맞습니다. 업로드에서 실제로 확인하는 것은 JPG/JPEG 형식과 2 MB 미만 파일 크기입니다.' },
+      { q: '베트남 전자비자 사진에 안경을 써도 되나요?', a: '안 됩니다. 공식 안내에 안경 없음이라고 명시되어 있고 예외도 없으니 도수 안경도 벗으세요. 렌즈 반사로 눈이 가려지는 것이 포털이 사진을 반려하는 흔한 이유입니다.' },
+      { q: '여권사진을 베트남 전자비자에 재사용해도 되나요?', a: '이미 조건을 만족할 때만 가능합니다: 최근 촬영, 4×6 cm 모양, 흰 배경, 안경 없음, 2 MB 미만 JPG. 여권 정보면에서 잘라낸 이미지나 2×2인치 정사각형은 맞지 않으니 새로 찍으세요.' },
+    ],
+  },
 };
 
 const ES_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -5047,6 +5227,37 @@ const ES_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       { q: '\u00bfLa foto de pasaporte de India es de 2\u00d72 in o de 35\u00d745 mm?', a: 'Aparecen ambos tama\u00f1os seg\u00fan la v\u00eda. La subida ICAO es una imagen vertical de 630\u00d7810 px (proporci\u00f3n 35\u00d745 mm), las misiones en el extranjero y OCI/visado usan impresi\u00f3n de 2\u00d72 in (51\u00d751 mm), y los formularios en papel en India han usado 35\u00d745 mm. Sigue la lista del lugar exacto donde solicites.' },
       { q: '\u00bfPuedo llevar gafas en la foto de pasaporte de India?', a: 'Qu\u00edtelas. La gu\u00eda ICAO de Passport Seva pide retirar las gafas para evitar reflejos, y el brillo sobre los ojos es motivo de rechazo incluso con cristales transparentes.' },
       { q: '\u00bfTengo que llevar foto a un Passport Seva Kendra?', a: 'Normalmente no: en un PSK o Post Office PSK en India la foto se toma en ventanilla junto con tus huellas. Los ni\u00f1os peque\u00f1os y algunas categor\u00edas son excepci\u00f3n; revisa las instrucciones de tu cita.' },
+    ],
+  },
+  'vietnam-evisa-photo': {
+    badge: 'Visado • e-Visa de Vietnam',
+    shortTitle: 'Foto e-Visa Vietnam (4×6 cm)',
+    title: 'Foto para la e-Visa de Vietnam: 4×6 cm, JPG <2 MB',
+    excerpt: 'La regla oficial de evisa.gov.vn en una frase: foto reciente de 4×6 cm en JPG o JPEG de menos de 2 MB, de frente, sin sombrero, sin gafas, ropa formal y fondo blanco. Así la haces y recortas en casa.',
+    readTime: '3 min de lectura',
+    specPill: '4×6 cm • JPG <2 MB',
+    specs: [
+      { label: 'Tamaño', value: '4 × 6 cm (40 × 60 mm, vertical 2:3)' },
+      { label: 'Archivo', value: 'JPG o JPEG, menos de 2 MB' },
+      { label: 'Fondo', value: 'Blanco liso, sin sombras' },
+      { label: 'Pose', value: 'De frente, sin sombrero ni gafas' },
+    ],
+    steps: [
+      { title: 'Conoce la regla exacta antes de disparar', body: 'El portal oficial de la e-Visa de Vietnam, evisa.gov.vn, pide una imagen reciente de 4×6 cm en formato JPG o JPEG, de menos de 2 MB, de frente, sin sombrero, sin gafas, con ropa formal y fondo blanco. Ojo con la forma: 4×6 cm es un rectángulo vertical 2:3, más alto y estrecho que una foto de pasaporte de 35×45 mm y no cuadrado como la de 2×2 in de EE. UU., así que no reutilices esos recortes.' },
+      { title: 'Dispara contra una pared blanca, sin gafas', body: 'Ponte de cara a una luz suave de ventana, con una pared blanca lisa detrás y lo bastante lejos de ella para no proyectar sombra. Quítate las gafas y cualquier sombrero: el portal no permite ninguno de los dos. Viste ropa formal y pulcra en un color que contraste con el blanco, expresión neutra con la boca cerrada, mirada directa a la cámara con ambos ojos abiertos y cabeza y hombros centrados.' },
+      { title: 'Recorta a 40×60 mm en SnapID y exporta un JPG', body: 'Abre la foto en SnapID y fija un tamaño personalizado de 40×60 mm (o un tamaño 2:3 en píxeles como 600×900 px: el portal indica centímetros, no píxeles, así que cualquier archivo 2:3 limpio sirve). Deja que nivele tus ojos, centre tu cabeza y limpie el fondo a blanco liso en el dispositivo, y exporta un JPG digital. Antes de subirlo, comprueba que pesa menos de 2 MB y que termina en .jpg o .jpeg: un HEIC de iPhone no sirve.' },
+      { title: 'Sube el retrato y la página de datos del pasaporte', body: 'La solicitud pide dos imágenes: tu retrato y una imagen nítida de la página de datos de tu pasaporte. Sube el retrato 4×6 en el hueco de la foto, no un recorte de la foto impresa en tu pasaporte. Si el portal avisa sobre la foto, corrige primero las causas habituales — gafas, fondo no blanco o con sombras, forma equivocada o archivo de más de 2 MB — y sube una foto nueva en vez de seguir editando la antigua.' },
+    ],
+    checklist: [
+      'Foto reciente, forma 4×6 cm (40×60 mm, vertical 2:3), no cuadrada.',
+      'Archivo JPG o JPEG de menos de 2 MB, no HEIC ni PNG.',
+      'Fondo blanco liso, sin sombras, ropa formal que contraste con el blanco.',
+      'De frente, boca cerrada, ambos ojos abiertos, sin sombrero ni gafas.',
+    ],
+    faqs: [
+      { q: '¿Qué tamaño en píxeles tiene la foto de la e-Visa de Vietnam?', a: 'El portal indica 4×6 cm y no publica tamaño en píxeles. Es una forma vertical 2:3, así que un archivo como 600×900 px encaja. Lo que la subida comprueba de verdad es el formato JPG/JPEG y que pese menos de 2 MB.' },
+      { q: '¿Puedo llevar gafas en la foto de la e-Visa de Vietnam?', a: 'No. La instrucción oficial dice sin gafas y no menciona excepciones: quítate también las graduadas, porque el brillo sobre los ojos es un motivo frecuente de aviso del portal.' },
+      { q: '¿Puedo reutilizar mi foto de pasaporte para la e-Visa de Vietnam?', a: 'Solo si ya cumple todo: reciente, forma 4×6 cm, fondo blanco, sin gafas y JPG de menos de 2 MB. Un recorte de la página de datos o un recorte cuadrado de 2×2 in no encaja: haz una foto nueva.' },
     ],
   },
 };
@@ -5867,6 +6078,37 @@ const DE_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       { q: 'Muss ich ein Foto ins Passport Seva Kendra mitbringen?', a: 'Meist nicht: In einem PSK oder Post Office PSK in Indien wird Ihr Foto zusammen mit den Fingerabdr\u00fccken am Schalter aufgenommen. Kleinkinder und einige Kategorien sind Ausnahmen; pr\u00fcfen Sie Ihre Terminunterlagen.' },
     ],
   },
+  'vietnam-evisa-photo': {
+    badge: 'Visum • Vietnam e-Visa',
+    shortTitle: 'Vietnam e-Visa Foto (4×6 cm)',
+    title: 'Vietnam e-Visa Foto: 4×6 cm, JPG unter 2 MB',
+    excerpt: 'Die offizielle Regel von evisa.gov.vn in einem Satz: aktuelles Foto 4×6 cm als JPG oder JPEG unter 2 MB, frontal, ohne Hut, ohne Brille, formelle Kleidung, weißer Hintergrund. So fotografieren und schneiden Sie es zu Hause zu.',
+    readTime: '3 Min. Lesezeit',
+    specPill: '4×6 cm • JPG <2 MB',
+    specs: [
+      { label: 'Größe', value: '4 × 6 cm (40 × 60 mm, Hochformat 2:3)' },
+      { label: 'Datei', value: 'JPG oder JPEG, unter 2 MB' },
+      { label: 'Hintergrund', value: 'Rein weiß, keine Schatten' },
+      { label: 'Pose', value: 'Frontal, ohne Hut und Brille' },
+    ],
+    steps: [
+      { title: 'Die genaue Regel kennen, bevor Sie fotografieren', body: 'Das offizielle e-Visa-Portal Vietnams, evisa.gov.vn, verlangt ein aktuelles Bild von 4×6 cm im JPG- oder JPEG-Format mit weniger als 2 MB, frontal, ohne Hut, ohne Brille, in formeller Kleidung vor weißem Hintergrund. Achten Sie auf die Form: 4×6 cm ist ein Hochformat-Rechteck 2:3 — höher und schmaler als ein Passfoto mit 35×45 mm und nicht quadratisch wie das US-Foto mit 2×2 in. Verwenden Sie diese Zuschnitte also nicht wieder.' },
+      { title: 'Vor weißer Wand fotografieren, Brille ab', body: 'Stellen Sie sich in weiches Fensterlicht vor eine schlichte weiße Wand, weit genug davon entfernt, um keinen Schatten zu werfen. Brille und Hut abnehmen — das Portal erlaubt beides nicht. Tragen Sie gepflegte, formelle Kleidung in einer Farbe, die sich vom Weiß abhebt, neutraler Ausdruck mit geschlossenem Mund, beide Augen offen und Blick gerade in die Kamera, Kopf und Schultern mittig.' },
+      { title: 'In SnapID auf 40×60 mm zuschneiden und JPG exportieren', body: 'Öffnen Sie die Aufnahme in SnapID und stellen Sie eine benutzerdefinierte Größe von 40×60 mm ein (oder eine 2:3-Pixelgröße wie 600×900 px — das Portal nennt Zentimeter, keine Pixel, also genügt jede saubere 2:3-Datei). Lassen Sie die Augen ausrichten, den Kopf zentrieren und den Hintergrund auf dem Gerät zu reinem Weiß säubern, dann exportieren Sie ein einzelnes digitales JPG. Prüfen Sie vor dem Hochladen, ob die Datei unter 2 MB liegt und wirklich auf .jpg oder .jpeg endet — ein iPhone-HEIC geht nicht.' },
+      { title: 'Porträt plus Pass-Datenseite hochladen', body: 'Der Antrag verlangt zwei Bilder: Ihr Porträt und ein klares Bild der Datenseite Ihres Passes. Laden Sie das 4×6-Porträt in das Fotofeld hoch, keinen Ausschnitt des im Pass gedruckten Fotos. Warnt das Portal vor dem Foto, beheben Sie zuerst die üblichen Ursachen — Brille, nicht weißer oder schattiger Hintergrund, falsche Form oder Datei über 2 MB — und laden Sie eine frische Aufnahme hoch, statt die alte weiter zu bearbeiten.' },
+    ],
+    checklist: [
+      'Aktuelles Foto, Form 4×6 cm (40×60 mm, Hochformat 2:3), nicht quadratisch.',
+      'JPG- oder JPEG-Datei unter 2 MB — kein HEIC oder PNG.',
+      'Rein weißer Hintergrund, keine Schatten, formelle Kleidung mit Kontrast zu Weiß.',
+      'Frontal, Mund geschlossen, beide Augen offen, ohne Hut und Brille.',
+    ],
+    faqs: [
+      { q: 'Wie groß ist ein Vietnam e-Visa Foto in Pixeln?', a: 'Das Portal nennt 4×6 cm und veröffentlicht keine Pixelgröße. Das ist ein Hochformat 2:3, eine Datei wie 600×900 px passt also. Geprüft werden beim Hochladen tatsächlich das JPG/JPEG-Format und die Dateigröße unter 2 MB.' },
+      { q: 'Darf ich auf dem Vietnam e-Visa Foto eine Brille tragen?', a: 'Nein. Die offizielle Anweisung sagt ohne Brille und nennt keine Ausnahme — nehmen Sie auch eine Sehbrille ab, denn Blendung über den Augen ist ein häufiger Grund für eine Warnung des Portals.' },
+      { q: 'Kann ich mein Passfoto für das Vietnam e-Visa wiederverwenden?', a: 'Nur wenn es bereits alles erfüllt: aktuell, Form 4×6 cm, weißer Hintergrund, ohne Brille, als JPG unter 2 MB. Ein Ausschnitt aus der Datenseite oder ein quadratischer 2×2-in-Zuschnitt passt nicht — machen Sie ein neues Foto.' },
+    ],
+  },
 };
 
 const FR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -6685,6 +6927,37 @@ const FR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       { q: 'Dois-je apporter une photo dans un Passport Seva Kendra ?', a: 'En g\u00e9n\u00e9ral non : dans un PSK ou un Post Office PSK en Inde, votre photo est prise au guichet avec vos empreintes. Les jeunes enfants et certaines cat\u00e9gories font exception ; v\u00e9rifiez les instructions de votre rendez-vous.' },
     ],
   },
+  'vietnam-evisa-photo': {
+    badge: 'Visa • e-Visa Vietnam',
+    shortTitle: 'Photo e-Visa Vietnam (4×6 cm)',
+    title: 'Photo e-Visa Vietnam : 4×6 cm, JPG moins de 2 Mo',
+    excerpt: 'La règle officielle de evisa.gov.vn en une phrase : photo récente de 4×6 cm en JPG ou JPEG de moins de 2 Mo, de face, sans chapeau, sans lunettes, tenue formelle, fond blanc. Voici comment la prendre et la recadrer chez vous.',
+    readTime: '3 min de lecture',
+    specPill: '4×6 cm • JPG <2 Mo',
+    specs: [
+      { label: 'Taille', value: '4 × 6 cm (40 × 60 mm, portrait 2:3)' },
+      { label: 'Fichier', value: 'JPG ou JPEG, moins de 2 Mo' },
+      { label: 'Fond', value: 'Blanc uni, sans ombres' },
+      { label: 'Pose', value: 'De face, sans chapeau ni lunettes' },
+    ],
+    steps: [
+      { title: 'Connaître la règle exacte avant de photographier', body: 'Le portail officiel de l’e-Visa du Vietnam, evisa.gov.vn, demande une image récente de 4×6 cm au format JPG ou JPEG, de moins de 2 Mo, de face, sans chapeau, sans lunettes, en tenue formelle, sur fond blanc. Attention à la forme : 4×6 cm est un rectangle portrait 2:3, plus haut et plus étroit qu’une photo de passeport 35×45 mm et pas carré comme la photo américaine 2×2 in ; ne réutilisez donc pas ces recadrages.' },
+      { title: 'Photographier devant un mur blanc, sans lunettes', body: 'Placez-vous face à une lumière douce de fenêtre, un mur blanc uni derrière vous, assez loin du mur pour ne pas projeter d’ombre. Retirez lunettes et chapeau : le portail n’autorise ni l’un ni l’autre. Portez une tenue formelle et soignée dans une couleur qui contraste avec le blanc, expression neutre bouche fermée, regard direct vers l’appareil, les deux yeux ouverts, tête et épaules centrées.' },
+      { title: 'Recadrer à 40×60 mm dans SnapID et exporter un JPG', body: 'Ouvrez la photo dans SnapID et définissez une taille personnalisée de 40×60 mm (ou une taille 2:3 en pixels comme 600×900 px : le portail indique des centimètres, pas des pixels, donc tout fichier 2:3 propre convient). Laissez-le aligner vos yeux, centrer votre tête et nettoyer le fond en blanc uni sur l’appareil, puis exportez un JPG numérique. Avant l’envoi, vérifiez que le fichier fait moins de 2 Mo et se termine bien par .jpg ou .jpeg : un HEIC d’iPhone ne convient pas.' },
+      { title: 'Envoyer le portrait et la page de données du passeport', body: 'La demande exige deux images : votre portrait et une image nette de la page de données de votre passeport. Envoyez le portrait 4×6 dans l’emplacement photo, pas un recadrage de la photo imprimée dans votre passeport. Si le portail signale la photo, corrigez d’abord les causes habituelles — lunettes, fond non blanc ou ombragé, mauvaise forme, fichier de plus de 2 Mo — et envoyez une photo fraîche plutôt que de retoucher encore l’ancienne.' },
+    ],
+    checklist: [
+      'Photo récente, forme 4×6 cm (40×60 mm, portrait 2:3), pas carrée.',
+      'Fichier JPG ou JPEG de moins de 2 Mo, ni HEIC ni PNG.',
+      'Fond blanc uni, sans ombres, tenue formelle contrastant avec le blanc.',
+      'De face, bouche fermée, deux yeux ouverts, sans chapeau ni lunettes.',
+    ],
+    faqs: [
+      { q: 'Quelle est la taille en pixels d’une photo e-Visa Vietnam ?', a: 'Le portail indique 4×6 cm et ne publie aucune taille en pixels. C’est une forme portrait 2:3, donc un fichier comme 600×900 px convient. Ce que l’envoi vérifie réellement, c’est le format JPG/JPEG et un poids inférieur à 2 Mo.' },
+      { q: 'Puis-je porter des lunettes sur la photo e-Visa Vietnam ?', a: 'Non. L’instruction officielle dit sans lunettes, sans exception mentionnée : retirez aussi les lunettes de vue, car les reflets sur les yeux sont une cause fréquente de signalement par le portail.' },
+      { q: 'Puis-je réutiliser ma photo de passeport pour l’e-Visa Vietnam ?', a: 'Seulement si elle remplit déjà tout : récente, forme 4×6 cm, fond blanc, sans lunettes, JPG de moins de 2 Mo. Un recadrage de la page de données ou un recadrage carré 2×2 in ne convient pas : refaites une photo.' },
+    ],
+  },
 };
 
 const PT_BR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -7501,6 +7774,37 @@ const PT_BR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       { q: 'A foto de passaporte indiano \u00e9 2\u00d72 pol ou 35\u00d745 mm?', a: 'Os dois tamanhos aparecem conforme o caminho. O envio ICAO \u00e9 imagem vertical de 630\u00d7810 px (propor\u00e7\u00e3o 35\u00d745 mm), miss\u00f5es no exterior e OCI/visto usam impress\u00e3o 2\u00d72 pol (51\u00d751 mm), e formul\u00e1rios em papel na \u00cdndia usaram 35\u00d745 mm. Siga a lista do local exato da solicita\u00e7\u00e3o.' },
       { q: 'Posso usar \u00f3culos na foto de passaporte indiano?', a: 'Tire os \u00f3culos. A diretriz ICAO do Passport Seva pede a retirada para evitar reflexos, e brilho sobre os olhos \u00e9 motivo de recusa mesmo com lentes transparentes.' },
       { q: 'Preciso levar foto a um Passport Seva Kendra?', a: 'Normalmente n\u00e3o: em um PSK ou Post Office PSK na \u00cdndia, sua foto \u00e9 capturada no balc\u00e3o junto com as digitais. Crian\u00e7as pequenas e algumas categorias s\u00e3o exce\u00e7\u00e3o; confira as instru\u00e7\u00f5es do agendamento.' },
+    ],
+  },
+  'vietnam-evisa-photo': {
+    badge: 'Visto • e-Visa do Vietnã',
+    shortTitle: 'Foto e-Visa Vietnã (4×6 cm)',
+    title: 'Foto do e-Visa do Vietnã: 4×6 cm, JPG abaixo de 2 MB',
+    excerpt: 'A regra oficial do evisa.gov.vn em uma frase: foto recente de 4×6 cm em JPG ou JPEG abaixo de 2 MB, de frente, sem chapéu, sem óculos, roupa formal e fundo branco. Veja como fotografar e recortar em casa.',
+    readTime: '3 min de leitura',
+    specPill: '4×6 cm • JPG <2 MB',
+    specs: [
+      { label: 'Tamanho', value: '4 × 6 cm (40 × 60 mm, retrato 2:3)' },
+      { label: 'Arquivo', value: 'JPG ou JPEG, abaixo de 2 MB' },
+      { label: 'Fundo', value: 'Branco liso, sem sombras' },
+      { label: 'Pose', value: 'De frente, sem chapéu nem óculos' },
+    ],
+    steps: [
+      { title: 'Conheça a regra exata antes de fotografar', body: 'O portal oficial do e-Visa do Vietnã, evisa.gov.vn, pede uma imagem recente de 4×6 cm em formato JPG ou JPEG, abaixo de 2 MB, de frente, sem chapéu, sem óculos, com roupa formal e fundo branco. Atenção ao formato: 4×6 cm é um retângulo vertical 2:3, mais alto e estreito que uma foto de passaporte de 35×45 mm e não quadrado como a foto americana de 2×2 pol, então não reutilize esses recortes.' },
+      { title: 'Fotografe diante de uma parede branca, sem óculos', body: 'Fique de frente para uma luz suave de janela, com uma parede branca lisa atrás e longe o bastante dela para não projetar sombra. Tire os óculos e qualquer chapéu: o portal não permite nenhum dos dois. Use roupa formal e arrumada em cor que contraste com o branco, expressão neutra com a boca fechada, olhar direto para a câmera com os dois olhos abertos e cabeça e ombros centralizados.' },
+      { title: 'Recorte para 40×60 mm no SnapID e exporte um JPG', body: 'Abra a foto no SnapID e defina um tamanho personalizado de 40×60 mm (ou um tamanho 2:3 em pixels como 600×900 px: o portal indica centímetros, não pixels, então qualquer arquivo 2:3 limpo serve). Deixe ele nivelar seus olhos, centralizar sua cabeça e limpar o fundo para branco liso no aparelho, e exporte um JPG digital. Antes de enviar, confira se o arquivo está abaixo de 2 MB e termina mesmo em .jpg ou .jpeg: HEIC de iPhone não serve.' },
+      { title: 'Envie o retrato e a página de dados do passaporte', body: 'A solicitação pede duas imagens: seu retrato e uma imagem nítida da página de dados do seu passaporte. Envie o retrato 4×6 no campo da foto, não um recorte da foto impressa no passaporte. Se o portal alertar sobre a foto, corrija primeiro as causas comuns — óculos, fundo não branco ou com sombras, formato errado ou arquivo acima de 2 MB — e envie uma foto nova em vez de continuar editando a antiga.' },
+    ],
+    checklist: [
+      'Foto recente, formato 4×6 cm (40×60 mm, retrato 2:3), não quadrada.',
+      'Arquivo JPG ou JPEG abaixo de 2 MB, não HEIC nem PNG.',
+      'Fundo branco liso, sem sombras, roupa formal contrastando com o branco.',
+      'De frente, boca fechada, dois olhos abertos, sem chapéu nem óculos.',
+    ],
+    faqs: [
+      { q: 'Qual é o tamanho em pixels da foto do e-Visa do Vietnã?', a: 'O portal indica 4×6 cm e não publica tamanho em pixels. É um formato vertical 2:3, então um arquivo como 600×900 px se encaixa. O que o envio realmente verifica é o formato JPG/JPEG e o tamanho abaixo de 2 MB.' },
+      { q: 'Posso usar óculos na foto do e-Visa do Vietnã?', a: 'Não. A instrução oficial diz sem óculos e não menciona exceção: tire também os óculos de grau, pois o brilho sobre os olhos é um motivo frequente de alerta do portal.' },
+      { q: 'Posso reutilizar minha foto de passaporte no e-Visa do Vietnã?', a: 'Só se ela já cumprir tudo: recente, formato 4×6 cm, fundo branco, sem óculos e JPG abaixo de 2 MB. Um recorte da página de dados ou um recorte quadrado de 2×2 pol não se encaixa: tire uma foto nova.' },
     ],
   },
 };
