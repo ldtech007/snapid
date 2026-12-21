@@ -910,9 +910,9 @@ const EN_GUIDES: GuideItem[] = [
     category: 'passports',
     badge: 'Passport \u2022 India',
     shortTitle: 'India Passport Photo Size',
-    title: 'India Passport Photo Size: 630\u00d7810 Upload vs 2\u00d72 in Print',
+    title: "India Passport Photo Size: 630×810 vs 2×2 in",
     excerpt:
-      'It depends on where you apply: ICAO upload 630\u00d7810 px with the face filling 80\u201385% on plain white, a 2\u00d72 in (51\u00d751 mm) print at missions abroad, and no photo to bring at a Passport Seva Kendra in India.',
+      "Depends where you apply: ICAO upload 630×810 px, face 80–85% on plain white; 2×2 in (51×51 mm) print at missions abroad; no photo at a Passport Seva Kendra.",
     readTime: '3 min read',
     specPill: '630\u00d7810 px \u2022 White bg',
     specs: [
@@ -967,7 +967,7 @@ const EN_GUIDES: GuideItem[] = [
     shortTitle: 'Vietnam e-Visa Photo (4×6 cm)',
     title: 'Vietnam e-Visa Photo: 4×6 cm JPG Under 2 MB',
     excerpt:
-      'The official evisa.gov.vn rule in one line: a recent 4×6 cm JPG or JPEG under 2 MB, front-facing, no hat, no glasses, formal attire, white background. Here is how to shoot and crop it at home.',
+      "The evisa.gov.vn rule: a recent 4×6 cm JPG or JPEG under 2 MB, front-facing, no hat, no glasses, formal attire, white background. Shoot and crop it at home.",
     readTime: '3 min read',
     specPill: '4×6 cm • JPG <2 MB',
     specs: [
@@ -5201,8 +5201,8 @@ const ES_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
   'india-passport-photo-size': {
     badge: 'Pasaporte \u2022 India',
     shortTitle: 'Tama\u00f1o de foto para pasaporte de India',
-    title: 'Foto para pasaporte de India: subida 630\u00d7810 o impresi\u00f3n 2\u00d72 in',
-    excerpt: 'Depende de d\u00f3nde solicites: subida ICAO de 630\u00d7810 px con la cara ocupando el 80\u201385% sobre fondo blanco, impresi\u00f3n de 2\u00d72 in (51\u00d751 mm) en misiones en el extranjero, y sin foto que llevar en un Passport Seva Kendra en India.',
+    title: "Foto de pasaporte de India: 630×810 o 2×2 in",
+    excerpt: "Según dónde solicites: subida ICAO 630×810 px, cara al 80–85% sobre fondo blanco; impresión 2×2 in (51×51 mm) en misiones; sin foto en un Passport Seva Kendra.",
     readTime: '3 min de lectura',
     specPill: '630\u00d7810 px \u2022 Fondo blanco',
     specs: [
@@ -5233,7 +5233,7 @@ const ES_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
     badge: 'Visado • e-Visa de Vietnam',
     shortTitle: 'Foto e-Visa Vietnam (4×6 cm)',
     title: 'Foto para la e-Visa de Vietnam: 4×6 cm, JPG <2 MB',
-    excerpt: 'La regla oficial de evisa.gov.vn en una frase: foto reciente de 4×6 cm en JPG o JPEG de menos de 2 MB, de frente, sin sombrero, sin gafas, ropa formal y fondo blanco. Así la haces y recortas en casa.',
+    excerpt: "Regla de evisa.gov.vn: foto reciente 4×6 cm en JPG/JPEG de menos de 2 MB, de frente, sin sombrero ni gafas, ropa formal, fondo blanco. Hazla en casa.",
     readTime: '3 min de lectura',
     specPill: '4×6 cm • JPG <2 MB',
     specs: [
@@ -6050,8 +6050,8 @@ const DE_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
   'india-passport-photo-size': {
     badge: 'Reisepass \u2022 Indien',
     shortTitle: 'Indische Passfotogr\u00f6\u00dfe',
-    title: 'Indische Passfotogr\u00f6\u00dfe: 630\u00d7810 Upload oder 2\u00d72 Zoll Druck',
-    excerpt: 'Es h\u00e4ngt vom Antragsweg ab: ICAO-Upload 630\u00d7810 px mit Gesicht auf 80\u201385% vor wei\u00dfem Hintergrund, 2\u00d72 Zoll (51\u00d751 mm) Druck bei Vertretungen im Ausland, und kein Foto mitbringen im Passport Seva Kendra in Indien.',
+    title: "Indische Passfotogröße: 630×810 oder 2×2 Zoll",
+    excerpt: "Je nach Antragsweg: ICAO-Upload 630×810 px, Gesicht 80–85% auf Weiß; 2×2 Zoll (51×51 mm) bei Vertretungen im Ausland; im Passport Seva Kendra kein Foto nötig.",
     readTime: '3 Min. Lesezeit',
     specPill: '630\u00d7810 px \u2022 Wei\u00dfer Hintergrund',
     specs: [
@@ -6082,7 +6082,7 @@ const DE_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
     badge: 'Visum • Vietnam e-Visa',
     shortTitle: 'Vietnam e-Visa Foto (4×6 cm)',
     title: 'Vietnam e-Visa Foto: 4×6 cm, JPG unter 2 MB',
-    excerpt: 'Die offizielle Regel von evisa.gov.vn in einem Satz: aktuelles Foto 4×6 cm als JPG oder JPEG unter 2 MB, frontal, ohne Hut, ohne Brille, formelle Kleidung, weißer Hintergrund. So fotografieren und schneiden Sie es zu Hause zu.',
+    excerpt: "Regel von evisa.gov.vn: aktuelles Foto 4×6 cm als JPG/JPEG unter 2 MB, frontal, ohne Hut und Brille, formelle Kleidung, weißer Hintergrund – zu Hause machbar.",
     readTime: '3 Min. Lesezeit',
     specPill: '4×6 cm • JPG <2 MB',
     specs: [
@@ -6899,8 +6899,8 @@ const FR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
   'india-passport-photo-size': {
     badge: 'Passeport \u2022 Inde',
     shortTitle: 'Taille de photo de passeport indien',
-    title: 'Photo de passeport indien : envoi 630\u00d7810 ou impression 2\u00d72 po',
-    excerpt: 'Cela d\u00e9pend du lieu de demande : envoi ICAO de 630\u00d7810 px avec le visage occupant 80\u201385% sur fond blanc, impression 2\u00d72 po (51\u00d751 mm) dans les missions \u00e0 l\u2019\u00e9tranger, et aucune photo \u00e0 apporter dans un Passport Seva Kendra en Inde.',
+    title: "Photo de passeport indien : 630×810 ou 2×2 po",
+    excerpt: "Selon le lieu de demande : envoi ICAO 630×810 px, visage à 80–85% sur fond blanc, impression 2×2 po (51×51 mm) en mission, aucune photo au Passport Seva Kendra.",
     readTime: '3 min de lecture',
     specPill: '630\u00d7810 px \u2022 Fond blanc',
     specs: [
@@ -6931,7 +6931,7 @@ const FR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
     badge: 'Visa • e-Visa Vietnam',
     shortTitle: 'Photo e-Visa Vietnam (4×6 cm)',
     title: 'Photo e-Visa Vietnam : 4×6 cm, JPG moins de 2 Mo',
-    excerpt: 'La règle officielle de evisa.gov.vn en une phrase : photo récente de 4×6 cm en JPG ou JPEG de moins de 2 Mo, de face, sans chapeau, sans lunettes, tenue formelle, fond blanc. Voici comment la prendre et la recadrer chez vous.',
+    excerpt: "La règle d'evisa.gov.vn : photo récente 4×6 cm en JPG/JPEG de moins de 2 Mo, de face, sans chapeau ni lunettes, tenue formelle, fond blanc. À faire chez vous.",
     readTime: '3 min de lecture',
     specPill: '4×6 cm • JPG <2 Mo',
     specs: [
@@ -7748,8 +7748,8 @@ const PT_BR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
   'india-passport-photo-size': {
     badge: 'Passaporte \u2022 \u00cdndia',
     shortTitle: 'Tamanho da foto de passaporte indiano',
-    title: 'Foto de passaporte indiano: envio 630\u00d7810 ou impress\u00e3o 2\u00d72 pol',
-    excerpt: 'Depende de onde voc\u00ea solicita: envio ICAO de 630\u00d7810 px com o rosto ocupando 80\u201385% em fundo branco, impress\u00e3o de 2\u00d72 pol (51\u00d751 mm) em miss\u00f5es no exterior, e nenhuma foto para levar a um Passport Seva Kendra na \u00cdndia.',
+    title: "Foto de passaporte indiano: 630×810 ou 2×2 pol",
+    excerpt: "Depende de onde solicita: envio ICAO 630×810 px, rosto a 80–85% em fundo branco; impressão 2×2 pol (51×51 mm) em missões; sem foto no Passport Seva Kendra.",
     readTime: '3 min de leitura',
     specPill: '630\u00d7810 px \u2022 Fundo branco',
     specs: [
@@ -7779,8 +7779,8 @@ const PT_BR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
   'vietnam-evisa-photo': {
     badge: 'Visto • e-Visa do Vietnã',
     shortTitle: 'Foto e-Visa Vietnã (4×6 cm)',
-    title: 'Foto do e-Visa do Vietnã: 4×6 cm, JPG abaixo de 2 MB',
-    excerpt: 'A regra oficial do evisa.gov.vn em uma frase: foto recente de 4×6 cm em JPG ou JPEG abaixo de 2 MB, de frente, sem chapéu, sem óculos, roupa formal e fundo branco. Veja como fotografar e recortar em casa.',
+    title: "Foto do e-Visa do Vietnã: 4×6 cm, JPG até 2 MB",
+    excerpt: "Regra do evisa.gov.vn: foto recente 4×6 cm em JPG/JPEG abaixo de 2 MB, de frente, sem chapéu nem óculos, roupa formal, fundo branco. Fotografe em casa.",
     readTime: '3 min de leitura',
     specPill: '4×6 cm • JPG <2 MB',
     specs: [
