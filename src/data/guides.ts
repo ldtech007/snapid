@@ -65,6 +65,7 @@ export const GUIDE_SLUGS = [
   'baby-passport-photo-at-home',
   'india-passport-photo-size',
   'vietnam-evisa-photo',
+  'taiwan-passport-photo',
 ] as const;
 
 export type GuideSlug = (typeof GUIDE_SLUGS)[number];
@@ -1015,6 +1016,61 @@ const EN_GUIDES: GuideItem[] = [
       },
     ],
   },
+  {
+    slug: 'taiwan-passport-photo',
+    category: 'passports',
+    badge: 'Passport • Taiwan',
+    shortTitle: 'Taiwan Passport Photo (35×45 mm)',
+    title: 'Taiwan Passport Photo: 35×45 mm, Head 32–36 mm',
+    excerpt:
+      'BOCA rule: two identical colour photos from the last 6 months, 35×45 mm, head 32–36 mm chin to crown, plain white background, ears visible.',
+    readTime: '3 min read',
+    specPill: '35×45 mm • White bg',
+    specs: [
+      { label: 'Print Size', value: '35 × 45 mm (3.5 × 4.5 cm, no border)' },
+      { label: 'Head Height', value: '32–36 mm chin to crown (70–80%)' },
+      { label: 'Background', value: 'Plain white, no shadows' },
+      { label: 'Digital File', value: 'JPG/JPEG, ≥413×531 px, ≤5 MB' },
+    ],
+    steps: [
+      {
+        title: 'Know the exact BOCA rule before you shoot',
+        body: 'Taiwan’s Bureau of Consular Affairs (BOCA) asks for two identical colour photographs taken within the last six months, 35 mm wide by 45 mm tall excluding any border, with the head measuring 32–36 mm from chin to crown — about 70–80% of the photo height — centred, on a plain white background. It is not the square US 2×2 in crop and not China’s narrower 33×48 mm, so do not reuse those files.',
+      },
+      {
+        title: 'Shoot at eye level, about 1.2 m away, against a real white wall',
+        body: 'BOCA specifies the lens at eye level, roughly 1.2 m from your face (at least 1 m), with even lighting and no shadows or reflections — a close-up selfie distorts the head ratio. Face the camera with a neutral expression, mouth closed, both eyes open, hair clear of eyebrows and eyes, and both edges of the face and your ears visible. Glasses are allowed only without glare, tint, or thick frames covering the eyes; coloured contact lenses are not allowed.',
+      },
+      {
+        title: 'Crop to 35×45 mm in SnapID and check the head band',
+        body: 'Open the shot in SnapID, set a custom size of 35×45 mm, and scale so chin-to-crown lands inside 32–36 mm with the head centred and the top of the shoulders showing. Keep your true appearance: BOCA does not permit composite, mirrored, or altered photos, so shoot against a real white background, skip beauty filters, and do not flip a selfie. Export a JPG of at least 413×531 px and no more than 5 MB for upload, or a 4×6 print sheet to print on high-quality photo paper and cut to 35×45 mm.',
+      },
+      {
+        title: 'Submit two identical prints — or upload, then still bring one print',
+        body: 'Paper applications need two identical prints. If you apply at BOCA or a MOFA branch office through the online appointment system, you may upload the JPG instead, but individual online applicants must still attach one identical colour paper photo, because the printed application sheet is black and white only. If the photo is rejected, BOCA asks for two new current paper photos — fix the head size, shadows, or covered ears and reshoot rather than editing further.',
+      },
+    ],
+    checklist: [
+      'Colour photo taken within the last 6 months; two identical prints.',
+      '35×45 mm without border; head 32–36 mm chin to crown, centred.',
+      'Plain white background, even light, no shadows, reflections, or red-eye.',
+      'Neutral expression, mouth closed, ears and both face edges visible; no coloured contacts.',
+    ],
+    faqs: [
+      {
+        q: 'Can I wear glasses in a Taiwan passport photo?',
+        a: 'Yes, if your eyes are clearly visible with no reflection or glare. Avoid tinted lenses and thick frames, and make sure the frame covers no part of the eyes. Coloured or circle contact lenses are not allowed.',
+      },
+      {
+        q: 'Can I reuse a US 2×2 in or China 33×48 mm photo for Taiwan?',
+        a: 'No. Taiwan’s frame is 35×45 mm with a 32–36 mm head band. A square US crop or the narrower, taller China crop puts the head ratio outside that band, so crop fresh from the original shot.',
+      },
+      {
+        q: 'What file does the BOCA online upload need?',
+        a: 'JPG or JPEG in RGB colour, at least 413 px wide by 531 px tall, and no larger than 5 MB. Individual online applicants still attach one identical colour paper photo.',
+      },
+    ],
+  },
 ];
 
 const ZH_CN_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -1862,6 +1918,58 @@ const ZH_CN_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       { q: '越南电子签照片换算成像素是多大？', a: '门户写的是 4×6 cm，没有公布像素尺寸。这是 2:3 竖版形状，600×900 px 这类文件就符合。上传实际检查的是 JPG/JPEG 格式和小于 2 MB 的文件大小。' },
       { q: '越南电子签照片可以戴眼镜吗？', a: '不可以。官方说明明确写无眼镜、未提例外，近视眼镜也要摘——镜面反光遮眼是门户标记照片不合格的常见原因。' },
       { q: '能用护照照片申请越南电子签吗？', a: '只有本身就符合要求才行：近期、4×6 cm 形状、白底、无眼镜、JPG 小于 2 MB。从护照资料页裁的图、或 2×2 英寸正方形裁剪都不符合，建议重新拍一张。' },
+    ],
+  },
+  'taiwan-passport-photo': {
+    badge: '护照 • 台湾',
+    shortTitle: '台湾护照照片（35×45 mm）',
+    title: '台湾护照照片：35×45 mm，头部 32–36 mm',
+    excerpt: '领事事务局（BOCA）要求：近 6 个月内两张相同彩色照片，35×45 mm，头顶至下巴 32–36 mm，纯白底，露出双耳。',
+    readTime: '3 分钟阅读',
+    specPill: '35×45 mm • 白底',
+    specs: [
+      { label: '冲印尺寸', value: '35 × 45 mm（3.5 × 4.5 cm，不含边框）' },
+      { label: '头部高度', value: '头顶至下巴 32–36 mm（70–80%）' },
+      { label: '背景', value: '纯白，无阴影' },
+      { label: '电子文件', value: 'JPG/JPEG，≥413×531 px，≤5 MB' },
+    ],
+    steps: [
+      {
+        title: '先看清 BOCA 的确切规格再拍',
+        body: '台湾外交部领事事务局（BOCA）要求缴交最近 6 个月内拍摄的两张相同彩色照片，宽 35 mm、高 45 mm（不含边框），头顶至下巴 32–36 mm，约占照片高度 70–80%，头部置中，纯白背景。它不是美国的正方形 2×2 英寸，也不是中国大陆较窄的 33×48 mm，这两种裁切都不能直接套用。',
+      },
+      {
+        title: '镜头与眼睛同高、距脸约 1.2 m，靠真实白墙拍',
+        body: 'BOCA 规定镜头对齐眼睛高度、距脸约 1.2 m（至少 1 m），光线均匀、无阴影无反光——近距离自拍会把头部比例拍变形。正对镜头、表情自然、闭口、双眼睁开，头发不遮眉眼，脸部两侧轮廓与双耳都要露出。眼镜可以戴，但不能反光、不能是有色镜片、粗框不能遮住眼睛；有色隐形眼镜不允许。',
+      },
+      {
+        title: '在 SnapID 裁成 35×45 mm 并核对头部比例',
+        body: '把照片导入 SnapID，自定义尺寸设为 35×45 mm，缩放至头顶至下巴落在 32–36 mm，头部置中并露出肩膀上缘。保持真实容貌：BOCA 不接受合成、左右翻转或修过的照片，所以靠真实白墙拍、不用美颜滤镜、自拍也不要镜像翻转。导出至少 413×531 px、不超过 5 MB 的 JPG 用于上传，或导出 4×6 冲印排版，用高品质相纸冲印后裁成 35×45 mm。',
+      },
+      {
+        title: '缴两张相同纸本——或线上上传后仍附一张纸本',
+        body: '纸本申请要两张相同照片。若在 BOCA 或外交部办事处走线上预约系统，可上传 JPG，但个人线上申请仍须附一张相同的彩色纸本照片，因为系统印出的申请表只有黑白。若照片不合格，BOCA 会要求补缴两张新的纸本照片——把头部尺寸、阴影或遮耳问题改好重拍，不要继续修图。',
+      },
+    ],
+    checklist: [
+      '近 6 个月内拍摄的彩色照片，两张相同。',
+      '35×45 mm 不含边框；头顶至下巴 32–36 mm，置中。',
+      '纯白背景、光线均匀，无阴影、反光或红眼。',
+      '表情自然、闭口，双耳与脸部两侧露出；不戴有色隐形眼镜。',
+    ],
+    faqs: [
+      {
+        q: '台湾护照照片可以戴眼镜吗？',
+        a: '可以，但双眼必须清晰可见、无反光。避免有色镜片和粗框，镜框不能遮住眼睛任何部分；有色或放大片隐形眼镜不允许。',
+      },
+      {
+        q: '美国 2×2 英寸或大陆 33×48 mm 照片能用于台湾护照吗？',
+        a: '不能。台湾的画幅是 35×45 mm、头部 32–36 mm，正方形美国裁切或较窄较高的大陆裁切都会让头部比例超出范围，请用原图重新裁切。',
+      },
+      {
+        q: 'BOCA 线上上传需要什么文件？',
+        a: 'JPG 或 JPEG、RGB 彩色，宽至少 413 px、高至少 531 px，不超过 5 MB。个人线上申请仍须附一张相同的彩色纸本照片。',
+      },
     ],
   },
 };
@@ -2713,6 +2821,58 @@ const ZH_TW_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       { q: '能用護照照片申請越南電子簽嗎？', a: '只有本身就符合要求才行：近期、4×6 cm 形狀、白底、無眼鏡、JPG 小於 2 MB。從護照資料頁裁的圖、或 2×2 吋正方形裁切都不符合，建議重新拍一張。' },
     ],
   },
+  'taiwan-passport-photo': {
+    badge: '護照 • 台灣',
+    shortTitle: '台灣護照照片（2 吋大頭照）',
+    title: '台灣護照照片：直 4.5×橫 3.5 公分，頭部 3.2–3.6 公分',
+    excerpt: '領事事務局（BOCA）規格：近 6 個月內兩張相同彩色照片，直 4.5×橫 3.5 公分，頭頂至下巴 3.2–3.6 公分，純白底，露出雙耳。',
+    readTime: '3 分鐘閱讀',
+    specPill: '35×45 mm • 白底',
+    specs: [
+      { label: '沖印尺寸', value: '直 4.5 × 橫 3.5 公分（不含邊框）' },
+      { label: '頭部高度', value: '頭頂至下巴 3.2–3.6 公分（70–80%）' },
+      { label: '背景', value: '純白，無陰影' },
+      { label: '電子檔案', value: 'JPG/JPEG，≥413×531 px，≤5 MB' },
+    ],
+    steps: [
+      {
+        title: '先看清 BOCA 的確切規格再拍',
+        body: '外交部領事事務局（BOCA）要求繳交最近 6 個月內拍攝的兩張相同彩色照片，直 4.5 公分、橫 3.5 公分（不含邊框），頭頂至下巴 3.2–3.6 公分，約占照片高度 70–80%，頭部置中，純白背景。台灣習慣稱它 2 吋大頭照，但官方寫的是公分數；它不是美國的正方形 2×2 吋，也不是中國大陸較窄的 33×48 mm，這兩種裁切都不能直接套用。',
+      },
+      {
+        title: '鏡頭與眼睛同高、距臉約 1.2 m，靠真實白牆拍',
+        body: 'BOCA 規定鏡頭對齊眼睛高度、距臉約 1.2 m（至少 1 m），光線均勻、無陰影無反光——近距離自拍會把頭部比例拍變形。正對鏡頭、表情自然、閉口、雙眼睜開，頭髮不遮眉眼，臉部兩側輪廓與雙耳都要露出。眼鏡可以戴，但不能反光、不能是有色鏡片、粗框不能遮住眼睛；有色隱形眼鏡不允許。',
+      },
+      {
+        title: '在 SnapID 裁成 35×45 mm 並核對頭部比例',
+        body: '把照片匯入 SnapID，自訂尺寸設為 35×45 mm，縮放至頭頂至下巴落在 32–36 mm，頭部置中並露出肩膀上緣。保持真實容貌：BOCA 不接受合成、左右翻轉或修過的照片，所以靠真實白牆拍、不用美顏濾鏡、自拍也不要鏡像翻轉。匯出至少 413×531 px、不超過 5 MB 的 JPG 用於上傳，或匯出 4×6 沖印排版，用高品質相紙沖印後裁成 35×45 mm。',
+      },
+      {
+        title: '繳兩張相同紙本——或線上上傳後仍附一張紙本',
+        body: '紙本申請要兩張相同照片。若在 BOCA 或外交部辦事處走線上預約系統，可上傳 JPG，但個人線上申請仍須附一張相同的彩色紙本照片，因為系統印出的申請表只有黑白。若照片不合格，BOCA 會要求補繳兩張新的紙本照片——把頭部尺寸、陰影或遮耳問題改好重拍，不要繼續修圖。',
+      },
+    ],
+    checklist: [
+      '近 6 個月內拍攝的彩色照片，兩張相同。',
+      '直 4.5×橫 3.5 公分不含邊框；頭頂至下巴 3.2–3.6 公分，置中。',
+      '純白背景、光線均勻，無陰影、反光或紅眼。',
+      '表情自然、閉口，雙耳與臉部兩側露出；不戴有色隱形眼鏡。',
+    ],
+    faqs: [
+      {
+        q: '台灣護照照片可以戴眼鏡嗎？',
+        a: '可以，但雙眼必須清晰可見、無反光。避免有色鏡片和粗框，鏡框不能遮住眼睛任何部分；有色或放大片隱形眼鏡不允許。',
+      },
+      {
+        q: '美國 2×2 吋或大陸 33×48 mm 照片能用於台灣護照嗎？',
+        a: '不能。台灣的畫幅是 35×45 mm、頭部 32–36 mm，正方形美國裁切或較窄較高的大陸裁切都會讓頭部比例超出範圍，請用原圖重新裁切。',
+      },
+      {
+        q: 'BOCA 線上上傳需要什麼檔案？',
+        a: 'JPG 或 JPEG、RGB 彩色，寬至少 413 px、高至少 531 px，不超過 5 MB。個人線上申請仍須附一張相同的彩色紙本照片。',
+      },
+    ],
+  },
 };
 
 const JA_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -3560,6 +3720,58 @@ const JA_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       { q: 'ベトナム eビザ写真はピクセルで何サイズですか？', a: 'ポータルは 4×6 cm と表記し、ピクセルサイズは公表していません。2:3 の縦長なので 600×900 px のようなファイルが合います。アップロードで実際に確認されるのは JPG/JPEG 形式と 2 MB未満というファイルサイズです。' },
       { q: 'ベトナム eビザ写真で眼鏡はかけられますか？', a: 'かけられません。公式案内は眼鏡なしと明記し例外も示していないので、度付き眼鏡も外してください。レンズの反射で目が隠れるのは、ポータルが写真を弾く定番の理由です。' },
       { q: 'パスポート写真をベトナム eビザに流用できますか？', a: '条件をすでに満たす場合のみです：最近の撮影、4×6 cm の形、白背景、眼鏡なし、2 MB未満の JPG。パスポートのデータページから切り取った画像や 2×2 インチ正方形は合いません。新しく撮り直しましょう。' },
+    ],
+  },
+  'taiwan-passport-photo': {
+    badge: 'パスポート • 台湾',
+    shortTitle: '台湾パスポート写真（35×45 mm）',
+    title: '台湾パスポート写真：35×45 mm、頭部 32–36 mm',
+    excerpt: '領事事務局（BOCA）の規定：6か月以内に撮影した同じカラー写真2枚、35×45 mm、頭頂からあごまで32–36 mm、白背景、両耳が見えること。',
+    readTime: '3分で読めます',
+    specPill: '35×45 mm • 白背景',
+    specs: [
+      { label: 'プリントサイズ', value: '35 × 45 mm（3.5 × 4.5 cm、枠なし）' },
+      { label: '頭部の高さ', value: '頭頂からあごまで32–36 mm（70–80%）' },
+      { label: '背景', value: '無地の白、影なし' },
+      { label: 'デジタルファイル', value: 'JPG/JPEG、413×531 px以上、5 MB以下' },
+    ],
+    steps: [
+      {
+        title: '撮影前にBOCAの正確な規定を確認する',
+        body: '台湾外交部領事事務局（BOCA）は、6か月以内に撮影した同じカラー写真2枚を求めます。サイズは枠を除く幅35 mm×高さ45 mm、頭頂からあごまでは32–36 mm（写真の高さの約70–80%）、頭は中央、白背景です。米国の正方形2×2インチでも、中国本土の細長い33×48 mmでもないため、それらの切り取りは流用できません。',
+      },
+      {
+        title: '目の高さ、顔から約1.2 m、白い壁の前で撮影する',
+        body: 'BOCAはレンズを目の高さに合わせ、顔から約1.2 m（最低1 m）、均一な光で影や反射がないことを指定しています。近距離の自撮りは頭の比率を歪めます。カメラを正面から見て、自然な表情で口を閉じ、両目を開け、髪が眉や目にかからず、顔の両端と両耳が見えるようにします。眼鏡は反射・色付きレンズ・目を覆う太いフレームがなければ可、カラーコンタクトは不可です。',
+      },
+      {
+        title: 'SnapIDで35×45 mmに切り取り、頭部の比率を確認する',
+        body: '写真をSnapIDで開き、カスタムサイズ35×45 mmに設定して、頭頂からあごまでが32–36 mmに収まり、頭が中央で肩の上部が見えるよう調整します。実物どおりの容貌を保ってください。BOCAは合成・左右反転・加工した写真を認めていないため、本物の白い壁の前で撮り、美顔フィルターは使わず、自撮りを反転させないでください。アップロード用に413×531 px以上・5 MB以下のJPGを書き出すか、4×6プリントシートを高品質な写真用紙に印刷して35×45 mmに切ります。',
+      },
+      {
+        title: '同じプリント2枚を提出——オンラインでも紙1枚は必要',
+        body: '紙の申請には同じ写真2枚が必要です。BOCAまたは外交部の出先機関でオンライン予約システムを使う場合はJPGをアップロードできますが、個人のオンライン申請では、印刷される申請書が白黒のため、同じカラー写真1枚の添付が依然として必要です。不合格の場合は新しい紙の写真2枚を求められます。頭のサイズ、影、耳の隠れを直して撮り直し、加工を重ねないでください。',
+      },
+    ],
+    checklist: [
+      '6か月以内に撮影したカラー写真、同じものを2枚。',
+      '枠なし35×45 mm、頭頂からあごまで32–36 mm、中央配置。',
+      '無地の白背景、均一な光、影・反射・赤目なし。',
+      '自然な表情、口を閉じ、両耳と顔の両端が見える。カラーコンタクト不可。',
+    ],
+    faqs: [
+      {
+        q: '台湾のパスポート写真で眼鏡はかけられますか？',
+        a: 'はい。両目がはっきり見え、反射やまぶしさがなければ可能です。色付きレンズと太いフレームは避け、フレームが目の一部も覆わないようにしてください。カラーコンタクトは認められていません。',
+      },
+      {
+        q: '米国の2×2インチや中国の33×48 mm写真を台湾に流用できますか？',
+        a: 'できません。台湾の枠は35×45 mmで頭部は32–36 mmです。正方形の米国サイズや細長い中国サイズでは頭の比率が範囲外になるため、元の写真から切り取り直してください。',
+      },
+      {
+        q: 'BOCAのオンラインアップロードにはどんなファイルが必要ですか？',
+        a: 'RGBカラーのJPGまたはJPEG、幅413 px以上・高さ531 px以上、5 MB以下です。個人のオンライン申請でも同じカラー写真1枚の添付が必要です。',
+      },
     ],
   },
 };
@@ -4411,6 +4623,58 @@ const KO_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       { q: '여권사진을 베트남 전자비자에 재사용해도 되나요?', a: '이미 조건을 만족할 때만 가능합니다: 최근 촬영, 4×6 cm 모양, 흰 배경, 안경 없음, 2 MB 미만 JPG. 여권 정보면에서 잘라낸 이미지나 2×2인치 정사각형은 맞지 않으니 새로 찍으세요.' },
     ],
   },
+  'taiwan-passport-photo': {
+    badge: '여권 • 대만',
+    shortTitle: '대만 여권 사진(35×45 mm)',
+    title: '대만 여권 사진: 35×45 mm, 머리 32–36 mm',
+    excerpt: '영사사무국(BOCA) 규정: 최근 6개월 이내 촬영한 동일한 컬러 사진 2매, 35×45 mm, 정수리부터 턱까지 32–36 mm, 흰 배경, 양쪽 귀 노출.',
+    readTime: '3분 읽기',
+    specPill: '35×45 mm • 흰 배경',
+    specs: [
+      { label: '인화 크기', value: '35 × 45 mm(3.5 × 4.5 cm, 테두리 제외)' },
+      { label: '머리 높이', value: '정수리부터 턱까지 32–36 mm(70–80%)' },
+      { label: '배경', value: '민무늬 흰색, 그림자 없음' },
+      { label: '디지털 파일', value: 'JPG/JPEG, 413×531 px 이상, 5 MB 이하' },
+    ],
+    steps: [
+      {
+        title: '찍기 전에 BOCA의 정확한 규정을 확인하세요',
+        body: '대만 외교부 영사사무국(BOCA)은 최근 6개월 이내에 촬영한 동일한 컬러 사진 2매를 요구합니다. 크기는 테두리를 제외한 가로 35 mm × 세로 45 mm, 정수리부터 턱까지 32–36 mm(사진 높이의 약 70–80%), 머리는 중앙, 배경은 흰색입니다. 미국의 정사각형 2×2인치도, 중국 본토의 좁고 긴 33×48 mm도 아니므로 그 크롭을 재사용하면 안 됩니다.',
+      },
+      {
+        title: '눈높이에서 얼굴과 약 1.2 m 거리, 실제 흰 벽 앞에서 찍으세요',
+        body: 'BOCA는 렌즈를 눈높이에 맞추고 얼굴에서 약 1.2 m(최소 1 m) 떨어져, 그림자나 반사 없이 고른 조명으로 찍도록 규정합니다. 가까운 셀카는 머리 비율을 왜곡합니다. 카메라를 정면으로 보고 자연스러운 표정으로 입을 다물고 양쪽 눈을 뜨며, 머리카락이 눈썹과 눈을 가리지 않고 얼굴 양쪽 윤곽과 양쪽 귀가 보여야 합니다. 안경은 반사·색 렌즈·눈을 가리는 두꺼운 테가 없을 때만 가능하고, 컬러 렌즈는 허용되지 않습니다.',
+      },
+      {
+        title: 'SnapID에서 35×45 mm로 자르고 머리 비율을 확인하세요',
+        body: '사진을 SnapID에서 열어 사용자 지정 크기를 35×45 mm로 설정하고, 정수리부터 턱까지가 32–36 mm 안에 들어오며 머리가 중앙에 있고 어깨 윗부분이 보이도록 조정하세요. 실제 모습 그대로 유지하세요. BOCA는 합성·좌우 반전·수정한 사진을 허용하지 않으므로 실제 흰 벽 앞에서 찍고, 뷰티 필터를 쓰지 말고, 셀카를 뒤집지 마세요. 업로드용으로 413×531 px 이상, 5 MB 이하 JPG를 내보내거나, 4×6 인화 시트를 고품질 사진 용지에 인쇄해 35×45 mm로 자르세요.',
+      },
+      {
+        title: '동일한 인화 사진 2매 제출 — 온라인이어도 종이 1매 필요',
+        body: '종이 신청에는 동일한 사진 2매가 필요합니다. BOCA나 외교부 지부에서 온라인 예약 시스템을 이용하면 JPG를 업로드할 수 있지만, 개인 온라인 신청자는 출력되는 신청서가 흑백이라 동일한 컬러 사진 1매를 여전히 첨부해야 합니다. 사진이 반려되면 새로운 종이 사진 2매를 요구합니다. 머리 크기, 그림자, 가려진 귀를 고쳐 다시 찍고, 추가 수정으로 해결하려 하지 마세요.',
+      },
+    ],
+    checklist: [
+      '최근 6개월 이내 촬영한 컬러 사진, 동일한 것 2매.',
+      '테두리 없는 35×45 mm, 정수리부터 턱까지 32–36 mm, 중앙 배치.',
+      '민무늬 흰 배경, 고른 조명, 그림자·반사·적목 없음.',
+      '자연스러운 표정, 입 다물기, 양쪽 귀와 얼굴 윤곽 노출, 컬러 렌즈 금지.',
+    ],
+    faqs: [
+      {
+        q: '대만 여권 사진에 안경을 써도 되나요?',
+        a: '네. 양쪽 눈이 선명하게 보이고 반사나 눈부심이 없으면 됩니다. 색 렌즈와 두꺼운 테는 피하고, 테가 눈의 일부도 가리지 않아야 합니다. 컬러·서클 렌즈는 허용되지 않습니다.',
+      },
+      {
+        q: '미국 2×2인치나 중국 33×48 mm 사진을 대만에 재사용할 수 있나요?',
+        a: '안 됩니다. 대만의 틀은 35×45 mm에 머리 32–36 mm입니다. 정사각형 미국 크롭이나 좁고 긴 중국 크롭은 머리 비율이 범위를 벗어나므로 원본에서 새로 자르세요.',
+      },
+      {
+        q: 'BOCA 온라인 업로드에는 어떤 파일이 필요한가요?',
+        a: 'RGB 컬러 JPG 또는 JPEG, 가로 413 px 이상, 세로 531 px 이상, 5 MB 이하입니다. 개인 온라인 신청자도 동일한 컬러 사진 1매를 첨부해야 합니다.',
+      },
+    ],
+  },
 };
 
 const ES_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -5258,6 +5522,58 @@ const ES_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       { q: '¿Qué tamaño en píxeles tiene la foto de la e-Visa de Vietnam?', a: 'El portal indica 4×6 cm y no publica tamaño en píxeles. Es una forma vertical 2:3, así que un archivo como 600×900 px encaja. Lo que la subida comprueba de verdad es el formato JPG/JPEG y que pese menos de 2 MB.' },
       { q: '¿Puedo llevar gafas en la foto de la e-Visa de Vietnam?', a: 'No. La instrucción oficial dice sin gafas y no menciona excepciones: quítate también las graduadas, porque el brillo sobre los ojos es un motivo frecuente de aviso del portal.' },
       { q: '¿Puedo reutilizar mi foto de pasaporte para la e-Visa de Vietnam?', a: 'Solo si ya cumple todo: reciente, forma 4×6 cm, fondo blanco, sin gafas y JPG de menos de 2 MB. Un recorte de la página de datos o un recorte cuadrado de 2×2 in no encaja: haz una foto nueva.' },
+    ],
+  },
+  'taiwan-passport-photo': {
+    badge: 'Pasaporte • Taiwán',
+    shortTitle: 'Foto pasaporte Taiwán (35×45 mm)',
+    title: 'Foto para pasaporte de Taiwán: 35×45 mm, cabeza 32–36 mm',
+    excerpt: 'Regla de la BOCA: dos fotos en color idénticas de los últimos 6 meses, 35×45 mm, cabeza de 32–36 mm de la barbilla a la coronilla, fondo blanco, orejas visibles.',
+    readTime: '3 min de lectura',
+    specPill: '35×45 mm • Fondo blanco',
+    specs: [
+      { label: 'Tamaño impreso', value: '35 × 45 mm (3,5 × 4,5 cm, sin borde)' },
+      { label: 'Altura de la cabeza', value: '32–36 mm barbilla a coronilla (70–80%)' },
+      { label: 'Fondo', value: 'Blanco liso, sin sombras' },
+      { label: 'Archivo digital', value: 'JPG/JPEG, ≥413×531 px, ≤5 MB' },
+    ],
+    steps: [
+      {
+        title: 'Conoce la regla exacta de la BOCA antes de disparar',
+        body: 'La Oficina de Asuntos Consulares de Taiwán (BOCA) pide dos fotografías en color idénticas tomadas en los últimos seis meses, de 35 mm de ancho por 45 mm de alto sin contar el borde, con la cabeza midiendo 32–36 mm de la barbilla a la coronilla —alrededor del 70–80% de la altura— centrada y sobre fondo blanco liso. No es el recorte cuadrado de 2×2 in de EE. UU. ni el más estrecho de 33×48 mm de China continental, así que no reutilices esos archivos.',
+      },
+      {
+        title: 'Fotografía a la altura de los ojos, a unos 1,2 m, ante una pared blanca real',
+        body: 'La BOCA especifica el objetivo a la altura de los ojos, a unos 1,2 m de la cara (mínimo 1 m), con luz uniforme y sin sombras ni reflejos: un selfi de cerca deforma la proporción de la cabeza. Mira a la cámara con expresión neutra, boca cerrada, ojos abiertos, pelo sin tapar cejas ni ojos, y ambos lados de la cara y las orejas visibles. Las gafas solo valen sin reflejos, sin cristales tintados y sin monturas gruesas que tapen los ojos; las lentillas de colores no están permitidas.',
+      },
+      {
+        title: 'Recorta a 35×45 mm en SnapID y comprueba la franja de la cabeza',
+        body: 'Abre la foto en SnapID, ajusta un tamaño personalizado de 35×45 mm y escala para que de la barbilla a la coronilla quede entre 32 y 36 mm, con la cabeza centrada y la parte superior de los hombros visible. Mantén tu aspecto real: la BOCA no permite fotos compuestas, espejadas ni alteradas, así que dispara ante una pared blanca real, sin filtros de belleza y sin voltear el selfi. Exporta un JPG de al menos 413×531 px y máximo 5 MB para subirlo, o una hoja 4×6 para imprimir en papel fotográfico de alta calidad y recortar a 35×45 mm.',
+      },
+      {
+        title: 'Entrega dos copias idénticas, o sube el archivo y lleva una copia',
+        body: 'La solicitud en papel necesita dos copias idénticas. Si solicitas en la BOCA o en una oficina del MOFA con el sistema de cita en línea, puedes subir el JPG, pero los solicitantes individuales en línea deben adjuntar igualmente una foto en color idéntica en papel, porque la hoja impresa sale solo en blanco y negro. Si la foto se rechaza, la BOCA pide dos fotos nuevas en papel: corrige el tamaño de la cabeza, las sombras o las orejas tapadas y repite la foto en vez de editar más.',
+      },
+    ],
+    checklist: [
+      'Foto en color de los últimos 6 meses; dos copias idénticas.',
+      '35×45 mm sin borde; cabeza de 32–36 mm barbilla a coronilla, centrada.',
+      'Fondo blanco liso, luz uniforme, sin sombras, reflejos ni ojos rojos.',
+      'Expresión neutra, boca cerrada, orejas y ambos lados de la cara visibles; sin lentillas de colores.',
+    ],
+    faqs: [
+      {
+        q: '¿Puedo llevar gafas en la foto del pasaporte de Taiwán?',
+        a: 'Sí, si los ojos se ven con claridad y sin reflejos. Evita cristales tintados y monturas gruesas, y asegúrate de que la montura no tape ninguna parte de los ojos. Las lentillas de colores no están permitidas.',
+      },
+      {
+        q: '¿Puedo reutilizar una foto de 2×2 in de EE. UU. o de 33×48 mm de China?',
+        a: 'No. El formato de Taiwán es 35×45 mm con la cabeza entre 32 y 36 mm. Un recorte cuadrado estadounidense o el chino, más estrecho y alto, deja la proporción fuera de la franja: recorta de nuevo desde la foto original.',
+      },
+      {
+        q: '¿Qué archivo necesita la subida en línea de la BOCA?',
+        a: 'JPG o JPEG en color RGB, al menos 413 px de ancho por 531 px de alto y no más de 5 MB. Los solicitantes individuales en línea adjuntan además una foto en color idéntica en papel.',
+      },
     ],
   },
 };
@@ -6109,6 +6425,58 @@ const DE_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       { q: 'Kann ich mein Passfoto für das Vietnam e-Visa wiederverwenden?', a: 'Nur wenn es bereits alles erfüllt: aktuell, Form 4×6 cm, weißer Hintergrund, ohne Brille, als JPG unter 2 MB. Ein Ausschnitt aus der Datenseite oder ein quadratischer 2×2-in-Zuschnitt passt nicht — machen Sie ein neues Foto.' },
     ],
   },
+  'taiwan-passport-photo': {
+    badge: 'Reisepass • Taiwan',
+    shortTitle: 'Taiwan Passfoto (35×45 mm)',
+    title: 'Taiwan Passfoto: 35×45 mm, Kopf 32–36 mm',
+    excerpt: 'BOCA-Regel: zwei identische Farbfotos aus den letzten 6 Monaten, 35×45 mm, Kopf 32–36 mm vom Kinn zum Scheitel, weißer Hintergrund, Ohren sichtbar.',
+    readTime: '3 Min. Lesezeit',
+    specPill: '35×45 mm • Weißer Hintergrund',
+    specs: [
+      { label: 'Druckgröße', value: '35 × 45 mm (3,5 × 4,5 cm, ohne Rand)' },
+      { label: 'Kopfhöhe', value: '32–36 mm Kinn bis Scheitel (70–80%)' },
+      { label: 'Hintergrund', value: 'Rein weiß, keine Schatten' },
+      { label: 'Digitale Datei', value: 'JPG/JPEG, ≥413×531 px, ≤5 MB' },
+    ],
+    steps: [
+      {
+        title: 'Die genaue BOCA-Regel kennen, bevor Sie fotografieren',
+        body: 'Das taiwanische Büro für konsularische Angelegenheiten (BOCA) verlangt zwei identische Farbfotos aus den letzten sechs Monaten, 35 mm breit und 45 mm hoch ohne Rand, mit einem Kopfmaß von 32–36 mm vom Kinn zum Scheitel — etwa 70–80% der Bildhöhe — zentriert vor rein weißem Hintergrund. Das ist weder der quadratische US-Zuschnitt 2×2 Zoll noch der schmalere 33×48-mm-Zuschnitt für Festlandchina, also verwenden Sie diese Dateien nicht wieder.',
+      },
+      {
+        title: 'Auf Augenhöhe, etwa 1,2 m entfernt, vor einer echten weißen Wand fotografieren',
+        body: 'Die BOCA schreibt das Objektiv auf Augenhöhe vor, rund 1,2 m vom Gesicht entfernt (mindestens 1 m), mit gleichmäßigem Licht ohne Schatten oder Reflexe — ein nahes Selfie verzerrt das Kopfverhältnis. Blicken Sie frontal in die Kamera, neutraler Ausdruck, Mund geschlossen, beide Augen offen, Haare nicht über Brauen oder Augen, beide Gesichtsränder und die Ohren sichtbar. Eine Brille ist nur ohne Reflexe, ohne Tönung und ohne dicke Fassung über den Augen erlaubt; farbige Kontaktlinsen sind nicht zulässig.',
+      },
+      {
+        title: 'In SnapID auf 35×45 mm zuschneiden und das Kopfmaß prüfen',
+        body: 'Öffnen Sie die Aufnahme in SnapID, stellen Sie eine benutzerdefinierte Größe von 35×45 mm ein und skalieren Sie so, dass Kinn bis Scheitel zwischen 32 und 36 mm liegt, der Kopf zentriert ist und die oberen Schultern zu sehen sind. Bleiben Sie bei Ihrem echten Aussehen: Die BOCA erlaubt keine zusammengesetzten, gespiegelten oder veränderten Fotos, also fotografieren Sie vor einer echten weißen Wand, ohne Beauty-Filter und ohne das Selfie zu spiegeln. Exportieren Sie ein JPG mit mindestens 413×531 px und höchstens 5 MB für den Upload oder ein 4×6-Druckblatt für hochwertiges Fotopapier, das Sie auf 35×45 mm schneiden.',
+      },
+      {
+        title: 'Zwei identische Abzüge einreichen — oder hochladen und einen Abzug mitbringen',
+        body: 'Papieranträge brauchen zwei identische Abzüge. Wer bei der BOCA oder einer MOFA-Zweigstelle über das Online-Termin-System beantragt, kann das JPG hochladen, muss als Einzelantragsteller aber trotzdem ein identisches Farb-Papierfoto beilegen, weil das ausgedruckte Antragsblatt nur schwarz-weiß ist. Wird das Foto abgelehnt, verlangt die BOCA zwei neue aktuelle Papierfotos — korrigieren Sie Kopfgröße, Schatten oder verdeckte Ohren und fotografieren Sie neu, statt weiter zu bearbeiten.',
+      },
+    ],
+    checklist: [
+      'Farbfoto aus den letzten 6 Monaten; zwei identische Abzüge.',
+      '35×45 mm ohne Rand; Kopf 32–36 mm Kinn bis Scheitel, zentriert.',
+      'Rein weißer Hintergrund, gleichmäßiges Licht, keine Schatten, Reflexe oder roten Augen.',
+      'Neutraler Ausdruck, Mund geschlossen, Ohren und beide Gesichtsränder sichtbar; keine farbigen Kontaktlinsen.',
+    ],
+    faqs: [
+      {
+        q: 'Darf ich auf dem Taiwan Passfoto eine Brille tragen?',
+        a: 'Ja, wenn die Augen klar und ohne Reflexe sichtbar sind. Vermeiden Sie getönte Gläser und dicke Fassungen, und die Fassung darf keinen Teil der Augen verdecken. Farbige Kontaktlinsen sind nicht erlaubt.',
+      },
+      {
+        q: 'Kann ich ein US-Foto 2×2 Zoll oder ein China-Foto 33×48 mm wiederverwenden?',
+        a: 'Nein. Taiwans Format ist 35×45 mm mit 32–36 mm Kopfhöhe. Ein quadratischer US-Zuschnitt oder der schmalere, höhere China-Zuschnitt bringt das Kopfverhältnis aus dem Bereich — schneiden Sie aus dem Original neu zu.',
+      },
+      {
+        q: 'Welche Datei braucht der BOCA-Online-Upload?',
+        a: 'JPG oder JPEG in RGB-Farbe, mindestens 413 px breit und 531 px hoch, höchstens 5 MB. Einzelantragsteller online legen zusätzlich ein identisches Farb-Papierfoto bei.',
+      },
+    ],
+  },
 };
 
 const FR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -6958,6 +7326,58 @@ const FR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       { q: 'Puis-je réutiliser ma photo de passeport pour l’e-Visa Vietnam ?', a: 'Seulement si elle remplit déjà tout : récente, forme 4×6 cm, fond blanc, sans lunettes, JPG de moins de 2 Mo. Un recadrage de la page de données ou un recadrage carré 2×2 in ne convient pas : refaites une photo.' },
     ],
   },
+  'taiwan-passport-photo': {
+    badge: 'Passeport • Taïwan',
+    shortTitle: 'Photo passeport Taïwan (35×45 mm)',
+    title: 'Photo de passeport Taïwan : 35×45 mm, tête 32–36 mm',
+    excerpt: 'Règle du BOCA : deux photos couleur identiques des 6 derniers mois, 35×45 mm, tête de 32–36 mm du menton au sommet, fond blanc, oreilles visibles.',
+    readTime: '3 min de lecture',
+    specPill: '35×45 mm • Fond blanc',
+    specs: [
+      { label: 'Taille imprimée', value: '35 × 45 mm (3,5 × 4,5 cm, sans bordure)' },
+      { label: 'Hauteur de la tête', value: '32–36 mm du menton au sommet (70–80%)' },
+      { label: 'Fond', value: 'Blanc uni, sans ombres' },
+      { label: 'Fichier numérique', value: 'JPG/JPEG, ≥413×531 px, ≤5 Mo' },
+    ],
+    steps: [
+      {
+        title: 'Connaître la règle exacte du BOCA avant de photographier',
+        body: 'Le Bureau des affaires consulaires de Taïwan (BOCA) demande deux photographies couleur identiques prises au cours des six derniers mois, de 35 mm de large sur 45 mm de haut hors bordure, avec une tête de 32–36 mm du menton au sommet — environ 70–80% de la hauteur — centrée sur fond blanc uni. Ce n’est ni le recadrage carré américain de 2×2 po ni le format plus étroit de 33×48 mm pour la Chine continentale : ne réutilisez pas ces fichiers.',
+      },
+      {
+        title: 'Photographier à hauteur des yeux, à environ 1,2 m, devant un vrai mur blanc',
+        body: 'Le BOCA précise l’objectif à hauteur des yeux, à environ 1,2 m du visage (au moins 1 m), avec une lumière uniforme sans ombres ni reflets — un selfie de près déforme la proportion de la tête. Regardez l’objectif de face, expression neutre, bouche fermée, yeux ouverts, cheveux dégagés des sourcils et des yeux, les deux côtés du visage et les oreilles visibles. Les lunettes ne sont admises que sans reflets, sans verres teintés et sans monture épaisse couvrant les yeux ; les lentilles colorées sont interdites.',
+      },
+      {
+        title: 'Recadrer en 35×45 mm dans SnapID et vérifier la tête',
+        body: 'Ouvrez la prise dans SnapID, réglez une taille personnalisée de 35×45 mm et mettez à l’échelle pour que le menton au sommet mesure entre 32 et 36 mm, tête centrée et haut des épaules visible. Gardez votre apparence réelle : le BOCA n’autorise ni photos composites, ni photos inversées ou retouchées, donc photographiez devant un vrai fond blanc, sans filtre beauté et sans retourner le selfie. Exportez un JPG d’au moins 413×531 px et de 5 Mo maximum pour l’envoi, ou une planche 4×6 à imprimer sur papier photo de qualité puis à découper en 35×45 mm.',
+      },
+      {
+        title: 'Déposer deux tirages identiques, ou envoyer le fichier et joindre un tirage',
+        body: 'La demande papier exige deux tirages identiques. Si vous déposez au BOCA ou dans une antenne du MOFA via le système de rendez-vous en ligne, vous pouvez envoyer le JPG, mais les demandeurs individuels en ligne doivent quand même joindre une photo couleur identique sur papier, car la feuille imprimée n’est qu’en noir et blanc. Si la photo est refusée, le BOCA demande deux nouvelles photos papier récentes — corrigez la taille de la tête, les ombres ou les oreilles cachées et reprenez la photo au lieu de retoucher davantage.',
+      },
+    ],
+    checklist: [
+      'Photo couleur des 6 derniers mois ; deux tirages identiques.',
+      '35×45 mm sans bordure ; tête de 32–36 mm du menton au sommet, centrée.',
+      'Fond blanc uni, lumière uniforme, sans ombres, reflets ni yeux rouges.',
+      'Expression neutre, bouche fermée, oreilles et deux côtés du visage visibles ; pas de lentilles colorées.',
+    ],
+    faqs: [
+      {
+        q: 'Puis-je porter des lunettes sur la photo de passeport de Taïwan ?',
+        a: 'Oui, si les yeux sont clairement visibles sans reflets. Évitez les verres teintés et les montures épaisses, et la monture ne doit couvrir aucune partie des yeux. Les lentilles colorées ne sont pas autorisées.',
+      },
+      {
+        q: 'Puis-je réutiliser une photo américaine 2×2 po ou chinoise 33×48 mm ?',
+        a: 'Non. Le format de Taïwan est 35×45 mm avec une tête de 32–36 mm. Un recadrage carré américain ou le format chinois, plus étroit et plus haut, place la proportion hors de la fourchette : recadrez à nouveau depuis l’original.',
+      },
+      {
+        q: 'Quel fichier faut-il pour l’envoi en ligne du BOCA ?',
+        a: 'JPG ou JPEG en couleur RVB, au moins 413 px de large sur 531 px de haut, et 5 Mo maximum. Les demandeurs individuels en ligne joignent aussi une photo couleur identique sur papier.',
+      },
+    ],
+  },
 };
 
 const PT_BR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -7805,6 +8225,58 @@ const PT_BR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       { q: 'Qual é o tamanho em pixels da foto do e-Visa do Vietnã?', a: 'O portal indica 4×6 cm e não publica tamanho em pixels. É um formato vertical 2:3, então um arquivo como 600×900 px se encaixa. O que o envio realmente verifica é o formato JPG/JPEG e o tamanho abaixo de 2 MB.' },
       { q: 'Posso usar óculos na foto do e-Visa do Vietnã?', a: 'Não. A instrução oficial diz sem óculos e não menciona exceção: tire também os óculos de grau, pois o brilho sobre os olhos é um motivo frequente de alerta do portal.' },
       { q: 'Posso reutilizar minha foto de passaporte no e-Visa do Vietnã?', a: 'Só se ela já cumprir tudo: recente, formato 4×6 cm, fundo branco, sem óculos e JPG abaixo de 2 MB. Um recorte da página de dados ou um recorte quadrado de 2×2 pol não se encaixa: tire uma foto nova.' },
+    ],
+  },
+  'taiwan-passport-photo': {
+    badge: 'Passaporte • Taiwan',
+    shortTitle: 'Foto passaporte Taiwan (35×45 mm)',
+    title: 'Foto para passaporte de Taiwan: 35×45 mm, cabeça 32–36 mm',
+    excerpt: 'Regra do BOCA: duas fotos coloridas idênticas dos últimos 6 meses, 35×45 mm, cabeça de 32–36 mm do queixo ao topo, fundo branco, orelhas visíveis.',
+    readTime: '3 min de leitura',
+    specPill: '35×45 mm • Fundo branco',
+    specs: [
+      { label: 'Tamanho impresso', value: '35 × 45 mm (3,5 × 4,5 cm, sem borda)' },
+      { label: 'Altura da cabeça', value: '32–36 mm do queixo ao topo (70–80%)' },
+      { label: 'Fundo', value: 'Branco liso, sem sombras' },
+      { label: 'Arquivo digital', value: 'JPG/JPEG, ≥413×531 px, ≤5 MB' },
+    ],
+    steps: [
+      {
+        title: 'Conheça a regra exata do BOCA antes de fotografar',
+        body: 'O Bureau de Assuntos Consulares de Taiwan (BOCA) pede duas fotografias coloridas idênticas tiradas nos últimos seis meses, com 35 mm de largura por 45 mm de altura sem contar a borda, e a cabeça medindo 32–36 mm do queixo ao topo — cerca de 70–80% da altura — centralizada sobre fundo branco liso. Não é o recorte quadrado de 2×2 pol dos EUA nem o formato mais estreito de 33×48 mm da China continental, então não reutilize esses arquivos.',
+      },
+      {
+        title: 'Fotografe na altura dos olhos, a cerca de 1,2 m, diante de uma parede branca real',
+        body: 'O BOCA especifica a lente na altura dos olhos, a cerca de 1,2 m do rosto (no mínimo 1 m), com luz uniforme e sem sombras ou reflexos — uma selfie de perto distorce a proporção da cabeça. Olhe para a câmera de frente, expressão neutra, boca fechada, olhos abertos, cabelo sem cobrir sobrancelhas nem olhos, e os dois lados do rosto e as orelhas visíveis. Óculos só valem sem reflexo, sem lentes tingidas e sem armação grossa cobrindo os olhos; lentes de contato coloridas não são permitidas.',
+      },
+      {
+        title: 'Recorte para 35×45 mm no SnapID e confira a faixa da cabeça',
+        body: 'Abra a foto no SnapID, defina um tamanho personalizado de 35×45 mm e ajuste a escala para o queixo ao topo ficar entre 32 e 36 mm, com a cabeça centralizada e o topo dos ombros visível. Mantenha sua aparência real: o BOCA não permite fotos compostas, espelhadas ou alteradas, então fotografe diante de um fundo branco real, sem filtro de beleza e sem inverter a selfie. Exporte um JPG de pelo menos 413×531 px e no máximo 5 MB para enviar, ou uma folha 4×6 para imprimir em papel fotográfico de alta qualidade e recortar em 35×45 mm.',
+      },
+      {
+        title: 'Entregue duas cópias idênticas, ou envie o arquivo e leve uma cópia',
+        body: 'O pedido em papel exige duas cópias idênticas. Se você solicitar no BOCA ou em um escritório do MOFA pelo sistema de agendamento on-line, pode enviar o JPG, mas solicitantes individuais on-line ainda precisam anexar uma foto colorida idêntica em papel, porque a folha impressa sai só em preto e branco. Se a foto for recusada, o BOCA pede duas novas fotos recentes em papel — corrija o tamanho da cabeça, as sombras ou as orelhas cobertas e fotografe de novo em vez de editar mais.',
+      },
+    ],
+    checklist: [
+      'Foto colorida dos últimos 6 meses; duas cópias idênticas.',
+      '35×45 mm sem borda; cabeça de 32–36 mm do queixo ao topo, centralizada.',
+      'Fundo branco liso, luz uniforme, sem sombras, reflexos ou olhos vermelhos.',
+      'Expressão neutra, boca fechada, orelhas e os dois lados do rosto visíveis; sem lentes coloridas.',
+    ],
+    faqs: [
+      {
+        q: 'Posso usar óculos na foto do passaporte de Taiwan?',
+        a: 'Sim, se os olhos estiverem claramente visíveis e sem reflexos. Evite lentes tingidas e armações grossas, e a armação não pode cobrir nenhuma parte dos olhos. Lentes de contato coloridas não são permitidas.',
+      },
+      {
+        q: 'Posso reutilizar uma foto de 2×2 pol dos EUA ou de 33×48 mm da China?',
+        a: 'Não. O formato de Taiwan é 35×45 mm com a cabeça entre 32 e 36 mm. Um recorte quadrado americano ou o chinês, mais estreito e alto, deixa a proporção fora da faixa: recorte de novo a partir do original.',
+      },
+      {
+        q: 'Qual arquivo o envio on-line do BOCA exige?',
+        a: 'JPG ou JPEG em cor RGB, pelo menos 413 px de largura por 531 px de altura e no máximo 5 MB. Solicitantes individuais on-line também anexam uma foto colorida idêntica em papel.',
+      },
     ],
   },
 };
