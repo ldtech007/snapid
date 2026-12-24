@@ -78,13 +78,13 @@ const EN_GUIDES: GuideItem[] = [
     shortTitle: 'US Passport Photo (2×2 in)',
     title: 'US Passport Photo at Home (2×2 in): Rules & Steps',
     excerpt:
-      'Exact US Department of State rules: 2×2 inches (51×51 mm), head height 1–1⅜ in, plain white background, digital JPEG or 4×6 print sheet.',
+      'Exact US Department of State rules: 2×2 inches (51×51 mm), head height 1–1⅜ in, white or off-white background, digital JPEG or 4×6 print sheet.',
     readTime: '3 min read',
     specPill: '2×2 in • 300 DPI',
     specs: [
       { label: 'Print Size', value: '2 × 2 in (51 × 51 mm)' },
       { label: 'Digital Size', value: '600×600 to 1200×1200 px' },
-      { label: 'Background', value: 'Plain white (#FFFFFF)' },
+      { label: 'Background', value: 'White or off-white' },
       { label: 'Head Height', value: '1 to 1⅜ in (50%–69%)' },
     ],
     steps: [
@@ -119,6 +119,14 @@ const EN_GUIDES: GuideItem[] = [
       {
         q: 'What file size is required for online US passport renewal?',
         a: 'JPEG format, square 1:1 aspect ratio, at least 600×600 pixels. (The strict ≤240 KB cap applies to DS-160 visa uploads.) SnapID handles sizing and compression automatically.',
+      },
+      {
+        q: "Can I take a US passport photo at home myself?",
+        a: "Yes, if it meets the State Department rules checked on Dec 24, 2026: color photo from the last 6 months, 2×2 in, head 1–1⅜ in, plain white or off-white background, and no glasses. The SnapID US template frames and checks those points; final acceptance is the State Department’s call.",
+      },
+      {
+        q: "White or off-white background — which is correct?",
+        a: "Both are accepted, as long as the background is plain with no shadows, texture, or objects. The SnapID US template exports plain white, which sits inside that rule; a patterned or shadowed wall is the thing to avoid.",
       },
     ],
   },
@@ -1078,13 +1086,13 @@ const ZH_CN_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
     badge: '护照 • 美国',
     shortTitle: '美国护照照片 (2×2 英寸)',
     title: '在家拍摄合规美国护照照片指南（2×2 英寸 / 51×51 mm）',
-    excerpt: '美国国务院官方标准：2×2 英寸、头部高度 1–1⅜ 英寸、纯白底、不可戴眼镜，支持电子版与 4×6 冲印排版。',
+    excerpt: '美国国务院官方标准：2×2 英寸、头部高度 1–1⅜ 英寸、白或米白底、不可戴眼镜，支持电子版与 4×6 冲印排版。',
     readTime: '3 分钟阅读',
     specPill: '2×2 in • 300 DPI',
     specs: [
       { label: '冲印尺寸', value: '2 × 2 in (51 × 51 mm)' },
       { label: '电子尺寸', value: '600×600 至 1200×1200 px' },
-      { label: '背景', value: '纯白 (#FFFFFF)' },
+      { label: '背景', value: '白或米白' },
       { label: '头部高度', value: '1 至 1⅜ in (50%–69%)' },
     ],
     steps: [
@@ -1119,6 +1127,14 @@ const ZH_CN_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       {
         q: '美国护照在线续办对文件有什么要求？',
         a: 'JPEG 格式、1:1 正方形、至少 600×600 像素。（严格的 ≤240 KB 上限适用于 DS-160 签证上传。）SnapID 会自动处理尺寸与压缩。',
+      },
+      {
+        q: "美国护照照片可以自己在家拍吗？",
+        a: "可以，前提是符合 2026-12-24 核对的美国国务院规则：近 6 个月内的彩色照、2×2 英寸、头部高度 1–1⅜ 英寸、纯白或米白背景、不可戴眼镜。SnapID 美国模板会按这些要点构图并检查；最终是否接受由美国国务院决定。",
+      },
+      {
+        q: "背景用纯白还是米白？",
+        a: "两种都可以，关键是背景纯净、无阴影、无纹理、无杂物。SnapID 美国模板导出纯白底，在规则范围内；要避开的是有图案或有阴影的墙面。",
       },
     ],
   },
@@ -1979,13 +1995,13 @@ const ZH_TW_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
     badge: '護照 • 美國',
     shortTitle: '美國護照照片 (2×2 吋)',
     title: '在家拍攝合規美國護照照片指南（2×2 吋 / 51×51 mm）',
-    excerpt: '美國國務院官方標準：2×2 吋、頭高 1–1⅜ 吋、純白底、不可戴眼鏡，支援電子檔與 4×6 沖洗排版。',
+    excerpt: '美國國務院官方標準：2×2 吋、頭高 1–1⅜ 吋、白或米白底、不可戴眼鏡，支援電子檔與 4×6 沖洗排版。',
     readTime: '3 分鐘閱讀',
     specPill: '2×2 吋 • 300 DPI',
     specs: [
       { label: '沖洗尺寸', value: '2 × 2 in (51 × 51 mm)' },
       { label: '電子檔尺寸', value: '600×600 至 1200×1200 px' },
-      { label: '背景', value: '純白 (#FFFFFF)' },
+      { label: '背景', value: '白或米白' },
       { label: '頭高', value: '1 至 1⅜ in (50%–69%)' },
     ],
     steps: [
@@ -2020,6 +2036,14 @@ const ZH_TW_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       {
         q: '美國護照線上換發對檔案大小有什麼要求？',
         a: '須為 JPEG 格式、正方形 1:1 長寬比、至少 600×600 像素。（嚴格的 ≤240 KB 上限是 DS-160 簽證上傳的規定。）SnapID 會自動處理尺寸與壓縮。',
+      },
+      {
+        q: "美國護照照片可以自己在家拍嗎？",
+        a: "可以，前提是符合 2026-12-24 核對的美國國務院規則：近 6 個月內的彩色照、2×2 吋、頭高 1–1⅜ 吋、純白或米白背景、不可戴眼鏡。SnapID 美國範本會依這些要點構圖並檢查；最終是否接受由美國國務院決定。",
+      },
+      {
+        q: "背景用純白還是米白？",
+        a: "兩種都可以，關鍵是背景純淨、無陰影、無紋理、無雜物。SnapID 美國範本匯出純白底，在規則範圍內；要避開的是有圖案或有陰影的牆面。",
       },
     ],
   },
@@ -2880,13 +2904,13 @@ const JA_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
     badge: 'パスポート • アメリカ',
     shortTitle: '米国パスポート写真 (2×2インチ)',
     title: '自宅で撮るアメリカパスポート写真ガイド（2×2インチ）',
-    excerpt: '米国務省公式規格：2×2インチ、白背景、眼鏡不可。電子申請と4×6プリントに対応。',
+    excerpt: '米国務省公式規格：2×2インチ、白またはオフホワイト背景、眼鏡不可。電子申請と4×6プリントに対応。',
     readTime: '3分で読めます',
     specPill: '2×2インチ • 300 DPI',
     specs: [
       { label: '印刷サイズ', value: '2 × 2 in (51 × 51 mm)' },
       { label: 'デジタルサイズ', value: '600×600～1200×1200 px' },
-      { label: '背景', value: '無地の白 (#FFFFFF)' },
+      { label: '背景', value: '白またはオフホワイト' },
       { label: '頭部の高さ', value: '1～1⅜ in (50%–69%)' },
     ],
     steps: [
@@ -2921,6 +2945,14 @@ const JA_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       {
         q: 'オンラインで米国パスポートを更新する場合のファイル要件は？',
         a: 'JPEG形式、正方形1:1、600×600ピクセル以上です。（厳しい≤240 KBの上限はDS-160ビザのアップロードに適用されます。）SnapIDがサイズ調整と圧縮を自動で行います。',
+      },
+      {
+        q: "アメリカのパスポート写真は自宅で自分で撮れますか？",
+        a: "はい。2026年12月24日に確認した米国務省の規格を満たせば可能です。6か月以内のカラー写真、2×2インチ、頭部1〜1⅜インチ、無地の白またはオフホワイト背景、眼鏡不可。SnapIDの米国テンプレートが構図とチェックを行いますが、最終判断は米国務省です。",
+      },
+      {
+        q: "背景は白とオフホワイト、どちらが正しいですか？",
+        a: "どちらも認められます。大切なのは影・模様・物がない無地であることです。SnapIDの米国テンプレートは無地の白で書き出すため規格内です。柄や影のある壁を避けてください。",
       },
     ],
   },
@@ -3781,13 +3813,13 @@ const KO_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
     badge: '여권 • 미국',
     shortTitle: '미국 여권 사진 (2×2 인치)',
     title: '집에서 찍는 미국 여권 사진 규격 가이드 (2×2 인치)',
-    excerpt: '미국 국무부 공식 규격: 2×2 인치, 흰색 배경, 안경 금지. 온라인 제출 및 4×6 인화 지원.',
+    excerpt: '미국 국무부 공식 규격: 2×2 인치, 흰색 또는 미백색 배경, 안경 금지. 온라인 제출 및 4×6 인화 지원.',
     readTime: '3분 소요',
     specPill: '2×2 인치 • 300 DPI',
     specs: [
       { label: '인화 크기', value: '2 × 2 in (51 × 51 mm)' },
       { label: '디지털 크기', value: '600×600 ~ 1200×1200 px' },
-      { label: '배경', value: '순백색 (#FFFFFF)' },
+      { label: '배경', value: '흰색 또는 미백색' },
       { label: '머리 길이', value: '1 ~ 1⅜ in (50%–69%)' },
     ],
     steps: [
@@ -3822,6 +3854,14 @@ const KO_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       {
         q: '미국 여권 온라인 갱신에 필요한 파일 크기는 어떻게 되나요?',
         a: 'JPEG 형식, 1:1 정사각형 비율, 최소 600×600 픽셀입니다. (엄격한 ≤240 KB 제한은 DS-160 비자 업로드에 적용됩니다.) SnapID가 크기와 압축을 자동으로 맞춰줍니다.',
+      },
+      {
+        q: "미국 여권 사진을 집에서 직접 찍을 수 있나요?",
+        a: "네. 2026년 12월 24일에 확인한 미국 국무부 규정을 지키면 됩니다. 최근 6개월 이내 컬러 사진, 2×2인치, 머리 길이 1~1⅜인치, 단색 흰색 또는 미백색 배경, 안경 금지. SnapID 미국 템플릿이 구도와 검사를 돕지만 최종 판단은 국무부가 합니다.",
+      },
+      {
+        q: "배경은 흰색과 미백색 중 무엇이 맞나요?",
+        a: "둘 다 허용됩니다. 그림자, 무늬, 물건 없이 단색인 것이 중요합니다. SnapID 미국 템플릿은 단색 흰색으로 내보내므로 규정에 맞습니다. 무늬나 그림자가 있는 벽은 피하세요.",
       },
     ],
   },
@@ -4682,13 +4722,13 @@ const ES_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
     badge: 'Pasaporte • Estados Unidos',
     shortTitle: 'Foto de pasaporte de EE. UU. (2×2 in)',
     title: 'Foto de pasaporte de EE. UU. en casa (2×2 in)',
-    excerpt: 'Reglas exactas del Departamento de Estado de EE. UU.: 2×2 pulgadas (51×51 mm), cabeza de 1–1⅜ in, fondo blanco liso, JPEG o hoja 4×6.',
+    excerpt: 'Reglas exactas del Departamento de Estado de EE. UU.: 2×2 pulgadas (51×51 mm), cabeza de 1–1⅜ in, fondo blanco o blanco roto, JPEG o hoja 4×6.',
     readTime: '3 min de lectura',
     specPill: '2×2 in • 300 DPI',
     specs: [
       { label: 'Tamaño impreso', value: '2 × 2 in (51 × 51 mm)' },
       { label: 'Tamaño digital', value: '600×600 a 1200×1200 px' },
-      { label: 'Fondo', value: 'Blanco liso (#FFFFFF)' },
+      { label: 'Fondo', value: 'Blanco o blanco roto' },
       { label: 'Altura de la cabeza', value: '1 a 1⅜ in (50%–69%)' },
     ],
     steps: [
@@ -4723,6 +4763,14 @@ const ES_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       {
         q: '¿Qué tamaño de archivo se exige para renovar el pasaporte de EE. UU. en línea?',
         a: 'Formato JPEG, proporción cuadrada 1:1, al menos 600×600 píxeles. (El límite estricto de ≤240 KB se aplica a las subidas para la visa DS-160.) SnapID ajusta el tamaño y la compresión automáticamente.',
+      },
+      {
+        q: "¿Puedo hacerme la foto de pasaporte de EE. UU. en casa?",
+        a: "Sí, si cumple las reglas del Departamento de Estado revisadas el 24 dic 2026: color, últimos 6 meses, 2×2 pulgadas, cabeza de 1–1⅜ in, fondo blanco o blanco roto liso y sin gafas. La plantilla de EE. UU. de SnapID encuadra y comprueba esos puntos; la aceptación final la decide el Departamento de Estado.",
+      },
+      {
+        q: "¿Fondo blanco o blanco roto: cuál es correcto?",
+        a: "Ambos se aceptan si el fondo es liso, sin sombras, textura ni objetos. La plantilla de EE. UU. de SnapID exporta blanco liso, dentro de la regla; evita paredes con dibujos o sombras.",
       },
     ],
   },
@@ -5583,13 +5631,13 @@ const DE_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
     badge: 'Reisepass • USA',
     shortTitle: 'US-Passfoto (2×2 Zoll)',
     title: 'US-Passfoto zu Hause machen (2×2 Zoll)',
-    excerpt: 'US Department of State Regeln: 2×2 Zoll (51×51 mm), Kopfhöhe 1–1⅜ Zoll, reinweißer Hintergrund, JPEG oder 4×6 Druckbogen.',
+    excerpt: 'US Department of State Regeln: 2×2 Zoll (51×51 mm), Kopfhöhe 1–1⅜ Zoll, weißer oder cremeweißer Hintergrund, JPEG oder 4×6 Druckbogen.',
     readTime: '3 Min. Lesezeit',
     specPill: '2×2 in • 300 DPI',
     specs: [
       { label: 'Ausdruckgröße', value: '2 × 2 in (51 × 51 mm)' },
       { label: 'Digitale Größe', value: '600×600 bis 1200×1200 px' },
-      { label: 'Hintergrund', value: 'Reinweiß (#FFFFFF)' },
+      { label: 'Hintergrund', value: 'Weiß oder Cremeweiß' },
       { label: 'Kopfhöhe', value: '1 bis 1⅜ in (50%–69%)' },
     ],
     steps: [
@@ -5624,6 +5672,14 @@ const DE_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       {
         q: 'Welche Dateigröße brauche ich für die Online-Verlängerung des US-Passes?',
         a: 'JPEG-Format, quadratisches Seitenverhältnis 1:1, mindestens 600×600 Pixel. (Die strenge Grenze von ≤240 KB gilt für DS-160 Visum-Uploads.) SnapID übernimmt Größe und Komprimierung automatisch.',
+      },
+      {
+        q: "Kann ich mein US-Passfoto zu Hause selbst machen?",
+        a: "Ja, wenn es die am 24.12.2026 geprüften Regeln des US Department of State erfüllt: Farbe, letzte 6 Monate, 2×2 Zoll, Kopfhöhe 1–1⅜ Zoll, reinweißer oder cremeweißer Hintergrund, keine Brille. Die SnapID-US-Vorlage rahmt und prüft diese Punkte; die endgültige Annahme entscheidet das Department of State.",
+      },
+      {
+        q: "Weißer oder cremeweißer Hintergrund — was stimmt?",
+        a: "Beides ist erlaubt, solange der Hintergrund einfarbig ist, ohne Schatten, Struktur oder Gegenstände. Die SnapID-US-Vorlage exportiert Reinweiß und liegt damit in der Regel; vermeide gemusterte oder beschattete Wände.",
       },
     ],
   },
@@ -6484,13 +6540,13 @@ const FR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
     badge: 'Passeport • États-Unis',
     shortTitle: 'Photo de passeport américain (2×2 in)',
     title: 'Photo de passeport américain à la maison (2×2 in)',
-    excerpt: 'Règles exactes du Département d\'État américain : 2×2 pouces (51×51 mm), tête de 1 à 1⅜ in, fond blanc uni, JPEG numérique ou planche 4×6.',
+    excerpt: 'Règles exactes du Département d\'État américain : 2×2 pouces (51×51 mm), tête de 1 à 1⅜ in, fond blanc ou blanc cassé, JPEG numérique ou planche 4×6.',
     readTime: '3 min de lecture',
     specPill: '2×2 in • 300 DPI',
     specs: [
       { label: 'Taille d\'impression', value: '2 × 2 in (51 × 51 mm)' },
       { label: 'Taille numérique', value: '600×600 à 1200×1200 px' },
-      { label: 'Fond', value: 'Blanc uni (#FFFFFF)' },
+      { label: 'Fond', value: 'Blanc ou blanc cassé' },
       { label: 'Hauteur de tête', value: '1 à 1⅜ in (50%–69%)' },
     ],
     steps: [
@@ -6525,6 +6581,14 @@ const FR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       {
         q: 'Quelle taille de fichier faut-il pour le renouvellement en ligne d\'un passeport américain ?',
         a: 'Format JPEG, format carré 1:1, au moins 600×600 pixels. (Le plafond strict de ≤240 KB s\'applique aux envois de visa DS-160.) SnapID gère automatiquement le dimensionnement et la compression.',
+      },
+      {
+        q: "Puis-je prendre ma photo de passeport américain à la maison ?",
+        a: "Oui, si elle respecte les règles du Département d’État vérifiées le 24 déc. 2026 : couleur, moins de 6 mois, 2×2 pouces, tête de 1 à 1⅜ in, fond blanc ou blanc cassé uni, sans lunettes. Le modèle US de SnapID cadre et contrôle ces points ; l’acceptation finale revient au Département d’État.",
+      },
+      {
+        q: "Fond blanc ou blanc cassé : lequel est correct ?",
+        a: "Les deux sont acceptés si le fond est uni, sans ombres, texture ni objets. Le modèle US de SnapID exporte un blanc uni, dans la règle ; évitez les murs à motifs ou avec des ombres.",
       },
     ],
   },
@@ -7385,13 +7449,13 @@ const PT_BR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
     badge: 'Passaporte • Estados Unidos',
     shortTitle: 'Foto para passaporte dos EUA (2×2 pol)',
     title: 'Foto de passaporte dos EUA em casa (2×2 pol)',
-    excerpt: 'Regras oficiais do US Department of State: 2×2 polegadas (51×51 mm), cabeça de 1 a 1⅜ pol, fundo branco liso, JPEG digital ou folha 4×6.',
+    excerpt: 'Regras oficiais do US Department of State: 2×2 polegadas (51×51 mm), cabeça de 1 a 1⅜ pol, fundo branco ou off-white, JPEG digital ou folha 4×6.',
     readTime: '3 min de leitura',
     specPill: '2×2 pol • 300 DPI',
     specs: [
       { label: 'Tamanho impresso', value: '2 × 2 in (51 × 51 mm)' },
       { label: 'Tamanho digital', value: '600×600 to 1200×1200 px' },
-      { label: 'Fundo', value: 'Branco liso (#FFFFFF)' },
+      { label: 'Fundo', value: 'Branco ou off-white' },
       { label: 'Altura da cabeça', value: '1 to 1⅜ in (50%–69%)' },
     ],
     steps: [
@@ -7426,6 +7490,14 @@ const PT_BR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       {
         q: 'Qual é o tamanho de arquivo exigido para renovar o passaporte dos EUA online?',
         a: 'Formato JPEG, proporção quadrada 1:1, no mínimo 600×600 pixels. (O limite rígido de ≤240 KB vale para uploads do visto DS-160.) O SnapID cuida do tamanho e da compressão automaticamente.',
+      },
+      {
+        q: "Posso tirar minha foto de passaporte dos EUA em casa?",
+        a: "Sim, se seguir as regras do Departamento de Estado verificadas em 24 dez 2026: colorida, últimos 6 meses, 2×2 polegadas, cabeça de 1 a 1⅜ pol, fundo branco ou off-white liso e sem óculos. O modelo dos EUA do SnapID enquadra e confere esses pontos; a aceitação final é do Departamento de Estado.",
+      },
+      {
+        q: "Fundo branco ou off-white: qual é o correto?",
+        a: "Ambos são aceitos, desde que o fundo seja liso, sem sombras, textura ou objetos. O modelo dos EUA do SnapID exporta branco liso, dentro da regra; evite paredes com desenhos ou sombras.",
       },
     ],
   },
