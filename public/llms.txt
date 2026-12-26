@@ -54,3 +54,4 @@ The site is available in 9 languages: English (https://snapid.ldtiger.com/), Jap
 - India Passport Photo Size: 630×810 Upload vs 2×2 in Print: https://snapid.ldtiger.com/guides/india-passport-photo-size/
 - Vietnam e-Visa Photo: 4×6 cm JPG Under 2 MB: https://snapid.ldtiger.com/guides/vietnam-evisa-photo/
 - Taiwan Passport Photo: 35×45 mm, Head 32–36 mm: https://snapid.ldtiger.com/guides/taiwan-passport-photo/
+- Singapore Passport Photo: 400×514 px ICA Upload: https://snapid.ldtiger.com/guides/singapore-passport-photo/
