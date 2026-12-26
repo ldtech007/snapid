@@ -66,6 +66,7 @@ export const GUIDE_SLUGS = [
   'india-passport-photo-size',
   'vietnam-evisa-photo',
   'taiwan-passport-photo',
+  'singapore-passport-photo',
 ] as const;
 
 export type GuideSlug = (typeof GUIDE_SLUGS)[number];
@@ -178,6 +179,14 @@ const EN_GUIDES: GuideItem[] = [
       {
         q: 'Why does the UK prefer light grey or cream?',
         a: 'HM Passport Office recommends plain light grey or cream so facial edges and light hair remain clearly separated from the background.',
+      },
+      {
+        q: 'How recent must a UK passport photo be?',
+        a: 'Taken in the last month — much stricter than the 6-month window most countries allow — and you need a new photo for every new passport, even if your appearance has not changed (GOV.UK, checked Dec 26, 2026). Do not reuse the photo from your old passport.',
+      },
+      {
+        q: 'What file size and editing rules apply to the digital photo?',
+        a: 'At least 600×750 px, between 50 KB and 10 MB, in colour, clear and in focus, and unaltered by computer software. Export without beauty filters or retouching; final acceptance is HM Passport Office’s call.',
       },
     ],
   },
@@ -1079,6 +1088,61 @@ const EN_GUIDES: GuideItem[] = [
       },
     ],
   },
+  {
+    slug: 'singapore-passport-photo',
+    category: 'passports',
+    badge: 'Passport • Singapore',
+    shortTitle: 'Singapore Passport Photo (400×514 px)',
+    title: 'Singapore Passport Photo: 400×514 px ICA Upload',
+    excerpt:
+      'ICA e-Services upload must be exactly 400×514 px, taken within the last 3 months on a plain white background; prints are 35×45 mm, matte or semi-matte.',
+    readTime: '3 min read',
+    specPill: '400×514 px • White bg',
+    specs: [
+      { label: 'Online Upload', value: '400 × 514 px exactly' },
+      { label: 'Print Size', value: '35 × 45 mm, no border' },
+      { label: 'Background', value: 'Plain white, no shadows' },
+      { label: 'Taken Within', value: 'Last 3 months' },
+    ],
+    steps: [
+      {
+        title: 'Know the exact ICA size before you shoot',
+        body: 'Singapore’s Immigration & Checkpoints Authority (ICA) requires a photograph of exactly 400 × 514 pixels when you upload through its e-Services — an exact size, not a minimum. A printed photo for a paper application is 35 mm wide by 45 mm tall without a border, on matte or semi-matte paper. Either way it must be a new colour photo taken within the last 3 months, on a plain white background, following ISO and ICAO specifications.',
+      },
+      {
+        title: 'Do not selfie it — have someone take it, or use a remote',
+        body: 'ICA says selfies taken with a mobile phone usually do not meet its photo requirements and can delay the application, and recommends asking someone else to take the photograph. Stand against a real white wall in even light, face the camera at eye level with a neutral expression, mouth closed and eyes open, and let a second phone or browser trigger the shutter from about 1.5 m away so the head is not distorted by a close-up wide-angle lens.',
+      },
+      {
+        title: 'Crop and resize to 400×514 px — do not alter the photo',
+        body: 'ICA recommends mobile apps designed for passport or identity card photographs, and allows resizing the digital photograph, but says not to alter or enhance it in any other way, including modifying facial features or using photo filters. So shoot against a real white background, skip beauty mode, and in SnapID set a custom size of 400×514 px, centre the head and shoulders, and export without retouching. Final acceptance is ICA’s call.',
+      },
+      {
+        title: 'Upload via e-Services, or print matte for paper forms',
+        body: 'For the online route, upload the 400×514 px file through ICA e-Services as JPG, JPEG, HEIC, HEIF or PNG, no larger than 8 MB. For a hardcopy submission, print at 35×45 mm on matte or semi-matte (non-reflective) photo paper. If ICA rejects the photo, fix the cause — shadows, a grey-tinted background, a selfie angle, or a photo older than 3 months — and reshoot rather than editing further.',
+      },
+    ],
+    checklist: [
+      'New colour photo taken within the last 3 months.',
+      'Online upload exactly 400×514 px; print 35×45 mm without border.',
+      'Plain white background, even light, no shadows or grey tint.',
+      'No filters or retouching — resize only, true appearance.',
+    ],
+    faqs: [
+      {
+        q: 'Can I take a Singapore passport photo with my phone?',
+        a: 'Yes, but not as a close-up selfie. ICA recommends apps designed for passport photographs and asking someone else to take the shot, because selfies usually do not meet its requirements and can delay the application.',
+      },
+      {
+        q: 'Is 35×45 mm the same as 400×514 px?',
+        a: 'Almost, but not exactly — the proportions differ slightly. Export the exact 400×514 px file for the e-Services upload and a separate 35×45 mm crop for printing, instead of stretching one into the other.',
+      },
+      {
+        q: 'What file does the ICA e-Services upload need?',
+        a: 'Exactly 400×514 pixels, as JPG, JPEG, HEIC, HEIF or PNG, no larger than 8 MB, taken within the last 3 months on a plain white background (checked Dec 26, 2026).',
+      },
+    ],
+  },
 ];
 
 const ZH_CN_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -1183,6 +1247,14 @@ const ZH_CN_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       {
         q: '为什么英国偏好浅灰或奶白底？',
         a: 'HM Passport Office 推荐纯色浅灰或奶白底，这样面部轮廓和浅色头发能与背景清晰区分。',
+      },
+      {
+        q: '英国护照照片必须是多久内拍的？',
+        a: '近一个月内拍摄——比多数国家 6 个月的窗口严格得多——而且每本新护照都须用新照片，即使容貌没变（GOV.UK，2026-12-26 核查）。不要复用旧护照上的照片。',
+      },
+      {
+        q: '电子照的文件大小与修图规则是什么？',
+        a: '至少 600×750 px、50 KB 至 10 MB、彩色、清晰对焦，且未被电脑软件改动。导出时不用美颜滤镜或修图；最终是否接受由 HM Passport Office 决定。',
       },
     ],
   },
@@ -1988,6 +2060,58 @@ const ZH_CN_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       },
     ],
   },
+  'singapore-passport-photo': {
+    badge: '护照 • 新加坡',
+    shortTitle: '新加坡护照照片（400×514 px）',
+    title: '新加坡护照照片：ICA 上传须 400×514 px',
+    excerpt: 'ICA e-Services 上传须精确 400×514 px、近 3 个月内拍摄、纯白底；纸本冲印 35×45 mm，哑光或半哑光相纸。',
+    readTime: '3 分钟阅读',
+    specPill: '400×514 px • 白底',
+    specs: [
+      { label: '在线上传', value: '精确 400 × 514 px' },
+      { label: '冲印尺寸', value: '35 × 45 mm，不含边框' },
+      { label: '背景', value: '纯白，无阴影' },
+      { label: '拍摄时限', value: '近 3 个月内' },
+    ],
+    steps: [
+      {
+        title: '先看清 ICA 的确切尺寸再拍',
+        body: '新加坡移民与关卡局（ICA）要求通过 e-Services 上传的照片精确为 400 × 514 像素——是固定尺寸，不是最低尺寸。纸本申请的冲印照为宽 35 mm、高 45 mm、不含边框，用哑光或半哑光相纸。两种渠道都须是近 3 个月内拍摄的新彩色照片、纯白背景，符合 ISO 与 ICAO 规格。',
+      },
+      {
+        title: '不要自拍——请人帮拍，或用遥控快门',
+        body: 'ICA 明说手机自拍通常不符合其照片要求、可能拖慢申请，建议请别人帮你拍。靠真实白墙站、光线均匀，镜头与眼睛同高，表情自然、闭口、双眼睁开，用第二台手机或浏览器在约 1.5 m 外遥控触发快门，避免近距离广角把头部拍变形。',
+      },
+      {
+        title: '裁切缩放至 400×514 px——不要修图',
+        body: 'ICA 建议使用专为护照或身份证照片设计的手机 App，并允许缩放数字照片，但不得以其他方式改动或美化照片，包括修改面部特征或使用滤镜。所以靠真实白墙拍、关掉美颜，在 SnapID 里自定义尺寸设为 400×514 px，头部与肩膀置中，不修图直接导出。最终是否接受由 ICA 决定。',
+      },
+      {
+        title: '经 e-Services 上传，或哑光冲印交纸本',
+        body: '在线渠道把 400×514 px 文件经 ICA e-Services 上传，格式 JPG、JPEG、HEIC、HEIF 或 PNG，不超过 8 MB。纸本提交则按 35×45 mm 用哑光或半哑光（不反光）相纸冲印。若 ICA 退回照片，把原因改好重拍——阴影、背景泛灰、自拍角度，或照片超过 3 个月——不要靠继续修图。',
+      },
+    ],
+    checklist: [
+      '近 3 个月内拍摄的新彩色照片。',
+      '在线上传精确 400×514 px；冲印 35×45 mm 不含边框。',
+      '纯白背景、光线均匀，无阴影、无灰调。',
+      '不用滤镜不修图——只缩放，保持真实容貌。',
+    ],
+    faqs: [
+      {
+        q: '新加坡护照照片可以用手机拍吗？',
+        a: '可以，但不要近距离自拍。ICA 建议使用专为护照照片设计的 App 并请别人帮拍，因为自拍通常不符合要求、可能拖慢申请。',
+      },
+      {
+        q: '35×45 mm 和 400×514 px 是一回事吗？',
+        a: '接近但不完全相同，两者比例略有差异。e-Services 上传导出精确 400×514 px 文件，冲印另裁 35×45 mm，不要把一个拉伸成另一个。',
+      },
+      {
+        q: 'ICA e-Services 上传需要什么文件？',
+        a: '精确 400×514 像素，JPG、JPEG、HEIC、HEIF 或 PNG，不超过 8 MB，近 3 个月内拍摄、纯白背景（2026-12-26 核查）。',
+      },
+    ],
+  },
 };
 
 const ZH_TW_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -2092,6 +2216,14 @@ const ZH_TW_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       {
         q: '英國為什麼偏好淺灰或米白背景？',
         a: '英國護照署（HM Passport Office）建議使用純淺灰或米白背景，讓臉部輪廓與淺色頭髮能和背景清楚區分。',
+      },
+      {
+        q: '英國護照照片必須是多久內拍的？',
+        a: '近一個月內拍攝——比多數國家 6 個月的窗口嚴格得多——而且每本新護照都須用新照片，即使容貌沒變（GOV.UK，2026-12-26 核查）。不要複用舊護照上的照片。',
+      },
+      {
+        q: '電子照的檔案大小與修圖規則是什麼？',
+        a: '至少 600×750 px、50 KB 至 10 MB、彩色、清晰對焦，且未被電腦軟體改動。匯出時不用美顏濾鏡或修圖；最終是否接受由 HM Passport Office 決定。',
       },
     ],
   },
@@ -2897,6 +3029,58 @@ const ZH_TW_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       },
     ],
   },
+  'singapore-passport-photo': {
+    badge: '護照 • 新加坡',
+    shortTitle: '新加坡護照照片（400×514 px）',
+    title: '新加坡護照照片：ICA 上傳須 400×514 px',
+    excerpt: 'ICA e-Services 上傳須精確 400×514 px、近 3 個月內拍攝、純白底；紙本沖印 35×45 mm，霧面或半霧面相紙。',
+    readTime: '3 分鐘閱讀',
+    specPill: '400×514 px • 白底',
+    specs: [
+      { label: '線上上傳', value: '精確 400 × 514 px' },
+      { label: '沖印尺寸', value: '35 × 45 mm，不含邊框' },
+      { label: '背景', value: '純白，無陰影' },
+      { label: '拍攝時限', value: '近 3 個月內' },
+    ],
+    steps: [
+      {
+        title: '先看清 ICA 的確切尺寸再拍',
+        body: '新加坡移民與關卡局（ICA）要求透過 e-Services 上傳的照片精確為 400 × 514 像素——是固定尺寸，不是最低尺寸。紙本申請的沖印照為寬 35 mm、高 45 mm、不含邊框，用霧面或半霧面相紙。兩種管道都須是近 3 個月內拍攝的新彩色照片、純白背景，符合 ISO 與 ICAO 規格。',
+      },
+      {
+        title: '不要自拍——請人幫拍，或用遙控快門',
+        body: 'ICA 明說手機自拍通常不符合其照片要求、可能拖慢申請，建議請別人幫你拍。靠真實白牆站、光線均勻，鏡頭與眼睛同高，表情自然、閉口、雙眼睜開，用第二台手機或瀏覽器在約 1.5 m 外遙控觸發快門，避免近距離廣角把頭部拍變形。',
+      },
+      {
+        title: '裁切縮放至 400×514 px——不要修圖',
+        body: 'ICA 建議使用專為護照或身分證照片設計的手機 App，並允許縮放數位照片，但不得以其他方式改動或美化照片，包括修改面部特徵或使用濾鏡。所以靠真實白牆拍、關掉美顏，在 SnapID 裡自訂尺寸設為 400×514 px，頭部與肩膀置中，不修圖直接匯出。最終是否接受由 ICA 決定。',
+      },
+      {
+        title: '經 e-Services 上傳，或霧面沖印交紙本',
+        body: '線上管道把 400×514 px 檔案經 ICA e-Services 上傳，格式 JPG、JPEG、HEIC、HEIF 或 PNG，不超過 8 MB。紙本提交則按 35×45 mm 用霧面或半霧面（不反光）相紙沖印。若 ICA 退回照片，把原因改好重拍——陰影、背景泛灰、自拍角度，或照片超過 3 個月——不要靠繼續修圖。',
+      },
+    ],
+    checklist: [
+      '近 3 個月內拍攝的新彩色照片。',
+      '線上上傳精確 400×514 px；沖印 35×45 mm 不含邊框。',
+      '純白背景、光線均勻，無陰影、無灰調。',
+      '不用濾鏡不修圖——只縮放，保持真實容貌。',
+    ],
+    faqs: [
+      {
+        q: '新加坡護照照片可以用手機拍嗎？',
+        a: '可以，但不要近距離自拍。ICA 建議使用專為護照照片設計的 App 並請別人幫拍，因為自拍通常不符合要求、可能拖慢申請。',
+      },
+      {
+        q: '35×45 mm 和 400×514 px 是一回事嗎？',
+        a: '接近但不完全相同，兩者比例略有差異。e-Services 上傳匯出精確 400×514 px 檔案，沖印另裁 35×45 mm，不要把一個拉伸成另一個。',
+      },
+      {
+        q: 'ICA e-Services 上傳需要什麼檔案？',
+        a: '精確 400×514 像素，JPG、JPEG、HEIC、HEIF 或 PNG，不超過 8 MB，近 3 個月內拍攝、純白背景（2026-12-26 核查）。',
+      },
+    ],
+  },
 };
 
 const JA_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -3001,6 +3185,14 @@ const JA_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       {
         q: 'なぜ英国では薄いグレーやクリーム色が推奨されるのですか？',
         a: 'HM Passport Officeは、顔の輪郭や明るい髪が背景からはっきり分かれるよう、無地の薄いグレーまたはクリーム色を推奨しています。',
+      },
+      {
+        q: '英国の旅券写真はいつ撮ったものが必要ですか？',
+        a: '直近1か月以内に撮ったものです。多くの国の6か月よりずっと厳しく、容姿が変わっていなくても新しいパスポートごとに新しい写真が必要です（GOV.UK、2026-12-26確認）。旧パスポートの写真は再利用しないでください。',
+      },
+      {
+        q: 'デジタル写真のファイルサイズと加工のルールは？',
+        a: '最低600×750 px、50 KBから10 MB、カラーで鮮明にピントが合い、コンピューターソフトで加工されていないことです。美肌フィルターやレタッチなしで書き出してください。最終判断はHM Passport Officeが行います。',
       },
     ],
   },
@@ -3806,6 +3998,58 @@ const JA_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       },
     ],
   },
+  'singapore-passport-photo': {
+    badge: 'パスポート • シンガポール',
+    shortTitle: 'シンガポール旅券写真（400×514 px）',
+    title: 'シンガポール旅券写真：ICA提出は400×514 px',
+    excerpt: 'ICA e-Servicesへの提出は正確に400×514 px、3か月以内撮影、白背景。印刷は35×45 mm、マットまたは半マット紙。',
+    readTime: '3分で読める',
+    specPill: '400×514 px • 白背景',
+    specs: [
+      { label: 'オンライン提出', value: '正確に 400 × 514 px' },
+      { label: '印刷サイズ', value: '35 × 45 mm、枠なし' },
+      { label: '背景', value: '無地の白、影なし' },
+      { label: '撮影時期', value: '直近3か月以内' },
+    ],
+    steps: [
+      {
+        title: '撮る前にICAの正確なサイズを確認',
+        body: 'シンガポールの移民・検問局（ICA）は、e-Servicesで提出する写真を正確に400 × 514ピクセルと定めています。最低サイズではなく固定サイズです。紙申請用の印刷写真は幅35 mm・高さ45 mm、枠なし、マットまたは半マットの写真用紙。どちらも直近3か月以内に撮った新しいカラー写真で、白背景、ISOとICAOの仕様に沿う必要があります。',
+      },
+      {
+        title: '自撮りは避け、誰かに撮ってもらうかリモートで',
+        body: 'ICAは、スマホの自撮りは通常要件を満たさず申請が遅れるおそれがあるとして、ほかの人に撮ってもらうことを勧めています。実際の白い壁の前に立ち、均一な光の中で目線の高さにレンズを合わせ、自然な表情で口を閉じ両目を開けて、約1.5 m離れた2台目のスマホやブラウザからシャッターを切れば、近距離広角の歪みを避けられます。',
+      },
+      {
+        title: '400×514 pxに切り抜き・縮小するだけ、加工しない',
+        body: 'ICAはパスポートや身分証写真専用のスマホアプリの使用を勧め、デジタル写真のサイズ変更は認めていますが、顔立ちの変更やフィルターなど、それ以外の加工・美化は禁止しています。実際の白背景で撮り、美肌モードを切り、SnapIDでカスタムサイズ400×514 pxに設定して頭と肩を中央に置き、無加工で書き出してください。最終判断はICAが行います。',
+      },
+      {
+        title: 'e-Servicesで提出、紙ならマット紙で印刷',
+        body: 'オンラインでは400×514 pxのファイルをICA e-Servicesから提出します。形式はJPG、JPEG、HEIC、HEIF、PNGのいずれか、8 MB以下。紙で提出する場合は35×45 mmをマットまたは半マット（非反射）の写真用紙に印刷します。ICAに差し戻されたら、影、灰色がかった背景、自撮りの角度、3か月超えなど原因を直して撮り直してください。加工で直そうとしないことが大切です。',
+      },
+    ],
+    checklist: [
+      '直近3か月以内に撮った新しいカラー写真。',
+      'オンライン提出は正確に400×514 px、印刷は枠なし35×45 mm。',
+      '無地の白背景、均一な光、影や灰色の色かぶりなし。',
+      'フィルター・レタッチなし、サイズ変更のみで素の姿。',
+    ],
+    faqs: [
+      {
+        q: 'シンガポールの旅券写真はスマホで撮れますか？',
+        a: '撮れますが、近距離の自撮りは避けてください。ICAはパスポート写真専用アプリの使用と、ほかの人に撮ってもらうことを勧めています。自撮りは通常要件を満たさず、申請が遅れるおそれがあります。',
+      },
+      {
+        q: '35×45 mmと400×514 pxは同じですか？',
+        a: 'ほぼ同じですが比率がわずかに違います。e-Services提出用には正確に400×514 pxを書き出し、印刷用には35×45 mmを別に切り抜いてください。一方を引き伸ばして他方にしないでください。',
+      },
+      {
+        q: 'ICA e-Services提出に必要なファイルは？',
+        a: '正確に400×514ピクセル、JPG、JPEG、HEIC、HEIF、PNGのいずれか、8 MB以下、直近3か月以内撮影、白背景です（2026-12-26確認）。',
+      },
+    ],
+  },
 };
 
 const KO_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -3910,6 +4154,14 @@ const KO_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       {
         q: '영국은 왜 연한 회색이나 크림색 배경을 권장하나요?',
         a: 'HM Passport Office는 얼굴 윤곽과 밝은 머리카락이 배경과 또렷하게 구분되도록 무늬 없는 연한 회색이나 크림색을 권장합니다.',
+      },
+      {
+        q: '영국 여권 사진은 언제 찍은 것이어야 하나요?',
+        a: '최근 1개월 이내에 찍은 사진이어야 합니다. 대부분의 나라가 허용하는 6개월보다 훨씬 엄격하고, 외모가 변하지 않았어도 새 여권마다 새 사진이 필요합니다(GOV.UK, 2026-12-26 확인). 옛 여권의 사진을 재사용하지 마세요.',
+      },
+      {
+        q: '디지털 사진의 파일 크기와 보정 규칙은 무엇인가요?',
+        a: '최소 600×750 px, 50 KB에서 10 MB 사이, 컬러이고 선명하게 초점이 맞아야 하며, 컴퓨터 소프트웨어로 수정되지 않아야 합니다. 뷰티 필터나 보정 없이 내보내세요. 최종 수락 여부는 HM Passport Office가 결정합니다.',
       },
     ],
   },
@@ -4715,6 +4967,58 @@ const KO_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       },
     ],
   },
+  'singapore-passport-photo': {
+    badge: '여권 • 싱가포르',
+    shortTitle: '싱가포르 여권 사진 (400×514 px)',
+    title: '싱가포르 여권 사진: ICA 업로드 400×514 px',
+    excerpt: 'ICA e-Services 업로드는 정확히 400×514 px, 최근 3개월 이내 촬영, 흰 배경. 인쇄는 35×45 mm, 무광 또는 반무광 용지.',
+    readTime: '3분 읽기',
+    specPill: '400×514 px • 흰 배경',
+    specs: [
+      { label: '온라인 업로드', value: '정확히 400 × 514 px' },
+      { label: '인쇄 크기', value: '35 × 45 mm, 테두리 없음' },
+      { label: '배경', value: '순백색, 그림자 없음' },
+      { label: '촬영 시기', value: '최근 3개월 이내' },
+    ],
+    steps: [
+      {
+        title: '찍기 전에 ICA의 정확한 크기를 확인하세요',
+        body: '싱가포르 이민국(ICA)은 e-Services로 업로드하는 사진을 정확히 400 × 514픽셀로 규정합니다. 최소 크기가 아니라 고정 크기입니다. 종이 신청용 인쇄 사진은 너비 35 mm, 높이 45 mm, 테두리 없이 무광 또는 반무광 인화지에 출력합니다. 어느 쪽이든 최근 3개월 이내에 찍은 새 컬러 사진이어야 하고, 흰 배경에 ISO와 ICAO 규격을 따라야 합니다.',
+      },
+      {
+        title: '셀카는 피하고, 다른 사람이 찍거나 리모트로',
+        body: 'ICA는 휴대전화 셀카가 보통 사진 요건을 충족하지 못해 신청이 지연될 수 있다며, 다른 사람에게 찍어 달라고 하는 것을 권장합니다. 실제 흰 벽 앞에 서서 고른 빛 아래 눈높이에 렌즈를 맞추고, 자연스러운 표정으로 입을 다물고 두 눈을 뜬 채, 약 1.5 m 떨어진 두 번째 휴대전화나 브라우저로 셔터를 누르면 근거리 광각 왜곡을 피할 수 있습니다.',
+      },
+      {
+        title: '400×514 px로 자르고 크기만 조정, 보정은 금지',
+        body: 'ICA는 여권이나 신분증 사진 전용 휴대전화 앱 사용을 권장하고 디지털 사진의 크기 조정은 허용하지만, 얼굴 특징 변경이나 필터 사용 등 그 밖의 수정·미화는 금지합니다. 실제 흰 배경에서 찍고 뷰티 모드를 끈 뒤, SnapID에서 사용자 지정 크기를 400×514 px로 설정해 머리와 어깨를 가운데 두고 보정 없이 내보내세요. 최종 수락 여부는 ICA가 결정합니다.',
+      },
+      {
+        title: 'e-Services로 업로드하거나 무광으로 인쇄',
+        body: '온라인으로는 400×514 px 파일을 ICA e-Services로 업로드합니다. 형식은 JPG, JPEG, HEIC, HEIF, PNG 중 하나, 8 MB 이하입니다. 종이로 제출할 때는 35×45 mm를 무광 또는 반무광(반사 없는) 인화지에 인쇄하세요. ICA가 반려하면 그림자, 회색빛 배경, 셀카 각도, 3개월 초과 등 원인을 고쳐 다시 찍어야 하며, 보정으로 해결하려 하면 안 됩니다.',
+      },
+    ],
+    checklist: [
+      '최근 3개월 이내에 찍은 새 컬러 사진.',
+      '온라인 업로드는 정확히 400×514 px, 인쇄는 테두리 없는 35×45 mm.',
+      '순백색 배경, 고른 빛, 그림자나 회색 기운 없음.',
+      '필터·보정 없이 크기 조정만, 실제 모습 그대로.',
+    ],
+    faqs: [
+      {
+        q: '싱가포르 여권 사진을 휴대전화로 찍어도 되나요?',
+        a: '됩니다. 다만 근거리 셀카는 피하세요. ICA는 여권 사진 전용 앱 사용과 다른 사람에게 찍어 달라고 하는 것을 권장합니다. 셀카는 보통 요건을 충족하지 못해 신청이 지연될 수 있습니다.',
+      },
+      {
+        q: '35×45 mm와 400×514 px는 같은가요?',
+        a: '거의 같지만 비율이 조금 다릅니다. e-Services 업로드용으로는 정확히 400×514 px 파일을 내보내고, 인쇄용으로는 35×45 mm를 따로 자르세요. 하나를 늘려 다른 하나로 만들지 마세요.',
+      },
+      {
+        q: 'ICA e-Services 업로드에는 어떤 파일이 필요한가요?',
+        a: '정확히 400×514픽셀, JPG, JPEG, HEIC, HEIF, PNG 중 하나, 8 MB 이하, 최근 3개월 이내 촬영, 흰 배경입니다(2026-12-26 확인).',
+      },
+    ],
+  },
 };
 
 const ES_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -4819,6 +5123,14 @@ const ES_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       {
         q: '¿Por qué el Reino Unido prefiere el gris claro o el crema?',
         a: 'HM Passport Office recomienda el gris claro liso o el crema para que los bordes del rostro y el cabello claro se separen claramente del fondo.',
+      },
+      {
+        q: '¿De cuándo debe ser la foto de pasaporte del Reino Unido?',
+        a: 'Tomada en el último mes, mucho más estricto que los 6 meses que permiten la mayoría de países, y necesitas una foto nueva para cada pasaporte nuevo aunque tu aspecto no haya cambiado (GOV.UK, comprobado el 26 dic 2026). No reutilices la foto del pasaporte anterior.',
+      },
+      {
+        q: '¿Qué reglas de tamaño y edición rigen la foto digital?',
+        a: 'Al menos 600×750 px, entre 50 KB y 10 MB, en color, nítida y enfocada, y sin alterar con software. Exporta sin filtros de belleza ni retoques; la aceptación final es decisión de HM Passport Office.',
       },
     ],
   },
@@ -5624,6 +5936,58 @@ const ES_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       },
     ],
   },
+  'singapore-passport-photo': {
+    badge: 'Pasaporte • Singapur',
+    shortTitle: 'Foto pasaporte Singapur (400×514 px)',
+    title: 'Foto de pasaporte de Singapur: 400×514 px ICA',
+    excerpt: 'La subida a ICA e-Services debe ser exactamente 400×514 px, de los últimos 3 meses y fondo blanco; impresa, 35×45 mm mate o semimate.',
+    readTime: '3 min de lectura',
+    specPill: '400×514 px • Fondo blanco',
+    specs: [
+      { label: 'Subida en línea', value: 'Exactamente 400 × 514 px' },
+      { label: 'Tamaño impreso', value: '35 × 45 mm, sin borde' },
+      { label: 'Fondo', value: 'Blanco liso, sin sombras' },
+      { label: 'Antigüedad', value: 'Últimos 3 meses' },
+    ],
+    steps: [
+      {
+        title: 'Conoce el tamaño exacto de ICA antes de disparar',
+        body: 'La Autoridad de Inmigración y Puntos de Control de Singapur (ICA) exige una fotografía de exactamente 400 × 514 píxeles al subirla por sus e-Services: un tamaño exacto, no un mínimo. La foto impresa para una solicitud en papel mide 35 mm de ancho por 45 mm de alto, sin borde, en papel mate o semimate. En ambos casos debe ser una foto en color nueva, de los últimos 3 meses, sobre fondo blanco liso y según las especificaciones ISO e ICAO.',
+      },
+      {
+        title: 'Nada de selfies: que te la hagan o usa un remoto',
+        body: 'ICA advierte que las selfies con el móvil normalmente no cumplen sus requisitos y pueden retrasar la solicitud, y recomienda pedir a otra persona que haga la foto. Colócate ante una pared blanca real con luz uniforme, mira a la cámara a la altura de los ojos con expresión neutra, boca cerrada y ojos abiertos, y dispara desde unos 1,5 m con un segundo teléfono o el navegador para evitar la distorsión del gran angular cercano.',
+      },
+      {
+        title: 'Recorta y redimensiona a 400×514 px, sin alterar',
+        body: 'ICA recomienda aplicaciones móviles diseñadas para fotos de pasaporte o documento de identidad y permite redimensionar la foto digital, pero prohíbe alterarla o mejorarla de cualquier otra forma, incluidos modificar rasgos faciales o usar filtros. Dispara ante un fondo blanco real, apaga el modo belleza y en SnapID fija un tamaño personalizado de 400×514 px, centra cabeza y hombros y exporta sin retoques. La aceptación final es decisión de ICA.',
+      },
+      {
+        title: 'Sube por e-Services o imprime en mate para papel',
+        body: 'En la vía en línea, sube el archivo de 400×514 px por ICA e-Services en JPG, JPEG, HEIC, HEIF o PNG, sin superar 8 MB. Para entregar en papel, imprime a 35×45 mm en papel fotográfico mate o semimate (sin reflejos). Si ICA rechaza la foto, corrige la causa —sombras, fondo grisáceo, ángulo de selfie o más de 3 meses— y repite la foto en lugar de seguir editando.',
+      },
+    ],
+    checklist: [
+      'Foto en color nueva, de los últimos 3 meses.',
+      'Subida en línea exactamente 400×514 px; impresa 35×45 mm sin borde.',
+      'Fondo blanco liso, luz uniforme, sin sombras ni tono gris.',
+      'Sin filtros ni retoques: solo redimensionar, aspecto real.',
+    ],
+    faqs: [
+      {
+        q: '¿Puedo hacer la foto de pasaporte de Singapur con el móvil?',
+        a: 'Sí, pero no como selfie cercana. ICA recomienda aplicaciones diseñadas para fotos de pasaporte y pedir a otra persona que haga la foto, porque las selfies normalmente no cumplen los requisitos y pueden retrasar la solicitud.',
+      },
+      {
+        q: '¿35×45 mm es lo mismo que 400×514 px?',
+        a: 'Casi, pero no exactamente: las proporciones difieren ligeramente. Exporta el archivo exacto de 400×514 px para subirlo a e-Services y un recorte aparte de 35×45 mm para imprimir, sin estirar uno hasta convertirlo en el otro.',
+      },
+      {
+        q: '¿Qué archivo necesita la subida a ICA e-Services?',
+        a: 'Exactamente 400×514 píxeles, en JPG, JPEG, HEIC, HEIF o PNG, sin superar 8 MB, tomada en los últimos 3 meses sobre fondo blanco liso (comprobado el 26 dic 2026).',
+      },
+    ],
+  },
 };
 
 const DE_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -5728,6 +6092,14 @@ const DE_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       {
         q: 'Warum bevorzugt UK Hellgrau oder Creme?',
         a: 'Das HM Passport Office empfiehlt einfarbiges Hellgrau oder Creme, damit sich Gesichtskanten und helles Haar klar vom Hintergrund abheben.',
+      },
+      {
+        q: 'Wie aktuell muss ein britisches Passfoto sein?',
+        a: 'Innerhalb des letzten Monats aufgenommen – deutlich strenger als die 6 Monate der meisten Länder – und für jeden neuen Reisepass ist ein neues Foto nötig, auch wenn sich Ihr Aussehen nicht verändert hat (GOV.UK, geprüft am 26.12.2026). Verwenden Sie das Foto aus dem alten Pass nicht wieder.',
+      },
+      {
+        q: 'Welche Regeln gelten für Dateigröße und Bearbeitung?',
+        a: 'Mindestens 600×750 px, zwischen 50 KB und 10 MB, in Farbe, klar und scharf und nicht mit Software verändert. Exportieren Sie ohne Beauty-Filter oder Retusche; die endgültige Annahme entscheidet das HM Passport Office.',
       },
     ],
   },
@@ -6533,6 +6905,58 @@ const DE_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       },
     ],
   },
+  'singapore-passport-photo': {
+    badge: 'Reisepass • Singapur',
+    shortTitle: 'Singapur Passfoto (400×514 px)',
+    title: 'Singapur Passfoto: 400×514 px für ICA-Upload',
+    excerpt: 'Der ICA-e-Services-Upload muss exakt 400×514 px groß sein, höchstens 3 Monate alt, weißer Hintergrund; gedruckt 35×45 mm matt oder halbmatt.',
+    readTime: '3 Min. Lesezeit',
+    specPill: '400×514 px • Weißer Hintergrund',
+    specs: [
+      { label: 'Online-Upload', value: 'Exakt 400 × 514 px' },
+      { label: 'Druckgröße', value: '35 × 45 mm, ohne Rand' },
+      { label: 'Hintergrund', value: 'Reinweiß, keine Schatten' },
+      { label: 'Aufnahmealter', value: 'Letzte 3 Monate' },
+    ],
+    steps: [
+      {
+        title: 'Die exakte ICA-Größe kennen, bevor Sie auslösen',
+        body: 'Singapurs Immigration & Checkpoints Authority (ICA) verlangt beim Upload über ihre e-Services ein Foto von exakt 400 × 514 Pixeln – eine feste Größe, kein Mindestmaß. Ein gedrucktes Foto für einen Papierantrag ist 35 mm breit und 45 mm hoch, ohne Rand, auf mattem oder halbmattem Fotopapier. In beiden Fällen muss es ein neues Farbfoto aus den letzten 3 Monaten sein, vor reinweißem Hintergrund und nach ISO- und ICAO-Spezifikationen.',
+      },
+      {
+        title: 'Kein Selfie – fotografieren lassen oder Fernauslöser',
+        body: 'ICA weist darauf hin, dass Selfies mit dem Handy ihre Fotoanforderungen normalerweise nicht erfüllen und den Antrag verzögern können, und empfiehlt, eine andere Person fotografieren zu lassen. Stellen Sie sich vor eine echte weiße Wand in gleichmäßigem Licht, schauen Sie auf Augenhöhe in die Kamera, neutraler Ausdruck, Mund geschlossen, Augen offen, und lösen Sie aus etwa 1,5 m Entfernung mit einem zweiten Handy oder Browser aus, damit das Weitwinkelobjektiv den Kopf nicht verzerrt.',
+      },
+      {
+        title: 'Auf 400×514 px zuschneiden, aber nicht verändern',
+        body: 'ICA empfiehlt Handy-Apps, die für Pass- oder Ausweisfotos gemacht sind, und erlaubt das Ändern der Bildgröße, verbietet aber jede andere Veränderung oder Verschönerung, einschließlich geänderter Gesichtszüge oder Fotofilter. Fotografieren Sie also vor einer echten weißen Wand, schalten Sie den Beauty-Modus aus und stellen Sie in SnapID eine benutzerdefinierte Größe von 400×514 px ein, Kopf und Schultern mittig, Export ohne Retusche. Die endgültige Annahme entscheidet ICA.',
+      },
+      {
+        title: 'Über e-Services hochladen oder matt ausdrucken',
+        body: 'Online laden Sie die Datei mit 400×514 px über ICA e-Services hoch, als JPG, JPEG, HEIC, HEIF oder PNG, höchstens 8 MB. Für die Papierabgabe drucken Sie 35×45 mm auf mattes oder halbmattes (nicht reflektierendes) Fotopapier. Lehnt ICA das Foto ab, beheben Sie die Ursache – Schatten, gräulicher Hintergrund, Selfie-Winkel oder älter als 3 Monate – und fotografieren Sie neu, statt weiter zu bearbeiten.',
+      },
+    ],
+    checklist: [
+      'Neues Farbfoto aus den letzten 3 Monaten.',
+      'Online-Upload exakt 400×514 px; Druck 35×45 mm ohne Rand.',
+      'Reinweißer Hintergrund, gleichmäßiges Licht, keine Schatten oder Graustich.',
+      'Keine Filter oder Retusche – nur Größe ändern, echtes Aussehen.',
+    ],
+    faqs: [
+      {
+        q: 'Kann ich das Singapur-Passfoto mit dem Handy machen?',
+        a: 'Ja, aber nicht als Nahaufnahme-Selfie. ICA empfiehlt Apps für Passfotos und eine andere Person als Fotografen, weil Selfies die Anforderungen normalerweise nicht erfüllen und den Antrag verzögern können.',
+      },
+      {
+        q: 'Ist 35×45 mm dasselbe wie 400×514 px?',
+        a: 'Fast, aber nicht exakt – die Proportionen unterscheiden sich leicht. Exportieren Sie für den e-Services-Upload exakt 400×514 px und für den Druck einen separaten 35×45-mm-Ausschnitt, statt eines ins andere zu strecken.',
+      },
+      {
+        q: 'Welche Datei braucht der ICA-e-Services-Upload?',
+        a: 'Exakt 400×514 Pixel, als JPG, JPEG, HEIC, HEIF oder PNG, höchstens 8 MB, innerhalb der letzten 3 Monate aufgenommen, vor reinweißem Hintergrund (geprüft am 26.12.2026).',
+      },
+    ],
+  },
 };
 
 const FR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -6637,6 +7061,14 @@ const FR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       {
         q: 'Pourquoi le Royaume-Uni préfère-t-il le gris clair ou le crème ?',
         a: 'Le HM Passport Office recommande un gris clair uni ou un crème pour que les contours du visage et les cheveux clairs restent nettement séparés du fond.',
+      },
+      {
+        q: 'De quand doit dater la photo de passeport britannique ?',
+        a: 'Prise au cours du dernier mois — bien plus strict que les 6 mois admis par la plupart des pays — et il faut une nouvelle photo pour chaque nouveau passeport, même si votre apparence n’a pas changé (GOV.UK, vérifié le 26 déc. 2026). Ne réutilisez pas la photo de l’ancien passeport.',
+      },
+      {
+        q: 'Quelles règles de taille et de retouche pour la photo numérique ?',
+        a: 'Au moins 600×750 px, entre 50 Ko et 10 Mo, en couleur, nette et au point, et non altérée par un logiciel. Exportez sans filtres beauté ni retouche ; l’acceptation finale revient au HM Passport Office.',
       },
     ],
   },
@@ -7442,6 +7874,58 @@ const FR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       },
     ],
   },
+  'singapore-passport-photo': {
+    badge: 'Passeport • Singapour',
+    shortTitle: 'Photo passeport Singapour (400×514 px)',
+    title: 'Photo de passeport Singapour : 400×514 px ICA',
+    excerpt: 'Le téléversement ICA e-Services doit faire exactement 400×514 px, daté de moins de 3 mois, fond blanc ; imprimée, 35×45 mm mat ou semi-mat.',
+    readTime: '3 min de lecture',
+    specPill: '400×514 px • Fond blanc',
+    specs: [
+      { label: 'Téléversement', value: 'Exactement 400 × 514 px' },
+      { label: 'Format imprimé', value: '35 × 45 mm, sans bordure' },
+      { label: 'Fond', value: 'Blanc uni, sans ombres' },
+      { label: 'Ancienneté', value: '3 derniers mois' },
+    ],
+    steps: [
+      {
+        title: 'Connaître la taille exacte ICA avant de déclencher',
+        body: 'L’Immigration & Checkpoints Authority de Singapour (ICA) exige une photographie d’exactement 400 × 514 pixels lors du téléversement via ses e-Services : une taille exacte, pas un minimum. La photo imprimée pour une demande papier mesure 35 mm de large sur 45 mm de haut, sans bordure, sur papier mat ou semi-mat. Dans les deux cas, il faut une photo couleur récente, prise au cours des 3 derniers mois, sur fond blanc uni et selon les spécifications ISO et OACI.',
+      },
+      {
+        title: 'Pas de selfie : faites-vous photographier ou déportez',
+        body: 'ICA prévient que les selfies au téléphone ne respectent habituellement pas ses exigences et peuvent retarder la demande, et recommande de demander à quelqu’un d’autre de prendre la photo. Placez-vous devant un vrai mur blanc, en lumière uniforme, regardez l’objectif à hauteur des yeux, expression neutre, bouche fermée, yeux ouverts, et déclenchez à environ 1,5 m avec un second téléphone ou le navigateur pour éviter la déformation du grand-angle de près.',
+      },
+      {
+        title: 'Recadrer à 400×514 px, sans altérer la photo',
+        body: 'ICA recommande les applications mobiles conçues pour les photos de passeport ou de carte d’identité et autorise le redimensionnement, mais interdit toute autre altération ou embellissement, y compris modifier les traits du visage ou utiliser des filtres. Photographiez donc devant un vrai fond blanc, coupez le mode beauté et, dans SnapID, réglez une taille personnalisée de 400×514 px, tête et épaules centrées, export sans retouche. L’acceptation finale revient à ICA.',
+      },
+      {
+        title: 'Téléverser via e-Services ou imprimer en mat',
+        body: 'En ligne, téléversez le fichier de 400×514 px via ICA e-Services, en JPG, JPEG, HEIC, HEIF ou PNG, sans dépasser 8 Mo. Pour un dépôt papier, imprimez en 35×45 mm sur papier photo mat ou semi-mat (non réfléchissant). Si ICA refuse la photo, corrigez la cause — ombres, fond grisâtre, angle de selfie ou photo de plus de 3 mois — et refaites la prise plutôt que de retoucher davantage.',
+      },
+    ],
+    checklist: [
+      'Photo couleur récente, prise au cours des 3 derniers mois.',
+      'Téléversement exactement 400×514 px ; impression 35×45 mm sans bordure.',
+      'Fond blanc uni, lumière uniforme, sans ombres ni teinte grise.',
+      'Aucun filtre ni retouche : redimensionner seulement, vrai visage.',
+    ],
+    faqs: [
+      {
+        q: 'Puis-je prendre la photo de passeport de Singapour au téléphone ?',
+        a: 'Oui, mais pas en selfie de près. ICA recommande les applications conçues pour les photos de passeport et de demander à quelqu’un d’autre de prendre la photo, car les selfies ne respectent habituellement pas les exigences et peuvent retarder la demande.',
+      },
+      {
+        q: '35×45 mm, est-ce la même chose que 400×514 px ?',
+        a: 'Presque, mais pas exactement : les proportions diffèrent légèrement. Exportez le fichier exact de 400×514 px pour le téléversement e-Services et un recadrage séparé de 35×45 mm pour l’impression, sans étirer l’un pour obtenir l’autre.',
+      },
+      {
+        q: 'Quel fichier faut-il pour le téléversement ICA e-Services ?',
+        a: 'Exactement 400×514 pixels, en JPG, JPEG, HEIC, HEIF ou PNG, sans dépasser 8 Mo, prise au cours des 3 derniers mois sur fond blanc uni (vérifié le 26 déc. 2026).',
+      },
+    ],
+  },
 };
 
 const PT_BR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
@@ -7546,6 +8030,14 @@ const PT_BR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       {
         q: 'Por que o Reino Unido prefere cinza claro ou creme?',
         a: 'O HM Passport Office recomenda cinza claro liso ou creme para que as bordas do rosto e os cabelos claros fiquem bem separados do fundo.',
+      },
+      {
+        q: 'De quando deve ser a foto de passaporte do Reino Unido?',
+        a: 'Tirada no último mês — bem mais rigoroso que os 6 meses da maioria dos países — e é preciso uma foto nova para cada passaporte novo, mesmo que sua aparência não tenha mudado (GOV.UK, verificado em 26 dez 2026). Não reutilize a foto do passaporte antigo.',
+      },
+      {
+        q: 'Quais regras de tamanho e edição valem para a foto digital?',
+        a: 'Pelo menos 600×750 px, entre 50 KB e 10 MB, colorida, nítida e focada, e sem alteração por software. Exporte sem filtros de beleza nem retoques; a aceitação final é decisão do HM Passport Office.',
       },
     ],
   },
@@ -8348,6 +8840,58 @@ const PT_BR_OVERRIDES: Partial<Record<GuideSlug, LocalizedGuideOverride>> = {
       {
         q: 'Qual arquivo o envio on-line do BOCA exige?',
         a: 'JPG ou JPEG em cor RGB, pelo menos 413 px de largura por 531 px de altura e no máximo 5 MB. Solicitantes individuais on-line também anexam uma foto colorida idêntica em papel.',
+      },
+    ],
+  },
+  'singapore-passport-photo': {
+    badge: 'Passaporte • Singapura',
+    shortTitle: 'Foto passaporte Singapura (400×514 px)',
+    title: 'Foto de passaporte de Singapura: 400×514 px ICA',
+    excerpt: 'O envio ao ICA e-Services deve ter exatamente 400×514 px, foto dos últimos 3 meses e fundo branco; impressa, 35×45 mm fosco ou semifosco.',
+    readTime: '3 min de leitura',
+    specPill: '400×514 px • Fundo branco',
+    specs: [
+      { label: 'Envio online', value: 'Exatamente 400 × 514 px' },
+      { label: 'Tamanho impresso', value: '35 × 45 mm, sem borda' },
+      { label: 'Fundo', value: 'Branco liso, sem sombras' },
+      { label: 'Idade da foto', value: 'Últimos 3 meses' },
+    ],
+    steps: [
+      {
+        title: 'Saiba o tamanho exato da ICA antes de fotografar',
+        body: 'A Autoridade de Imigração e Postos de Controle de Singapura (ICA) exige uma fotografia de exatamente 400 × 514 pixels no envio pelos e-Services: um tamanho exato, não um mínimo. A foto impressa para pedido em papel mede 35 mm de largura por 45 mm de altura, sem borda, em papel fosco ou semifosco. Nos dois casos, deve ser uma foto colorida nova, tirada nos últimos 3 meses, sobre fundo branco liso e conforme as especificações ISO e ICAO.',
+      },
+      {
+        title: 'Nada de selfie: peça ajuda ou use controle remoto',
+        body: 'A ICA avisa que selfies de celular normalmente não atendem aos requisitos e podem atrasar o pedido, e recomenda pedir a outra pessoa para tirar a foto. Fique diante de uma parede branca de verdade, com luz uniforme, olhe para a câmera na altura dos olhos, expressão neutra, boca fechada e olhos abertos, e dispare a cerca de 1,5 m com um segundo celular ou o navegador para evitar a distorção da grande-angular de perto.',
+      },
+      {
+        title: 'Recorte e redimensione para 400×514 px, sem alterar',
+        body: 'A ICA recomenda aplicativos de celular feitos para fotos de passaporte ou documento de identidade e permite redimensionar a foto digital, mas proíbe alterá-la ou embelezá-la de qualquer outra forma, incluindo modificar traços do rosto ou usar filtros. Fotografe diante de um fundo branco real, desligue o modo beleza e, no SnapID, defina um tamanho personalizado de 400×514 px, centralize cabeça e ombros e exporte sem retoques. A aceitação final é decisão da ICA.',
+      },
+      {
+        title: 'Envie pelos e-Services ou imprima fosco para papel',
+        body: 'Online, envie o arquivo de 400×514 px pelos ICA e-Services em JPG, JPEG, HEIC, HEIF ou PNG, sem passar de 8 MB. Para entrega em papel, imprima em 35×45 mm em papel fotográfico fosco ou semifosco (sem reflexo). Se a ICA recusar a foto, corrija a causa — sombras, fundo acinzentado, ângulo de selfie ou foto com mais de 3 meses — e refaça a foto em vez de continuar editando.',
+      },
+    ],
+    checklist: [
+      'Foto colorida nova, tirada nos últimos 3 meses.',
+      'Envio online exatamente 400×514 px; impressão 35×45 mm sem borda.',
+      'Fundo branco liso, luz uniforme, sem sombras nem tom cinza.',
+      'Sem filtros nem retoques: só redimensionar, aparência real.',
+    ],
+    faqs: [
+      {
+        q: 'Posso tirar a foto de passaporte de Singapura com o celular?',
+        a: 'Pode, mas não como selfie de perto. A ICA recomenda aplicativos feitos para fotos de passaporte e pedir a outra pessoa para tirar a foto, porque selfies normalmente não atendem aos requisitos e podem atrasar o pedido.',
+      },
+      {
+        q: '35×45 mm é o mesmo que 400×514 px?',
+        a: 'Quase, mas não exatamente: as proporções diferem um pouco. Exporte o arquivo exato de 400×514 px para o envio aos e-Services e um recorte separado de 35×45 mm para imprimir, sem esticar um até virar o outro.',
+      },
+      {
+        q: 'Que arquivo o envio aos ICA e-Services exige?',
+        a: 'Exatamente 400×514 pixels, em JPG, JPEG, HEIC, HEIF ou PNG, sem passar de 8 MB, tirada nos últimos 3 meses sobre fundo branco liso (verificado em 26 dez 2026).',
       },
     ],
   },
